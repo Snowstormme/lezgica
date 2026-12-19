@@ -4104,8 +4104,8 @@
     "slug": "dict-v4-0120",
     "lemma_lez": "гурцӀул",
     "translation_ru": "щенок",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Молодая особь собаки или некоторых других псовых животных.",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Домашнее животное. Детёныш собаки.",
     "audio_status": "draft",
     "status": "published",
     "verified": true,
@@ -4114,7 +4114,9 @@
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D1%83%D1%80%D1%86I%D1%83%D0%BB",
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15"
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "гурцӀу́л",
+    "image_path": "/images/animals/animal-gurcul.jpg"
   },
   {
     "slug": "dict-v4-0122",

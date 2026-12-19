@@ -989,7 +989,7 @@ export function runDatabaseMlTranslation(
             ? Math.min(0.92, 0.35 + 0.65 * emProb)
             : neuralSim;
 
-      if (combinedConf < 0.62) continue;
+      if (combinedConf < (emProb > 0 ? 0.62 : 0.72)) continue;
 
       options.push({
         targetTokens: tgtNorm.split(' ').filter(Boolean),

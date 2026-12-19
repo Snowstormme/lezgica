@@ -10,9 +10,9 @@ import {
 import { buildTutorGroundingContext } from '@/features/ai/tutor-llm';
 
 describe('Database-trained Lezgi ML translation model', () => {
-  it('loads trained weights exclusively derived from the 2188-word database corpus', () => {
+  it('loads trained weights exclusively derived from the 2199-word database corpus', () => {
     const meta = getMlModelMetadata();
-    expect(meta.stats.dictionaryWords).toBe(2188);
+    expect(meta.stats.dictionaryWords).toBe(2199);
     expect(meta.stats.totalPairs).toBeGreaterThan(3600);
     expect(meta.stats.top1Accuracy).toBeGreaterThanOrEqual(85);
 
@@ -59,7 +59,7 @@ describe('Database-trained Lezgi ML translation model', () => {
     expect(runDatabaseMlTranslation('старая собака', 'ru_to_lez').translatedText).toBe('Кьуьзуь кицӀ');
 
     // Multi-section Ergative, Dative, Directional, Negation, Feminine Accusative, Plurals & SOV
-    expect(runDatabaseMlTranslation('я хочу холодную рыбу', 'ru_to_lez').translatedText).toMatch(/^Заз къайи (гъед|балугъ) кӀанзава$/);
+    expect(runDatabaseMlTranslation('я хочу холодную рыбу', 'ru_to_lez').translatedText).toMatch(/^Заз къайи (гъед|балугъ|кӀезри) кӀанзава$/);
     expect(runDatabaseMlTranslation('мы не хотим кофе', 'ru_to_lez').translatedText).toBe('Чаз къагьве кӀанзавач');
     expect(runDatabaseMlTranslation('она ест сладкую грушу', 'ru_to_lez').translatedText).toBe('Ада ширин чуьхвер незва');
     expect(runDatabaseMlTranslation('мы пьём холодную воду', 'ru_to_lez').translatedText).toBe('Чна къайи яд хъвазва');

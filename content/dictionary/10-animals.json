@@ -986,5 +986,137 @@
       }
     ],
     "image_path": "/images/animals/animal-lizard.jpg"
+  },
+  {
+    "slug": "animal-cicib",
+    "lemma_lez": "цицӀиб",
+    "translation_ru": "цыплёнок",
+    "transcription_ru": "цицӀи́б",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Домашняя птица. Птенец курицы.",
+    "image_path": "/images/animals/animal-cicib.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-tay",
+    "lemma_lez": "тай",
+    "translation_ru": "жеребёнок",
+    "transcription_ru": "тай",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Домашнее животное. Детёныш лошади.",
+    "image_path": "/images/animals/animal-tay.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-qun",
+    "lemma_lez": "кьун",
+    "translation_ru": "козёл",
+    "transcription_ru": "кьун",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Домашнее животное. Самец козы с рогами и бородой.",
+    "image_path": "/images/animals/animal-qun.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-kulu",
+    "lemma_lez": "кулу",
+    "translation_ru": "индюк",
+    "transcription_ru": "кулу́",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Домашняя птица. Крупная домашняя птица семейства фазановых.",
+    "image_path": "/images/animals/animal-kulu.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-qarquluv",
+    "lemma_lez": "кьаркьулув",
+    "translation_ru": "летучая мышь",
+    "transcription_ru": "кьаркьулу́в",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Дикое животное. Ночное летающее млекопитающее с перепончатыми крыльями.",
+    "image_path": "/images/animals/animal-qarquluv.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-suvan-cegh",
+    "lemma_lez": "суван цӀегь",
+    "translation_ru": "горный тур / дагестанский тур",
+    "transcription_ru": "сува́н цӀегь",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Дикое животное. Горный козёл с массивными изогнутыми рогами, символ Кавказа.",
+    "image_path": "/images/animals/animal-suvan-cegh.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-durna",
+    "lemma_lez": "дурна",
+    "translation_ru": "журавль",
+    "transcription_ru": "дурна́",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Крупная длинноногая перелётная птица с длинной шеей.",
+    "image_path": "/images/animals/animal-durna.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-qugh",
+    "lemma_lez": "къугъ",
+    "translation_ru": "лебедь",
+    "transcription_ru": "къугъ",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Крупная белоснежная водоплавающая птица с длинной изогнутой шеей.",
+    "image_path": "/images/animals/animal-qugh.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-kukup",
+    "lemma_lez": "кукупӀ",
+    "translation_ru": "кукушка",
+    "transcription_ru": "куку́пӀ",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Лесная перелётная птица, известная характерным весенним криком.",
+    "image_path": "/images/animals/animal-kukup.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-tvet",
+    "lemma_lez": "тӀветӀ",
+    "translation_ru": "муха",
+    "transcription_ru": "тӀветӀ",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Насекомое. Двукрылое летающее насекомое.",
+    "image_path": "/images/animals/animal-tvet.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
+  },
+  {
+    "slug": "animal-cic",
+    "lemma_lez": "цӀицӀ",
+    "translation_ru": "кузнечик / саранча",
+    "transcription_ru": "цӀицӀ",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Насекомое. Прыгающее насекомое с длинными задними ногами.",
+    "image_path": "/images/animals/animal-cic.jpg",
+    "status": "published",
+    "verified": true,
+    "examples": []
   }
 ]
