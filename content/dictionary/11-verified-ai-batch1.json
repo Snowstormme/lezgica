@@ -14,7 +14,8 @@
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B0%D0%B9%D0%B3%D1%8A%D1%83%D1%80",
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14"
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "айгъу́р"
   },
   {
     "slug": "dict-v4-0020",
@@ -404,7 +405,8 @@
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D1%8C%D0%B0%D1%88%D0%B0%D1%80%D0%B0%D1%82",
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14"
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "гьашара́т"
   },
   {
     "slug": "dict-v4-0151",
@@ -761,7 +763,8 @@
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B0%D0%B2%D0%B0%D1%80",
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14"
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "лава́р"
   },
   {
     "slug": "dict-v4-0283",
@@ -782,7 +785,7 @@
   {
     "slug": "dict-v4-0284",
     "lemma_lez": "лелев",
-    "translation_ru": "шакал (Canis aureus)",
+    "translation_ru": "шакал",
     "part_of_speech": "animal",
     "grammar_notes_ru": "Дикое животное. Мн. ч.: лелевар. Дикий хищный зверь семейства псовых, похожий на небольшого волка.",
     "image_path": "/images/animals/animal-chaqal.jpg",
@@ -794,7 +797,8 @@
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B5%D0%BB%D0%B5%D0%B2",
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14"
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "леле́в"
   },
   {
     "slug": "dict-v4-0297",
@@ -1175,7 +1179,7 @@
   {
     "slug": "dict-v4-0348",
     "lemma_lez": "сайга",
-    "translation_ru": "сайга, сайгак (Saiga tatarica)",
+    "translation_ru": "сайга, сайгак",
     "part_of_speech": "animal",
     "grammar_notes_ru": "Дикое животное. Мн. ч.: сайгаяр. Парнокопытная степная антилопа с характерным мягким носом.",
     "image_path": "/images/animals/animal-saiga.jpg",
@@ -1187,7 +1191,8 @@
     "sourceReference": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%B9%D0%B3%D0%B0",
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14"
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "сайга́"
   },
   {
     "slug": "dict-v4-0351",
@@ -1932,7 +1937,8 @@
     "examples": [],
     "sourceId": "owner-native-review",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14"
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "пепе́"
   },
   {
     "slug": "dict-v4-user-charx",
@@ -4163,8 +4169,8 @@
     "slug": "dict-v4-0130",
     "lemma_lez": "гъед",
     "translation_ru": "рыба",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Водное позвоночное животное с жабрами и плавниками, покрытое чешуёй.",
+    "part_of_speech": "animal",
+    "grammar_notes_ru": "Водное животное. Синоним: балугъ. Водное позвоночное животное с жабрами и плавниками, покрытое чешуёй.",
     "audio_status": "draft",
     "status": "published",
     "verified": true,
@@ -4174,7 +4180,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "гъед"
+    "transcription_ru": "гъед",
+    "image_path": "/images/animals/animal-balugh.jpg"
   },
   {
     "slug": "dict-v4-0131",
