@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://lezgi-learn.notsnowstorm.workers.dev"><img src="https://img.shields.io/badge/Live_App-Lezgica-f04e37?style=flat-square" alt="Live App — Lezgica"></a>
   <a href="https://github.com/Snowstormme/lezgica"><img src="https://img.shields.io/badge/GitHub-Repository-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub Repository"></a>
-  <img src="https://img.shields.io/badge/version-0.5.0-f04e37?style=flat-square" alt="Version 0.5.0">
+  <img src="https://img.shields.io/badge/version-0.6.0-f04e37?style=flat-square" alt="Version 0.6.0">
   <img src="https://img.shields.io/badge/dictionary-1%2C403_words_%2B_1%2C003_numerals-2563eb?style=flat-square" alt="1,403 Lexical Words + 1,003 Numerals">
   <img src="https://img.shields.io/badge/course-11_units_%C2%B7_88_lessons-10b981?style=flat-square" alt="11 Units 88 Lessons">
   <img src="https://img.shields.io/badge/license-All_Rights_Reserved-64748b?style=flat-square" alt="All Rights Reserved">
@@ -277,6 +277,7 @@ npm run ml:eval            # Независимая zero-leakage оценка (B
 | `SUPABASE_SERVICE_ROLE_KEY` | Только скрипты | Нет | Используется только в `npm run db:seed`, никогда не публикуется |
 | `NEXT_PUBLIC_SITE_URL` | Сервер | Нет | Канонический URL сайта для SEO и `sitemap.xml` |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Сервер | Нет | Токен верификации Google Search Console |
+| `NEXT_PUBLIC_CF_ANALYTICS_TOKEN` | Клиент | Нет | Токен Cloudflare Web Analytics (`static.cloudflareinsights.com`) |
 
 > [!IMPORTANT]
 > Никогда не коммитьте `.env.local` или секретные ключи в Git. Все production-секреты задаются исключительно в настройках Cloudflare Workers и Supabase.

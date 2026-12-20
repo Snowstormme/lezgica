@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
+import Script from 'next/script';
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
@@ -18,6 +19,8 @@ const inter = Inter({
 
 const googleVerification =
   process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+const cfAnalyticsToken =
+  process.env.NEXT_PUBLIC_CF_ANALYTICS_TOKEN?.trim();
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
     template: '%s | Lezgica',
   },
   description:
-    'Единая платформа лезгинского языка: 11 модулей, 88 уроков, словарь на 2 188 слов, 45-буквенный алфавит, повторение слов, переводчик и репетитор.',
+    'Единая платформа лезгинского языка: 11 модулей, 88 уроков, словарь на 2 406 записей, 45-буквенный алфавит, повторение слов, переводчик и репетитор.',
   keywords: [
     'лезгинский язык',
     'изучение лезгинского языка',
@@ -43,7 +46,7 @@ export const metadata: Metadata = {
     siteName: 'Lezgica',
     title: 'Lezgica — Экосистема лезгинского языка',
     description:
-      'Единая платформа лезгинского языка: 11 модулей, 88 уроков, словарь на 2 188 слов, алфавит, повторение слов, переводчик и репетитор.',
+      'Единая платформа лезгинского языка: 11 модулей, 88 уроков, словарь на 2 406 записей, алфавит, повторение слов, переводчик и репетитор.',
     images: [
       {
         url: '/og-image.png?v=3',
@@ -130,6 +133,14 @@ export default async function LocaleLayout({
             {children}
           </NextIntlClientProvider>
         </ThemeProvider>
+        {cfAnalyticsToken ? (
+          <Script
+            id="cf-web-analytics"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: cfAnalyticsToken })}
+            strategy="afterInteractive"
+          />
+        ) : null}
       </body>
     </html>
   );
