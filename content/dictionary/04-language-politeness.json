@@ -553,7 +553,14 @@
     "grammar_notes_ru": "Мн. ч.: гафарганар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "gafargan-ex-1",
+        "sentence_lez": "Квез гафарган кӀанзавани?",
+        "translation_ru": "Вам нужен словарь?",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гафарга́н"
   },
   {
@@ -564,7 +571,14 @@
     "grammar_notes_ru": "Мн. ч.: мисалар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "misal-ex-1",
+        "sentence_lez": "Лезги мисалар ва махар.",
+        "translation_ru": "Лезгинские пословицы и сказки.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "миса́л"
   },
   {
@@ -575,7 +589,14 @@
     "grammar_notes_ru": "Мн. ч.: махар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "max-ex-1",
+        "sentence_lez": "На куьгьне мах кӀелзава.",
+        "translation_ru": "Ты читаешь старую сказку.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "мах"
   },
   {
@@ -586,7 +607,14 @@
     "grammar_notes_ru": "Мн. ч.: суалар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "sual-ex-1",
+        "sentence_lez": "Кьезил суал ва дуьз жаваб.",
+        "translation_ru": "Лёгкий вопрос и правильный ответ.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "суа́л"
   },
   {
@@ -597,7 +625,14 @@
     "grammar_notes_ru": "Мн. ч.: жавабар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "zhavab-ex-1",
+        "sentence_lez": "Баркалла, ви жаваб дуьз я!",
+        "translation_ru": "Молодец, твой ответ правильный!",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "жава́б"
   },
   {
@@ -612,7 +647,7 @@
       {
         "slug": "harf-ex-1",
         "sentence_lez": "Гьарфба-гьарф кӀела кван.",
-        "translation_ru": "Прочитай-ка по буквам.",
+        "translation_ru": "Прочитайка по буквам.",
         "status": "pending_review"
       }
     ],
@@ -625,7 +660,14 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "alfavit-ex-1",
+        "sentence_lez": "Им алфавит я.",
+        "translation_ru": "Это алфавит.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "алфави́т",
     "grammar_notes_ru": "Упорядоченный набор букв письменности (в лезгинском языке 45 букв)."
   },
@@ -637,7 +679,17 @@
     "grammar_notes_ru": "Ван хьун — слышать. Заз ван хьанач — я не услышал.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "van-ex-1",
+        "sentence_lez": "Ван акъатна.",
+        "translation_ru": "Раздался звук.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "ван"
   },
   {
@@ -648,7 +700,17 @@
     "grammar_notes_ru": "Мн. ч.: япар. Яб гун — слушать.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "yab-ex-1",
+        "sentence_lez": "Яб атӀай.",
+        "translation_ru": "Корноухий.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "яб"
   },
   {
@@ -659,7 +721,17 @@
     "grammar_notes_ru": "Мн. ч.: чирвилер (знания).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "chirval-ex-1",
+        "sentence_lez": "Чирвал авай.",
+        "translation_ru": "Знающий, имеющий знания.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "чирва́л"
   },
   {
@@ -670,7 +742,14 @@
     "grammar_notes_ru": "Мн. ч.: муаллимар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "muallim-ex-1",
+        "sentence_lez": "Зи диде муаллим я.",
+        "translation_ru": "Моя мама — учитель.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "муалли́м"
   },
   {
@@ -681,7 +760,14 @@
     "grammar_notes_ru": "Заимствование из русского.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tetrad-ex-1",
+        "sentence_lez": "Им тетрадь я.",
+        "translation_ru": "Это тетрадь.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "тетра́дь"
   },
   {
@@ -692,7 +778,14 @@
     "grammar_notes_ru": "Мн. ч.: чарар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "char-ex-1",
+        "sentence_lez": "Ада чар кӀелзава.",
+        "translation_ru": "Он читает письмо.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "чар"
   },
   {
@@ -703,7 +796,17 @@
     "grammar_notes_ru": "Таржума авун — переводить.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tarzhuma-ex-1",
+        "sentence_lez": "Таржума авурди.",
+        "translation_ru": "Тот, кто перевёл.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "таржума́"
   },
   {
@@ -714,7 +817,14 @@
     "grammar_notes_ru": "Мн. ч.: таржумачияр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tarzhumachi-ex-1",
+        "sentence_lez": "Им таржумачи я.",
+        "translation_ru": "Это переводчик.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "таржумачи́"
   },
   {
@@ -743,7 +853,14 @@
     "grammar_notes_ru": "Мн. ч.: суьгьбетар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "suhbet-ex-1",
+        "sentence_lez": "Им суьгьбет я.",
+        "translation_ru": "Это беседа.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "суьгьбе́т"
   },
   {
@@ -754,7 +871,17 @@
     "grammar_notes_ru": "Мн. ч.: ихтилатар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "ixtilat-ex-1",
+        "sentence_lez": "Ихтилатдал ацалтна.",
+        "translation_ru": "Беседуя, разговаривая.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "ихтила́т"
   },
   {
@@ -765,7 +892,14 @@
     "grammar_notes_ru": "Синоним: ихтияр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "izin-ex-1",
+        "sentence_lez": "Изин це.",
+        "translation_ru": "Дай разрешение (разреши).",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "изи́н"
   },
   {
@@ -806,7 +940,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-kelun-ex-1",
+        "sentence_lez": "За ктаб кӀелзава.",
+        "translation_ru": "Я читаю книгу.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "кӀелу́н",
     "grammar_notes_ru": "Воспринимать написанный текст; также учиться, получать образование."
   },

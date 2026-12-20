@@ -493,7 +493,17 @@
     "grammar_notes_ru": "Родственники, ведущие происхождение от общих предков. Близко к «сихил».",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tuxum-ex-1",
+        "sentence_lez": "Тухумдин строй.",
+        "translation_ru": "Родовой строй.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "туху́м"
   },
   {
@@ -504,7 +514,17 @@
     "grammar_notes_ru": "Мн. ч.: халкьар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "xalq-ex-1",
+        "sentence_lez": "Халкьдин мани.",
+        "translation_ru": "Народная песня.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "халкь"
   },
   {
@@ -515,7 +535,14 @@
     "grammar_notes_ru": "Мн. ч.: миллетар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "millet-ex-1",
+        "sentence_lez": "Им миллет я.",
+        "translation_ru": "Это нация.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "милле́т"
   },
   {
@@ -526,7 +553,14 @@
     "grammar_notes_ru": "Мн. ч.: агьалияр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "ahali-ex-1",
+        "sentence_lez": "Им агьали я.",
+        "translation_ru": "Это житель.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "агьали́"
   },
   {
@@ -537,7 +571,17 @@
     "grammar_notes_ru": "Мн. ч.: уьлквеяр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "ulkve-ex-1",
+        "sentence_lez": "Абад уьлкве.",
+        "translation_ru": "Богатая, цветущая страна.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "уьлкве́"
   },
   {
@@ -548,7 +592,14 @@
     "grammar_notes_ru": "Мн. ч.: булахар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "bulax-ex-1",
+        "sentence_lez": "Къайи булахдин яд.",
+        "translation_ru": "Холодная родниковая вода.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "була́х"
   },
   {
@@ -559,7 +610,14 @@
     "grammar_notes_ru": "Мн. ч.: тамар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tam-ex-1",
+        "sentence_lez": "Адаз чӀехи там аквазва.",
+        "translation_ru": "Он видит большой лес.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "там"
   },
   {
@@ -570,7 +628,14 @@
     "grammar_notes_ru": "Мн. ч.: гьуьлер.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "hul-ex-1",
+        "sentence_lez": "ЧӀулав гьуьл.",
+        "translation_ru": "Чёрное море.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гьуьл"
   },
   {
@@ -581,7 +646,14 @@
     "grammar_notes_ru": "Мн. ч.: гьаятар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "hayat-ex-1",
+        "sentence_lez": "Гьаятда кицӀ ва кац ава.",
+        "translation_ru": "Во дворе есть собака и кошка.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гьая́т"
   },
   {
@@ -592,7 +664,17 @@
     "grammar_notes_ru": "Рак ахъаюн — открыть дверь; рак акьалун — закрыть дверь.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "rak-ex-1",
+        "sentence_lez": "Кьве хилен рак.",
+        "translation_ru": "Двустворчатая дверь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "рак"
   },
   {
@@ -603,7 +685,14 @@
     "grammar_notes_ru": "Мн. ч.: дакӀарар. Синоним: пенжер.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dakar-ex-1",
+        "sentence_lez": "ДакӀардиз килиг.",
+        "translation_ru": "Посмотри в окно.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "дакӀа́р"
   },
   {
@@ -614,7 +703,17 @@
     "grammar_notes_ru": "КӀвалин къав — крыша дома.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "qav-ex-1",
+        "sentence_lez": "КӀвалин къав кӀватна.",
+        "translation_ru": "Крыша дома провалилась.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "къав"
   },
   {
@@ -625,7 +724,14 @@
     "grammar_notes_ru": "Синоним: школа (из русского).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "mekteb-ex-1",
+        "sentence_lez": "Зун мектебдиз физва.",
+        "translation_ru": "Я иду в школу.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "мекте́б"
   },
   {
@@ -636,7 +742,14 @@
     "grammar_notes_ru": "Мн. ч.: туьквенар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tukven-ex-1",
+        "sentence_lez": "Ам туьквендиз физва.",
+        "translation_ru": "Она идёт в магазин.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "туькве́н"
   },
   {
@@ -647,7 +760,14 @@
     "grammar_notes_ru": "Мн. ч.: базарар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "bazar-ex-1",
+        "sentence_lez": "Куьн базардиз физва.",
+        "translation_ru": "Вы идёте на базар.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "база́р"
   },
   {
@@ -658,7 +778,14 @@
     "grammar_notes_ru": "Мн. ч.: мискӀинар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "miskin-ex-1",
+        "sentence_lez": "Им мискӀин я.",
+        "translation_ru": "Это мечеть.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "мискӀи́н"
   },
   {
@@ -669,7 +796,14 @@
     "grammar_notes_ru": "Мн. ч.: яйлахар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "yaylax-ex-1",
+        "sentence_lez": "Яйлахда гзаф хпер ва цӀегьер ава.",
+        "translation_ru": "На горном пастбище много овец и коз.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "яйла́х"
   },
   {
@@ -680,7 +814,14 @@
     "grammar_notes_ru": "Мн. ч.: ватандашар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "vatandash-ex-1",
+        "sentence_lez": "Им ватандаш я.",
+        "translation_ru": "Это гражданин.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "ватанда́ш"
   },
   {
@@ -691,7 +832,17 @@
     "grammar_notes_ru": "Мн. ч.: кеспияр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "kespi-ex-1",
+        "sentence_lez": "Ам ви кеспи туш.",
+        "translation_ru": "Это не твоё дело.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "кеспи́"
   },
   {
@@ -702,7 +853,14 @@
     "grammar_notes_ru": "Вариант: духтир. Мн. ч.: духтурар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "duxtur-ex-1",
+        "sentence_lez": "Зи вах духтур я.",
+        "translation_ru": "Моя сестра — врач.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "духту́р"
   },
   {
@@ -713,7 +871,14 @@
     "grammar_notes_ru": "Мн. ч.: чубанар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "chuban-ex-1",
+        "sentence_lez": "Им чубан я.",
+        "translation_ru": "Это пастух.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "чуба́н"
   },
   {
@@ -724,7 +889,14 @@
     "grammar_notes_ru": "Мн. ч.: мукьвабур.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "muqvadi-ex-1",
+        "sentence_lez": "Им мукьвади я.",
+        "translation_ru": "Это родственник.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "мукьвади́"
   },
   {
@@ -735,7 +907,14 @@
     "grammar_notes_ru": "Мн. ч.: дагъвияр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "daghvi-ex-1",
+        "sentence_lez": "Им дагъви я.",
+        "translation_ru": "Это горец.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "дагъви́"
   },
   {

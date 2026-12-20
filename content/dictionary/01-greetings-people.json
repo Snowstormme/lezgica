@@ -547,7 +547,17 @@
     "grammar_notes_ru": "Мн. ч.: итимар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "itim-ex-1",
+        "sentence_lez": "Таниш хьухь, им зи итим я.",
+        "translation_ru": "Познакомься, это мой муж.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "ити́м"
   },
   {
@@ -558,7 +568,14 @@
     "grammar_notes_ru": "Мн. ч.: дишегьлияр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dishegli-ex-1",
+        "sentence_lez": "Им дишегьли я.",
+        "translation_ru": "Это женщина.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "дишегьли́"
   },
   {
@@ -569,7 +586,17 @@
     "grammar_notes_ru": "Паб-гъуьл — супруги (жена и муж).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "pab-ex-1",
+        "sentence_lez": "Паб гъанвай.",
+        "translation_ru": "Женатый.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "паб"
   },
   {
@@ -580,7 +607,14 @@
     "grammar_notes_ru": "Мн. ч.: гъуьлер. Гъуьлуьз фин — выйти замуж.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "ghul-ex-1",
+        "sentence_lez": "Им гъуьл я.",
+        "translation_ru": "Это муж.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гъуьл"
   },
   {
@@ -591,7 +625,14 @@
     "grammar_notes_ru": "Мн. ч.: аялар (дети).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "ayal-ex-1",
+        "sentence_lez": "ГъвечӀи аял ксузва.",
+        "translation_ru": "Маленький ребёнок спит.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "ая́л"
   },
   {
@@ -602,7 +643,14 @@
     "grammar_notes_ru": "Мн. ч.: хтулар. В словаре также: ребёнок брата или сестры (племянник).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "xtul-ex-1",
+        "sentence_lez": "Им хтул я.",
+        "translation_ru": "Это внук.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "хтул"
   },
   {
@@ -613,7 +661,14 @@
     "grammar_notes_ru": "Мать отца или матери. Синоним: чӀехи диде.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "bade-ex-1",
+        "sentence_lez": "Им баде я.",
+        "translation_ru": "Это бабушка.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "баде́"
   },
   {
@@ -642,7 +697,14 @@
     "grammar_notes_ru": "Мн. ч.: езнеяр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "yezne-ex-1",
+        "sentence_lez": "Им езне я.",
+        "translation_ru": "Это зять.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "езне́"
   },
   {
@@ -653,7 +715,14 @@
     "grammar_notes_ru": "Мн. ч.: къарияр. Къари-къужа — старик со старухой.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "qari-ex-1",
+        "sentence_lez": "Им къари я.",
+        "translation_ru": "Это старушка.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "къари́"
   },
   {
@@ -664,7 +733,14 @@
     "grammar_notes_ru": "Мн. ч.: къужаяр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "quzha-ex-1",
+        "sentence_lez": "Къужадин кьил рехи я.",
+        "translation_ru": "Голова старика седая.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "къужа́"
   },
   {
@@ -693,7 +769,14 @@
     "grammar_notes_ru": "Вариант: жемият. Мн. ч.: жемятар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "zhemyat-ex-1",
+        "sentence_lez": "Им жемят я.",
+        "translation_ru": "Это общество.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "жемя́т"
   },
   {
@@ -704,7 +787,17 @@
     "grammar_notes_ru": "Мн. ч.: етимар. Етим аял — ребёнок-сирота.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "yetim-ex-1",
+        "sentence_lez": "Касни авачир етим.",
+        "translation_ru": "Круглый сирота.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "ети́м"
   },
   {
@@ -715,7 +808,17 @@
     "grammar_notes_ru": "Мн. ч.: юлдашар. Уьмуьрдин юлдаш — спутник жизни (супруг, супруга).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "yuldash-ex-1",
+        "sentence_lez": "Рекье чахъ мад юлдашар агалтна.",
+        "translation_ru": "В пути к нам присоединились ещё товарищи.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "юлда́ш"
   },
   {
@@ -726,7 +829,14 @@
     "grammar_notes_ru": "Мн. ч.: суварар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "suvar-ex-1",
+        "sentence_lez": "Хуьре чӀехи сувар ава.",
+        "translation_ru": "В селе большой праздник.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "сува́р"
   },
   {
@@ -737,7 +847,14 @@
     "grammar_notes_ru": "Мн. ч.: гатфарар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "gatfar-ex-1",
+        "sentence_lez": "Чими гатфар ва чими гад.",
+        "translation_ru": "Тёплая весна и тёплое лето.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гатфа́р"
   },
   {
@@ -748,7 +865,14 @@
     "grammar_notes_ru": "Косвенная основа: гат-. Гатун — летний (гатун рагъ — летнее солнце).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "gad-ex-1",
+        "sentence_lez": "Гад алукьна.",
+        "translation_ru": "Наступило лето.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гад"
   },
   {
@@ -759,7 +883,14 @@
     "grammar_notes_ru": "Мн. ч.: зулар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "zul-ex-1",
+        "sentence_lez": "Зул алукьна.",
+        "translation_ru": "Наступила осень.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "зул"
   },
   {
@@ -770,7 +901,17 @@
     "grammar_notes_ru": "Косвенная основа: хъуьтӀуь-. ХъуьтӀуьз — зимой; хъуьтӀуьн йифер — зимние ночи.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "qud-ex-1",
+        "sentence_lez": "Кьуьд алукьна.",
+        "translation_ru": "Наступила зима.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "кьуьд"
   },
   {
@@ -781,7 +922,14 @@
     "grammar_notes_ru": "Мн. ч.: гьафтеяр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "hafte-ex-1",
+        "sentence_lez": "Гьафтеда ирид югъ ава.",
+        "translation_ru": "В неделе семь дней.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гьафте́"
   },
   {
@@ -792,7 +940,14 @@
     "grammar_notes_ru": "Устар. вариант: иснейи.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "islen-ex-1",
+        "sentence_lez": "Къе ислен я.",
+        "translation_ru": "Сегодня понедельник.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "исле́н"
   },
   {
@@ -802,7 +957,14 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "salasa-ex-1",
+        "sentence_lez": "Пака саласа я.",
+        "translation_ru": "Завтра вторник.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "саласа́",
     "grammar_notes_ru": "Второй день недели, следующий за понедельником."
   },
@@ -831,7 +993,14 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "xemis-ex-1",
+        "sentence_lez": "Къе хемис я.",
+        "translation_ru": "Сегодня четверг.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "хеми́с",
     "grammar_notes_ru": "Четвёртый день недели, между средой и пятницей."
   },
@@ -861,7 +1030,14 @@
     "grammar_notes_ru": "Киш югъ — суббота (субботний день).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "kish-ex-1",
+        "sentence_lez": "Пака киш я.",
+        "translation_ru": "Завтра суббота.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "киш"
   },
   {
@@ -871,7 +1047,14 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "gyad-ex-1",
+        "sentence_lez": "Къе гьяд я.",
+        "translation_ru": "Сегодня воскресенье.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гьяд",
     "grammar_notes_ru": "Седьмой, выходной день недели."
   },
@@ -883,7 +1066,17 @@
     "grammar_notes_ru": "Мн. ч.: варцар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "varz-ex-1",
+        "sentence_lez": "Варз акъатна.",
+        "translation_ru": "Кончился месяц.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "варз"
   },
   {
@@ -893,7 +1086,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-akun-ex-1",
+        "sentence_lez": "Акун лазим я.",
+        "translation_ru": "Нужно видеть.",
+        "status": "published"
+      }
+    ],
     "grammar_notes_ru": "Основа: ва-/вад-. Ахьтин глагол — см. словарь: «акун».",
     "transcription_ru": "аку́н"
   },
@@ -904,7 +1104,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-ksun-ex-1",
+        "sentence_lez": "Ксун лазим я.",
+        "translation_ru": "Нужно спать.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "ксун",
     "grammar_notes_ru": "Находиться в состоянии сна, отдыхать ночью."
   },
@@ -915,7 +1122,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-acukhun-ex-1",
+        "sentence_lez": "КӀвале ацукьун.",
+        "translation_ru": "Сидеть дома.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "ацукьу́н",
     "grammar_notes_ru": "Принимать сидячее положение, садиться."
   },
@@ -926,7 +1140,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-atun-ex-1",
+        "sentence_lez": "Атун лазим я.",
+        "translation_ru": "Нужно приходить.",
+        "status": "published"
+      }
+    ],
     "grammar_notes_ru": "Буд. вр.: къведа; прош.: атана; повелит.: ша.",
     "transcription_ru": "ату́н"
   },

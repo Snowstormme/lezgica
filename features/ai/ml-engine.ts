@@ -544,11 +544,16 @@ const LEZ_VERB_TO_RU_CONJUGATION: Record<string, Record<RuPerson, string[]>> = {
   'яшамиш жезва': { '1sg': ['живу'], '2sg': ['живёшь'], '3sg': ['живёт'], '1pl': ['живём'], '2pl': ['живёте'], '3pl': ['живут'] },
   'яшамиш жезвач': { '1sg': ['не', 'живу'], '2sg': ['не', 'живёшь'], '3sg': ['не', 'живёт'], '1pl': ['не', 'живём'], '2pl': ['не', 'живёте'], '3pl': ['не', 'живут'] },
   ксузва: { '1sg': ['сплю'], '2sg': ['спишь'], '3sg': ['спит'], '1pl': ['спим'], '2pl': ['спите'], '3pl': ['спят'] },
+  ксузвач: { '1sg': ['не', 'сплю'], '2sg': ['не', 'спишь'], '3sg': ['не', 'спит'], '1pl': ['не', 'спим'], '2pl': ['не', 'спите'], '3pl': ['не', 'спят'] },
   кӀелзава: { '1sg': ['читаю'], '2sg': ['читаешь'], '3sg': ['читает'], '1pl': ['читаем'], '2pl': ['читаете'], '3pl': ['читают'] },
   кӀелзавач: { '1sg': ['не', 'читаю'], '2sg': ['не', 'читаешь'], '3sg': ['не', 'читает'], '1pl': ['не', 'читаем'], '2pl': ['не', 'читаете'], '3pl': ['не', 'читают'] },
+  кӀелзавани: { '1sg': ['читаю'], '2sg': ['читаешь'], '3sg': ['читает'], '1pl': ['читаем'], '2pl': ['читаете'], '3pl': ['читают'] },
   кхьизва: { '1sg': ['пишу'], '2sg': ['пишешь'], '3sg': ['пишет'], '1pl': ['пишем'], '2pl': ['пишете'], '3pl': ['пишут'] },
+  кхьизвач: { '1sg': ['не', 'пишу'], '2sg': ['не', 'пишешь'], '3sg': ['не', 'пишет'], '1pl': ['не', 'пишем'], '2pl': ['не', 'пишете'], '3pl': ['не', 'пишут'] },
   чирзава: { '1sg': ['учу'], '2sg': ['учишь'], '3sg': ['учит'], '1pl': ['учим'], '2pl': ['учите'], '3pl': ['учат'] },
+  чирзавач: { '1sg': ['не', 'учу'], '2sg': ['не', 'учишь'], '3sg': ['не', 'учит'], '1pl': ['не', 'учим'], '2pl': ['не', 'учите'], '3pl': ['не', 'учат'] },
   рахазва: { '1sg': ['говорю'], '2sg': ['говоришь'], '3sg': ['говорит'], '1pl': ['говорим'], '2pl': ['говорите'], '3pl': ['говорят'] },
+  рахазвач: { '1sg': ['не', 'говорю'], '2sg': ['не', 'говоришь'], '3sg': ['не', 'говорит'], '1pl': ['не', 'говорим'], '2pl': ['не', 'говорите'], '3pl': ['не', 'говорят'] },
   къачузва: { '1sg': ['беру'], '2sg': ['берёшь'], '3sg': ['берёт'], '1pl': ['берём'], '2pl': ['берёте'], '3pl': ['берут'] },
   гузва: { '1sg': ['даю'], '2sg': ['даёшь'], '3sg': ['даёт'], '1pl': ['даём'], '2pl': ['даёте'], '3pl': ['дают'] },
   'кӀвалах ийизва': { '1sg': ['работаю'], '2sg': ['работаешь'], '3sg': ['работает'], '1pl': ['работаем'], '2pl': ['работаете'], '3pl': ['работают'] },
@@ -566,7 +571,291 @@ const LEZ_EXISTENTIAL_LOCATIVES = new Set([
   'цава',
   'яйлахда',
   'ина',
+  'ана',
+  'багъда',
+  'мектебда',
 ]);
+
+type RuGenderNum = 'm' | 'f' | 'n' | 'pl';
+
+const RU_PLURAL_A_NOUNS = new Set([
+  'слова',
+  'окна',
+  'дела',
+  'места',
+  'озёра',
+  'моря',
+  'поля',
+  'деревья',
+  'братья',
+  'друзья',
+  'сыновья',
+  'стулья',
+  'листья',
+  'крылья',
+  'перья',
+  'облака',
+  'глаза',
+  'дома',
+  'леса',
+  'города',
+  'голоса',
+  'вечера',
+]);
+
+const RU_MASC_A_NOUNS = new Set(['папа', 'дедушка', 'дядя', 'мужчина', 'юноша']);
+
+const RU_FEM_SOFT_SIGN_NOUNS = new Set([
+  'ночь',
+  'дочь',
+  'мать',
+  'лошадь',
+  'мышь',
+  'тетрадь',
+  'жизнь',
+  'осень',
+  'соль',
+  'дверь',
+  'кровать',
+  'радость',
+  'боль',
+  'болезнь',
+  'любовь',
+  'кровь',
+  'морковь',
+  'степь',
+  'тень',
+  'пыль',
+  'цепь',
+]);
+
+const RU_SOFT_N_ADJ_STEMS = new Set([
+  'син',
+  'зимн',
+  'летн',
+  'осенн',
+  'весенн',
+  'утренн',
+  'вечерн',
+  'ранн',
+  'поздн',
+  'верхн',
+  'нижн',
+  'передн',
+  'задн',
+  'средн',
+  'дальн',
+  'ближн',
+  'соседн',
+  'последн',
+  'древн',
+  'домашн',
+]);
+
+const RU_POSSESSIVE_FORMS: Record<
+  string,
+  { m: string; f: string; fAcc: string; n: string; pl: string }
+> = {
+  мой: { m: 'мой', f: 'моя', fAcc: 'мою', n: 'моё', pl: 'мои' },
+  моя: { m: 'мой', f: 'моя', fAcc: 'мою', n: 'моё', pl: 'мои' },
+  моё: { m: 'мой', f: 'моя', fAcc: 'мою', n: 'моё', pl: 'мои' },
+  мои: { m: 'мой', f: 'моя', fAcc: 'мою', n: 'моё', pl: 'мои' },
+  твой: { m: 'твой', f: 'твоя', fAcc: 'твою', n: 'твоё', pl: 'твои' },
+  твоя: { m: 'твой', f: 'твоя', fAcc: 'твою', n: 'твоё', pl: 'твои' },
+  твоё: { m: 'твой', f: 'твоя', fAcc: 'твою', n: 'твоё', pl: 'твои' },
+  твои: { m: 'твой', f: 'твоя', fAcc: 'твою', n: 'твоё', pl: 'твои' },
+  наш: { m: 'наш', f: 'наша', fAcc: 'нашу', n: 'наше', pl: 'наши' },
+  наша: { m: 'наш', f: 'наша', fAcc: 'нашу', n: 'наше', pl: 'наши' },
+  наше: { m: 'наш', f: 'наша', fAcc: 'нашу', n: 'наше', pl: 'наши' },
+  наши: { m: 'наш', f: 'наша', fAcc: 'нашу', n: 'наше', pl: 'наши' },
+  ваш: { m: 'ваш', f: 'ваша', fAcc: 'вашу', n: 'ваше', pl: 'ваши' },
+  ваша: { m: 'ваш', f: 'ваша', fAcc: 'вашу', n: 'ваше', pl: 'ваши' },
+  ваше: { m: 'ваш', f: 'ваша', fAcc: 'вашу', n: 'ваше', pl: 'ваши' },
+  ваши: { m: 'ваш', f: 'ваша', fAcc: 'вашу', n: 'ваше', pl: 'ваши' },
+  этот: { m: 'этот', f: 'эта', fAcc: 'эту', n: 'это', pl: 'эти' },
+  эта: { m: 'этот', f: 'эта', fAcc: 'эту', n: 'это', pl: 'эти' },
+  это: { m: 'этот', f: 'эта', fAcc: 'эту', n: 'это', pl: 'эти' },
+  эти: { m: 'этот', f: 'эта', fAcc: 'эту', n: 'это', pl: 'эти' },
+};
+
+const RU_NON_NOUN_TOKENS = new Set([
+  'я', 'ты', 'он', 'она', 'оно', 'мы', 'вы', 'они',
+  'меня', 'тебя', 'его', 'её', 'нас', 'вас', 'их',
+  'у', 'в', 'на', 'к', 'с', 'из', 'от', 'до', 'по', 'за', 'о', 'и', 'а', 'но', 'не', 'нет', 'есть',
+  'два', 'две', 'три', 'четыре', 'пять', 'шесть', 'семь', 'восемь', 'девять', 'десять',
+  'очень', 'там', 'здесь', 'туда', 'сюда', 'сегодня', 'завтра', 'вчера', 'всегда', 'часто',
+]);
+
+function parseRuAdjectiveStem(word: string): { stem: string; mascEnding: 'ый' | 'ой' | 'ий' } | null {
+  const w = word.toLowerCase();
+  if (w.length < 4 || RU_POSSESSIVE_FORMS[w]) return null;
+  if (w.endsWith('ый')) return { stem: w.slice(0, -2), mascEnding: 'ый' };
+  if (w.endsWith('ой')) return { stem: w.slice(0, -2), mascEnding: 'ой' };
+  if (w.endsWith('ий')) return { stem: w.slice(0, -2), mascEnding: 'ий' };
+  for (const suf of ['ая', 'яя', 'ое', 'ее', 'ые', 'ие', 'ую', 'юю']) {
+    if (w.endsWith(suf) && w.length >= suf.length + 2) {
+      const stem = w.slice(0, -suf.length);
+      if (RU_SOFT_N_ADJ_STEMS.has(stem) || /[гкхжшщч]$/.test(stem)) {
+        return { stem, mascEnding: stem === 'больш' ? 'ой' : 'ий' };
+      }
+      return { stem, mascEnding: 'ый' };
+    }
+  }
+  return null;
+}
+
+function inflectRuAdjective(
+  parsed: { stem: string; mascEnding: 'ый' | 'ой' | 'ий' },
+  gn: RuGenderNum,
+  accusative: boolean,
+  genitivePlural = false
+): string {
+  const { stem, mascEnding } = parsed;
+  const isSoftN = RU_SOFT_N_ADJ_STEMS.has(stem);
+  const isVelar = /[гкх]$/.test(stem);
+  const isHush = /[жшщч]$/.test(stem);
+
+  if (genitivePlural) {
+    return `${stem}${isSoftN || isVelar || isHush ? 'их' : 'ых'}`;
+  }
+  if (gn === 'm') return `${stem}${mascEnding}`;
+  if (gn === 'f') {
+    if (accusative) return `${stem}${isSoftN ? 'юю' : 'ую'}`;
+    return `${stem}${isSoftN ? 'яя' : 'ая'}`;
+  }
+  if (gn === 'n') {
+    if (isSoftN || isHush) return `${stem}${stem === 'больш' ? 'ое' : 'ее'}`;
+    return `${stem}ое`;
+  }
+  // plural
+  return `${stem}${isSoftN || isVelar || isHush ? 'ие' : 'ые'}`;
+}
+
+function classifyRuNoun(word: string): RuGenderNum | null {
+  const w = word.toLowerCase();
+  if (!w || w.startsWith('[') || RU_NON_NOUN_TOKENS.has(w) || RU_POSSESSIVE_FORMS[w]) return null;
+  if (parseRuAdjectiveStem(w)) return null;
+  // Common finite verb endings
+  if (/(?:ю|ешь|ёшь|ет|ёт|ем|ём|ете|ёте|ут|ют|ат|ят|ал|ала|али|ить|ать|еть)$/u.test(w) &&
+      !w.endsWith('мя') && w !== 'лето' && w !== 'село') {
+    if (/(?:хочу|хочешь|хочет|хотим|хотите|хотят|вижу|видишь|видит|видим|видите|видят|знаю|знаешь|знает|знаем|знаете|знают|ем|ешь|ест|едим|едите|едят|пью|пьёшь|пьёт|пьём|пьёте|пьют|иду|идёшь|идёт|идём|идёте|идут|живу|живёшь|живёт|живём|живёте|живут|сплю|спишь|спит|спим|спите|спят|читаю|читаешь|читает|читаем|читаете|читают|пишу|пишешь|пишет|пишем|пишете|пишут|учу|учишь|учит|учим|учите|учат|говорю|говоришь|говорит|говорим|говорите|говорят|беру|берёшь|берёт|берём|берёте|берут|даю|даёшь|даёт|даём|даёте|дают)$/u.test(w)) {
+      return null;
+    }
+  }
+  if (RU_PLURAL_A_NOUNS.has(w)) return 'pl';
+  if (RU_MASC_A_NOUNS.has(w)) return 'm';
+  if (RU_FEM_SOFT_SIGN_NOUNS.has(w)) return 'f';
+  if (w.endsWith('о') || w.endsWith('е') || w.endsWith('ё') || w.endsWith('мя')) return 'n';
+  if (w.endsWith('а') || w.endsWith('я')) return 'f';
+  if ((w.endsWith('ы') || w.endsWith('и')) && w.length >= 3) return 'pl';
+  return 'm';
+}
+
+function inflectRuNounPaucalGenSg(word: string, gn: RuGenderNum): string {
+  const w = word.toLowerCase();
+  if (w === 'яблоко' || w === 'яблоки') return 'яблока';
+  if (w === 'человек' || w === 'люди') return 'человека';
+  if (w === 'год' || w === 'годы') return 'года';
+  if (gn === 'f') {
+    if (w.endsWith('ка') || w.endsWith('га') || w.endsWith('ха') || w.endsWith('жа') || w.endsWith('ша') || w.endsWith('ча') || w.endsWith('ща')) {
+      return `${w.slice(0, -1)}и`;
+    }
+    if (w.endsWith('а')) return `${w.slice(0, -1)}ы`;
+    if (w.endsWith('я')) return `${w.slice(0, -1)}и`;
+  }
+  if (gn === 'n') {
+    if (w.endsWith('о')) return `${w.slice(0, -1)}а`;
+    if (w.endsWith('е')) return `${w.slice(0, -1)}я`;
+  }
+  if (gn === 'm') {
+    if (w.endsWith('ь') || w.endsWith('й')) return `${w.slice(0, -1)}я`;
+    if (/[бвгдзклмнпрстфхцчшщ]$/u.test(w)) return `${w}а`;
+  }
+  return w;
+}
+
+function applyRussianNounPhraseAgreement(
+  rawWords: string[],
+  transitiveObjectStartIdx: number | null
+): string[] {
+  const words = [...rawWords];
+
+  for (let i = 0; i < words.length; i++) {
+    const noun = words[i]!;
+    const gn = classifyRuNoun(noun);
+    if (!gn) continue;
+
+    const nounLower = noun.toLowerCase();
+    const isDirectObj =
+      transitiveObjectStartIdx !== null && i >= transitiveObjectStartIdx;
+
+    // Check paucal numeral (два/две/три/четыре) immediately before [optional adj] + noun
+    const prev1 = i >= 1 ? words[i - 1]!.toLowerCase() : '';
+    const prev2 = i >= 2 ? words[i - 2]!.toLowerCase() : '';
+    const prev1Adj = prev1 ? parseRuAdjectiveStem(prev1) : null;
+    const paucalAt1 = ['два', 'две', 'три', 'четыре'].includes(prev1);
+    const paucalAt2 = prev1Adj !== null && ['два', 'две', 'три', 'четыре'].includes(prev2);
+
+    if (paucalAt1 || paucalAt2) {
+      const numIdx = paucalAt1 ? i - 1 : i - 2;
+      if (words[numIdx]!.toLowerCase() === 'два' || words[numIdx]!.toLowerCase() === 'две') {
+        words[numIdx] = gn === 'f' ? 'две' : 'два';
+      }
+      if (paucalAt2 && prev1Adj) {
+        words[i - 1] = inflectRuAdjective(prev1Adj, gn, false, true);
+      }
+      words[i] = inflectRuNounPaucalGenSg(nounLower, gn);
+      continue;
+    }
+
+    // Kinship collocation: маленький/большой + брат/сестра -> младший/старший
+    if (prev1Adj && (nounLower === 'сестра' || nounLower === 'брат')) {
+      if (prev1Adj.stem === 'маленьк') {
+        prev1Adj.stem = 'младш';
+        prev1Adj.mascEnding = 'ий';
+      } else if (prev1Adj.stem === 'больш') {
+        prev1Adj.stem = 'старш';
+        prev1Adj.mascEnding = 'ий';
+      }
+    }
+
+    // Inflect feminine singular noun in accusative direct object position (груша -> грушу, вода -> воду)
+    if (isDirectObj && gn === 'f') {
+      if (nounLower.endsWith('а')) {
+        words[i] = `${nounLower.slice(0, -1)}у`;
+      } else if (nounLower.endsWith('я')) {
+        words[i] = `${nounLower.slice(0, -1)}ю`;
+      }
+    }
+
+    // Agree preceding adjective(s) and possessive/demonstrative determiners
+    for (let j = i - 1; j >= Math.max(0, i - 2); j--) {
+      const mod = words[j]!.toLowerCase();
+      const poss = RU_POSSESSIVE_FORMS[mod];
+      if (poss) {
+        words[j] =
+          gn === 'f'
+            ? isDirectObj
+              ? poss.fAcc
+              : poss.f
+            : gn === 'n'
+              ? poss.n
+              : gn === 'pl'
+                ? poss.pl
+                : poss.m;
+        continue;
+      }
+      const adj = parseRuAdjectiveStem(mod);
+      if (adj) {
+        words[j] = inflectRuAdjective(adj, gn, isDirectObj && gn === 'f', false);
+        continue;
+      }
+      break;
+    }
+  }
+
+  return words;
+}
 
 export function getMlModelMetadata() {
   return {
@@ -1147,11 +1436,14 @@ export function runDatabaseMlTranslation(
   }
 
   // Apply case-aware Lezgi SOV/OSV -> Russian SVO reordering + subject-verb person agreement for LEZ -> RU
+  let lezToRuTransitiveObjStartIdx: number | null = null;
   if (direction === 'lez_to_ru' && orderedChunks.length >= 3) {
     const firstSrc = segments[0]?.sourceLabel ?? '';
     const secondSrc = segments[1]?.sourceLabel ?? '';
     const lastSrc = segments[segments.length - 1]?.sourceLabel ?? '';
     const lastChunk = orderedChunks[orderedChunks.length - 1]!;
+    const isTransitiveLezVerb =
+      LEZ_ERGATIVE_VERBS.has(lastSrc) || LEZ_DATIVE_VERBS.has(lastSrc);
 
     if (LEZ_VERB_TO_RU_CONJUGATION[lastSrc]) {
       const requiredCase: LezPronounCase = LEZ_DATIVE_VERBS.has(lastSrc)
@@ -1173,6 +1465,9 @@ export function runDatabaseMlTranslation(
           conjugated,
           ...orderedChunks.slice(1, -1),
         ];
+        if (isTransitiveLezVerb) {
+          lezToRuTransitiveObjStartIdx = 1 + conjugated.length;
+        }
       } else if (
         secondPerson &&
         secondCase === requiredCase &&
@@ -1190,6 +1485,9 @@ export function runDatabaseMlTranslation(
           ruObject,
           ...orderedChunks.slice(2, -1),
         ];
+        if (isTransitiveLezVerb) {
+          lezToRuTransitiveObjStartIdx = 1 + conjugated.length;
+        }
       }
       // Otherwise: grammatical case evidence cannot safely identify the subject — preserve conservative order without inventing roles.
     } else if (
@@ -1215,8 +1513,12 @@ export function runDatabaseMlTranslation(
     }
   }
 
-  // Restore canonical Lezgi/Russian surface tokens
-  const surfaceWords = orderedChunks.flat().map((t) => dirStats.tokenSurface[t] ?? t);
+  // Restore canonical Lezgi/Russian surface tokens (+ Russian NP gender/number/accusative agreement for LEZ -> RU)
+  const rawSurfaceWords = orderedChunks.flat().map((t) => dirStats.tokenSurface[t] ?? t);
+  const surfaceWords =
+    direction === 'lez_to_ru'
+      ? applyRussianNounPhraseAgreement(rawSurfaceWords, lezToRuTransitiveObjStartIdx)
+      : rawSurfaceWords;
   const translatedText = formatSentenceCase(surfaceWords, trimmed);
 
   const alignments: MlTokenAlignment[] = segments.map((seg, idx) => {

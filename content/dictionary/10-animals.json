@@ -997,7 +997,17 @@
     "image_path": "/images/animals/animal-cicib.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-cicib-ex-1",
+        "sentence_lez": "ЦицӀиб хьтин.",
+        "translation_ru": "Как цыплёнок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
   },
   {
     "slug": "animal-tay",
@@ -1009,7 +1019,17 @@
     "image_path": "/images/animals/animal-tay.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-tay-ex-1",
+        "sentence_lez": "Хвара тай хана.",
+        "translation_ru": "Кобыла ожеребилась.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
   },
   {
     "slug": "animal-qun",
@@ -1021,7 +1041,14 @@
     "image_path": "/images/animals/animal-qun.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-qun-ex-1",
+        "sentence_lez": "Им кьун я.",
+        "translation_ru": "Это козёл.",
+        "status": "published"
+      }
+    ]
   },
   {
     "slug": "animal-kulu",
@@ -1033,7 +1060,14 @@
     "image_path": "/images/animals/animal-kulu.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-kulu-ex-1",
+        "sentence_lez": "Им кулу я.",
+        "translation_ru": "Это индюк.",
+        "status": "published"
+      }
+    ]
   },
   {
     "slug": "animal-qarquluv",
@@ -1045,7 +1079,14 @@
     "image_path": "/images/animals/animal-qarquluv.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-qarquluv-ex-1",
+        "sentence_lez": "Им кьаркьулув я.",
+        "translation_ru": "Это летучая мышь.",
+        "status": "published"
+      }
+    ]
   },
   {
     "slug": "animal-suvan-cegh",
@@ -1069,7 +1110,14 @@
     "image_path": "/images/animals/animal-durna.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-durna-ex-1",
+        "sentence_lez": "Им дурна я.",
+        "translation_ru": "Это журавль.",
+        "status": "published"
+      }
+    ]
   },
   {
     "slug": "animal-qugh",
@@ -1081,7 +1129,14 @@
     "image_path": "/images/animals/animal-qugh.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-qugh-ex-1",
+        "sentence_lez": "Им къугъ я.",
+        "translation_ru": "Это лебедь.",
+        "status": "published"
+      }
+    ]
   },
   {
     "slug": "animal-kukup",
@@ -1093,7 +1148,14 @@
     "image_path": "/images/animals/animal-kukup.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-kukup-ex-1",
+        "sentence_lez": "Им кукупӀ я.",
+        "translation_ru": "Это кукушка.",
+        "status": "published"
+      }
+    ]
   },
   {
     "slug": "animal-tvet",
@@ -1105,7 +1167,17 @@
     "image_path": "/images/animals/animal-tvet.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-tvet-ex-1",
+        "sentence_lez": "БалкӀандин тӀветӀ.",
+        "translation_ru": "Лошадиная муха.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
   },
   {
     "slug": "animal-cic",
@@ -1117,6 +1189,16 @@
     "image_path": "/images/animals/animal-cic.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-cic-ex-1",
+        "sentence_lez": "ЧӀулав цӀицӀ.",
+        "translation_ru": "Сверчок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
   }
 ]

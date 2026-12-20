@@ -547,7 +547,17 @@
     "grammar_notes_ru": "Мн. ч.: азарар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "azar-ex-1",
+        "sentence_lez": "Азар акъатна.",
+        "translation_ru": "Появилась болезнь, распространилась эпидемия.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "аза́р"
   },
   {
@@ -558,7 +568,14 @@
     "grammar_notes_ru": "Бизар хьун — надоесть, наскучить; бизар авун — надоедать кому-то.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "bizar-ex-1",
+        "sentence_lez": "Зун бизар хьана.",
+        "translation_ru": "Я устал (мне надоело).",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "биза́р"
   },
   {
@@ -569,7 +586,17 @@
     "grammar_notes_ru": "Хъел атун — рассердиться, обидеться.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "xel-ex-1",
+        "sentence_lez": "Вуна заз хъел гъимир.",
+        "translation_ru": "Не зли меня.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "хъел"
   },
   {
@@ -580,7 +607,14 @@
     "grammar_notes_ru": "Образовано от «шад» (радостный) с суффиксом -вал.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "shadval-ex-1",
+        "sentence_lez": "Чи кӀвале мугьман чӀехи шадвал я.",
+        "translation_ru": "Гость в нашем доме — большая радость.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "шадва́л"
   },
   {
@@ -591,7 +625,14 @@
     "grammar_notes_ru": "Мн. ч.: рикӀер. Входит во множество выражений о чувствах.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "rik-ex-1",
+        "sentence_lez": "Адахъ хъсан рикӀ ава.",
+        "translation_ru": "У него доброе сердце.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "рикӏ"
   },
   {
@@ -602,7 +643,17 @@
     "grammar_notes_ru": "Мн. ч.: тӀалар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tal-ex-1",
+        "sentence_lez": "Вахъ вуч тӀал аватӀа, заз лагь.",
+        "translation_ru": "Какая твоя цель, каково твоё желание, скажи мне.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "тӏал"
   },
   {
@@ -613,7 +664,14 @@
     "grammar_notes_ru": "Мн. ч.: гъамар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "gham-ex-1",
+        "sentence_lez": "Гъам чӀугумир.",
+        "translation_ru": "Не печалься.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гъам"
   },
   {

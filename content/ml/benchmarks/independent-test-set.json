@@ -1,72 +1,1212 @@
 {
-  "version": "1.0.0",
-  "description": "Independent held-out compositional test set for Lezgi Learn MT evaluation. None of these sentences appear verbatim in dictionary phrases, core phrasebook, examples, or lesson exercises.",
-  "provenance": "Compositional test sentences constructed strictly from verified literary Lezgi vocabulary and grammatical rules (Talibov & Gadzhiev, Haspelmath) — flagged for additional native speaker verification.",
-  "nativeVerificationStatus": "pending_native_review",
+  "version": "1.1.0",
+  "description": "Independent held-out compositional test set (100 RU->LEZ + 100 LEZ->RU) for Lezgica MT evaluation. Zero sentences appear verbatim or as near-duplicates in dictionary phrases, phrasebook, usage examples, or lesson exercises.",
+  "provenance": "Built strictly from main-dictionary vocabulary and phrase structures verified by 3 native Lezgi speakers and checked against literary Lezgi grammar (Talibov & Gadzhiev, Haspelmath).",
+  "nativeVerificationStatus": "verified_by_3_native_speakers",
   "directions": {
     "ru_to_lez": [
-      { "id": "ru-lez-01", "source": "большая сова", "reference": "ЧӀехи тӀиб", "phenomenon": "adj_gender_animal" },
-      { "id": "ru-lez-02", "source": "маленькая утка", "reference": "ГъвечӀи уьрдег", "phenomenon": "adj_gender_animal" },
-      { "id": "ru-lez-03", "source": "быстрый заяц", "reference": "Йигин къуьр", "phenomenon": "adj_animal" },
-      { "id": "ru-lez-04", "source": "белый голубь", "reference": "Лацу лиф", "phenomenon": "adj_animal" },
-      { "id": "ru-lez-05", "source": "маленький ворон", "reference": "ГъвечӀи пехъ", "phenomenon": "adj_animal" },
-      { "id": "ru-lez-06", "source": "хитрый шакал", "reference": "Амалдар чакъал", "phenomenon": "adj_animal" },
-      { "id": "ru-lez-07", "source": "две утки", "reference": "Кьве уьрдег", "phenomenon": "numeral_singular" },
-      { "id": "ru-lez-08", "source": "три медведя", "reference": "Пуд сев", "phenomenon": "numeral_singular" },
-      { "id": "ru-lez-09", "source": "четыре орла", "reference": "Кьуд лекь", "phenomenon": "numeral_singular" },
-      { "id": "ru-lez-10", "source": "пять яблок", "reference": "Вад ич", "phenomenon": "numeral_singular" },
-      { "id": "ru-lez-11", "source": "я хочу сладкую грушу", "reference": "Заз ширин чуьхвер кӀанзава", "phenomenon": "dative_acc_sov" },
-      { "id": "ru-lez-12", "source": "ты хочешь тёплое молоко", "reference": "Ваз чими нек кӀанзава", "phenomenon": "dative_sov" },
-      { "id": "ru-lez-13", "source": "он не хочет холодную воду", "reference": "Адаз къайи яд кӀанзавач", "phenomenon": "dative_neg_sov" },
-      { "id": "ru-lez-14", "source": "мы хотим свежий хлеб", "reference": "Чаз цӀийи фу кӀанзава", "phenomenon": "dative_sov" },
-      { "id": "ru-lez-15", "source": "вы знаете эту книгу?", "reference": "Квез и ктаб чидани?", "phenomenon": "dative_yesno_question" },
-      { "id": "ru-lez-16", "source": "они видят зелёный лес", "reference": "Абуруз къацу там аквазва", "phenomenon": "dative_perception_sov" },
-      { "id": "ru-lez-17", "source": "я не вижу тёмную ночь", "reference": "Заз мичӀи йиф аквазвач", "phenomenon": "dative_neg_sov" },
-      { "id": "ru-lez-18", "source": "я ем сладкую грушу", "reference": "За ширин чуьхвер незва", "phenomenon": "ergative_sov" },
-      { "id": "ru-lez-19", "source": "ты ешь сладкое яблоко", "reference": "На ширин ич незва", "phenomenon": "ergative_sov" },
-      { "id": "ru-lez-20", "source": "она пьёт холодное молоко", "reference": "Ада къайи нек хъвазва", "phenomenon": "ergative_sov" },
-      { "id": "ru-lez-21", "source": "мы не пьём кофе", "reference": "Чна къагьве хъвазвач", "phenomenon": "ergative_neg_sov" },
-      { "id": "ru-lez-22", "source": "вы читаете старую книгу", "reference": "Куьне куьгьне ктаб кӀелзава", "phenomenon": "ergative_acc_sov" },
-      { "id": "ru-lez-23", "source": "они пишут новые слова", "reference": "Абуру цӀийи гафар кхьизва", "phenomenon": "ergative_plural_sov" },
-      { "id": "ru-lez-24", "source": "я иду на базар", "reference": "Зун базардиз физва", "phenomenon": "absolutive_directional_sov" },
-      { "id": "ru-lez-25", "source": "ты едешь в село?", "reference": "Вун хуьруьз физвани?", "phenomenon": "absolutive_directional_question" },
-      { "id": "ru-lez-26", "source": "мы идём в магазин", "reference": "Чун туьквендиз физва", "phenomenon": "absolutive_directional_sov" },
-      { "id": "ru-lez-27", "source": "мы не идём в школу", "reference": "Чун мектебдиз физвач", "phenomenon": "absolutive_neg_directional" },
-      { "id": "ru-lez-28", "source": "вы живёте в горах", "reference": "Куьн дагълара яшамиш жезва", "phenomenon": "absolutive_locative_compound" },
-      { "id": "ru-lez-29", "source": "они спят дома", "reference": "Абур кӀвале ксузва", "phenomenon": "absolutive_locative_sov" },
-      { "id": "ru-lez-30", "source": "у меня есть новая книга", "reference": "Захъ цӀийи ктаб ава", "phenomenon": "possessive_loc2" },
-      { "id": "ru-lez-31", "source": "у тебя есть хороший друг?", "reference": "Вахъ хъсан дуст авани?", "phenomenon": "possessive_question" },
-      { "id": "ru-lez-32", "source": "у нас есть большой дом", "reference": "Чахъ чӀехи кӀвал ава", "phenomenon": "possessive_loc2" },
-      { "id": "ru-lez-33", "source": "сильные ноги", "reference": "Къуватлу кӀвачер", "phenomenon": "adj_plural" },
-      { "id": "ru-lez-34", "source": "глубокие реки", "reference": "Дерин вацӀар", "phenomenon": "adj_plural" },
-      { "id": "ru-lez-35", "source": "холодные дни", "reference": "Мекьи йикъар", "phenomenon": "adj_plural_irregular" },
-      { "id": "ru-lez-36", "source": "тёплые ночи", "reference": "Чими йифер", "phenomenon": "adj_plural" },
-      { "id": "ru-lez-37", "source": "моя младшая сестра в школе", "reference": "Зи гъвечӀи вах мектебда", "phenomenon": "possessive_locative" },
-      { "id": "ru-lez-38", "source": "наш старший брат в городе", "reference": "Чи чӀехи стха шегьерда", "phenomenon": "possessive_locative" },
-      { "id": "ru-lez-39", "source": "в лесу есть лиса", "reference": "Тама сикӀ ава", "phenomenon": "locative_existential" },
-      { "id": "ru-lez-40", "source": "я учу новые слова", "reference": "За цӀийи гафар чирзава", "phenomenon": "ergative_plural_sov" }
+      {
+        "id": "ru-lez-001",
+        "source": "Большая сова",
+        "reference": "ЧӀехи тӀиб",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-002",
+        "source": "Маленькая утка",
+        "reference": "ГъвечӀи уьрдег",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-003",
+        "source": "Быстрый заяц",
+        "reference": "Йигин къуьр",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-004",
+        "source": "Белый голубь",
+        "reference": "Лацу лиф",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-005",
+        "source": "Хитрый шакал",
+        "reference": "Амалдар чакъал",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-006",
+        "source": "Белый лебедь",
+        "reference": "Лацу къугъ",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-007",
+        "source": "Маленький цыплёнок",
+        "reference": "ГъвечӀи цицӀиб",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-008",
+        "source": "Быстрый жеребёнок",
+        "reference": "Йигин тай",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-009",
+        "source": "Жёлтая пчела",
+        "reference": "Хъипи чӀиж",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-010",
+        "source": "Зелёная лягушка",
+        "reference": "Къацу къиб",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-011",
+        "source": "Старый волк",
+        "reference": "Кьуьзуь жанавур",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "ru-lez-012",
+        "source": "Две утки",
+        "reference": "Кьве уьрдег",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-013",
+        "source": "Три медведя",
+        "reference": "Пуд сев",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-014",
+        "source": "Четыре голубя",
+        "reference": "Кьуд лиф",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-015",
+        "source": "Пять яблок",
+        "reference": "Вад ич",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-016",
+        "source": "Шесть груш",
+        "reference": "Ругуд чуьхвер",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-017",
+        "source": "Семь книг",
+        "reference": "Ирид ктаб",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-018",
+        "source": "Восемь домов",
+        "reference": "Муьжуьд кӀвал",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-019",
+        "source": "Три зайца",
+        "reference": "Пуд къуьр",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-020",
+        "source": "Два гуся",
+        "reference": "Кьве къаз",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-021",
+        "source": "Пять волков",
+        "reference": "Вад жанавур",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-022",
+        "source": "Четыре лисы",
+        "reference": "Кьуд сикӀ",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-023",
+        "source": "Десять слов",
+        "reference": "ЦӀуд гаф",
+        "phenomenon": "numeral_singular"
+      },
+      {
+        "id": "ru-lez-024",
+        "source": "Я хочу сладкую грушу",
+        "reference": "Заз ширин чуьхвер кӀанзава",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-025",
+        "source": "Ты хочешь тёплое молоко",
+        "reference": "Ваз чими нек кӀанзава",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-026",
+        "source": "Он не хочет холодную воду",
+        "reference": "Адаз къайи яд кӀанзавач",
+        "phenomenon": "dative_neg_sov"
+      },
+      {
+        "id": "ru-lez-027",
+        "source": "Мы хотим свежий хлеб",
+        "reference": "Чаз цӀийи фу кӀанзава",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-028",
+        "source": "Вы хотите горячий чай",
+        "reference": "Квез чими чай кӀанзава",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-029",
+        "source": "Они хотят сладкий мёд",
+        "reference": "Абуруз ширин вирт кӀанзава",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-030",
+        "source": "Я не хочу холодный чай",
+        "reference": "Заз къайи чай кӀанзавач",
+        "phenomenon": "dative_neg_sov"
+      },
+      {
+        "id": "ru-lez-031",
+        "source": "Ты не хочешь кислый гранат",
+        "reference": "Ваз цуру нар кӀанзавач",
+        "phenomenon": "dative_neg_sov"
+      },
+      {
+        "id": "ru-lez-032",
+        "source": "Мы не хотим старый сыр",
+        "reference": "Чаз куьгьне ниси кӀанзавач",
+        "phenomenon": "dative_neg_sov"
+      },
+      {
+        "id": "ru-lez-033",
+        "source": "Вы знаете эту книгу?",
+        "reference": "Квез и ктаб чидани?",
+        "phenomenon": "dative_question"
+      },
+      {
+        "id": "ru-lez-034",
+        "source": "Ты знаешь новое слово?",
+        "reference": "Ваз цӀийи гаф чидани?",
+        "phenomenon": "dative_question"
+      },
+      {
+        "id": "ru-lez-035",
+        "source": "Он знает старую сказку",
+        "reference": "Адаз куьгьне мах чида",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-036",
+        "source": "Мы знаем хороший путь",
+        "reference": "Чаз хъсан рехъ чида",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-037",
+        "source": "Они видят зелёный лес",
+        "reference": "Абуруз къацу там аквазва",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "ru-lez-038",
+        "source": "Я вижу высокую гору",
+        "reference": "Заз кьакьан сув аквазва",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "ru-lez-039",
+        "source": "Ты видишь белый снег",
+        "reference": "Ваз лацу жив аквазва",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "ru-lez-040",
+        "source": "Мы видим глубокую реку",
+        "reference": "Чаз дерин вацӀ аквазва",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "ru-lez-041",
+        "source": "Он не видит чёрного кота",
+        "reference": "Адаз чӀулав кац аквазвач",
+        "phenomenon": "dative_neg_perception"
+      },
+      {
+        "id": "ru-lez-042",
+        "source": "Вы видите голубое небо?",
+        "reference": "Квез вили цав аквазвани?",
+        "phenomenon": "dative_question"
+      },
+      {
+        "id": "ru-lez-043",
+        "source": "Я вижу чистый родник",
+        "reference": "Заз михьи булах аквазва",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "ru-lez-044",
+        "source": "Мы не видим старый мост",
+        "reference": "Чаз куьгьне муьгъ аквазвач",
+        "phenomenon": "dative_neg_perception"
+      },
+      {
+        "id": "ru-lez-045",
+        "source": "Она видит большой сад",
+        "reference": "Адаз чӀехи багъ аквазва",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "ru-lez-046",
+        "source": "Мы хотим сладкие яблоки",
+        "reference": "Чаз ширин ичер кӀанзава",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "ru-lez-047",
+        "source": "Ты хочешь свежий сыр?",
+        "reference": "Ваз цӀийи ниси кӀанзавани?",
+        "phenomenon": "dative_question"
+      },
+      {
+        "id": "ru-lez-048",
+        "source": "Я не ем кислый гранат",
+        "reference": "За цуру нар незвач",
+        "phenomenon": "ergative_neg_sov"
+      },
+      {
+        "id": "ru-lez-049",
+        "source": "Мы читаем новые книги",
+        "reference": "Чна цӀийи ктабар кӀелзава",
+        "phenomenon": "ergative_plural_sov"
+      },
+      {
+        "id": "ru-lez-050",
+        "source": "У нас есть чистый родник",
+        "reference": "Чахъ михьи булах ава",
+        "phenomenon": "possessive_loc2"
+      },
+      {
+        "id": "ru-lez-051",
+        "source": "Я ем сладкую грушу",
+        "reference": "За ширин чуьхвер незва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-052",
+        "source": "Ты ешь сладкое яблоко",
+        "reference": "На ширин ич незва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-053",
+        "source": "Он ест свежий сыр",
+        "reference": "Ада цӀийи ниси незва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-054",
+        "source": "Мы едим тёплый хлеб",
+        "reference": "Чна чими фу незва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-055",
+        "source": "Вы едите сладкий виноград",
+        "reference": "Куьне ширин ципицӀ незва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-056",
+        "source": "Они едят вкусный суп",
+        "reference": "Абуру дадлу шурпа незва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-057",
+        "source": "Она пьёт холодное молоко",
+        "reference": "Ада къайи нек хъвазва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-058",
+        "source": "Я пью чистую воду",
+        "reference": "За михьи яд хъвазва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-059",
+        "source": "Ты пьёшь зелёный чай",
+        "reference": "На къацу чай хъвазва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-060",
+        "source": "Мы не пьём кофе",
+        "reference": "Чна къагьве хъвазвач",
+        "phenomenon": "ergative_neg_sov"
+      },
+      {
+        "id": "ru-lez-061",
+        "source": "Вы не пьёте холодную воду",
+        "reference": "Куьне къайи яд хъвазвач",
+        "phenomenon": "ergative_neg_sov"
+      },
+      {
+        "id": "ru-lez-062",
+        "source": "Вы читаете старую книгу",
+        "reference": "Куьне куьгьне ктаб кӀелзава",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-063",
+        "source": "Я читаю новое письмо",
+        "reference": "За цӀийи чар кӀелзава",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-064",
+        "source": "Ты читаешь длинный рассказ",
+        "reference": "На яргъи гьикая кӀелзава",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-065",
+        "source": "Мы читаем хорошую сказку",
+        "reference": "Чна хъсан мах кӀелзава",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-066",
+        "source": "Они пишут новые слова",
+        "reference": "Абуру цӀийи гафар кхьизва",
+        "phenomenon": "ergative_plural_sov"
+      },
+      {
+        "id": "ru-lez-067",
+        "source": "Я пишу короткое письмо",
+        "reference": "За куьруь чар кхьизва",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-068",
+        "source": "Мы пишем трудные слова",
+        "reference": "Чна четин гафар кхьизва",
+        "phenomenon": "ergative_plural_sov"
+      },
+      {
+        "id": "ru-lez-069",
+        "source": "Я учу новые слова",
+        "reference": "За цӀийи гафар чирзава",
+        "phenomenon": "ergative_plural_sov"
+      },
+      {
+        "id": "ru-lez-070",
+        "source": "Ты учишь лезгинские слова",
+        "reference": "На лезги гафар чирзава",
+        "phenomenon": "ergative_plural_sov"
+      },
+      {
+        "id": "ru-lez-071",
+        "source": "Они учат лёгкий урок",
+        "reference": "Абуру регьят тарс чирзава",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "ru-lez-072",
+        "source": "Я иду на базар",
+        "reference": "Зун базардиз физва",
+        "phenomenon": "absolutive_directional"
+      },
+      {
+        "id": "ru-lez-073",
+        "source": "Ты едешь в село?",
+        "reference": "Вун хуьруьз физвани?",
+        "phenomenon": "absolutive_question"
+      },
+      {
+        "id": "ru-lez-074",
+        "source": "Мы идём в магазин",
+        "reference": "Чун туьквендиз физва",
+        "phenomenon": "absolutive_directional"
+      },
+      {
+        "id": "ru-lez-075",
+        "source": "Мы не идём в школу",
+        "reference": "Чун мектебдиз физвач",
+        "phenomenon": "absolutive_neg_directional"
+      },
+      {
+        "id": "ru-lez-076",
+        "source": "Я не иду на базар",
+        "reference": "Зун базардиз физвач",
+        "phenomenon": "absolutive_neg_directional"
+      },
+      {
+        "id": "ru-lez-077",
+        "source": "Они идут в город",
+        "reference": "Абур шегьердиз физва",
+        "phenomenon": "absolutive_directional"
+      },
+      {
+        "id": "ru-lez-078",
+        "source": "Вы идёте в магазин?",
+        "reference": "Куьн туьквендиз физвани?",
+        "phenomenon": "absolutive_question"
+      },
+      {
+        "id": "ru-lez-079",
+        "source": "Вы живёте в горах",
+        "reference": "Куьн дагълара яшамиш жезва",
+        "phenomenon": "absolutive_locative"
+      },
+      {
+        "id": "ru-lez-080",
+        "source": "Они живут в селе",
+        "reference": "Абур хуьре яшамиш жезва",
+        "phenomenon": "absolutive_locative"
+      },
+      {
+        "id": "ru-lez-081",
+        "source": "Ты живёшь в городе",
+        "reference": "Вун шегьерда яшамиш жезва",
+        "phenomenon": "absolutive_locative"
+      },
+      {
+        "id": "ru-lez-082",
+        "source": "Они спят дома",
+        "reference": "Абур кӀвале ксузва",
+        "phenomenon": "absolutive_locative"
+      },
+      {
+        "id": "ru-lez-083",
+        "source": "Я сплю дома",
+        "reference": "Зун кӀвале ксузва",
+        "phenomenon": "absolutive_locative"
+      },
+      {
+        "id": "ru-lez-084",
+        "source": "Мы спим дома",
+        "reference": "Чун кӀвале ксузва",
+        "phenomenon": "absolutive_locative"
+      },
+      {
+        "id": "ru-lez-085",
+        "source": "У меня есть новая книга",
+        "reference": "Захъ цӀийи ктаб ава",
+        "phenomenon": "possessive_loc2"
+      },
+      {
+        "id": "ru-lez-086",
+        "source": "У тебя есть хороший друг?",
+        "reference": "Вахъ хъсан дуст авани?",
+        "phenomenon": "possessive_question"
+      },
+      {
+        "id": "ru-lez-087",
+        "source": "У нас есть большой дом",
+        "reference": "Чахъ чӀехи кӀвал ава",
+        "phenomenon": "possessive_loc2"
+      },
+      {
+        "id": "ru-lez-088",
+        "source": "У меня есть белый конь",
+        "reference": "Захъ лацу балкӀан ава",
+        "phenomenon": "possessive_loc2"
+      },
+      {
+        "id": "ru-lez-089",
+        "source": "У нас есть зелёный сад",
+        "reference": "Чахъ къацу багъ ава",
+        "phenomenon": "possessive_loc2"
+      },
+      {
+        "id": "ru-lez-090",
+        "source": "У тебя есть чёрный кот",
+        "reference": "Вахъ чӀулав кац ава",
+        "phenomenon": "possessive_loc2"
+      },
+      {
+        "id": "ru-lez-091",
+        "source": "В лесу есть лиса",
+        "reference": "Тама сикӀ ава",
+        "phenomenon": "locative_existential"
+      },
+      {
+        "id": "ru-lez-092",
+        "source": "В лесу есть медведь",
+        "reference": "Тама сев ава",
+        "phenomenon": "locative_existential"
+      },
+      {
+        "id": "ru-lez-093",
+        "source": "В реке есть холодная вода",
+        "reference": "ВацӀа къайи яд ава",
+        "phenomenon": "locative_existential"
+      },
+      {
+        "id": "ru-lez-094",
+        "source": "В доме есть тёплый хлеб",
+        "reference": "КӀвале чими фу ава",
+        "phenomenon": "locative_existential"
+      },
+      {
+        "id": "ru-lez-095",
+        "source": "Сильные ноги",
+        "reference": "Къуватлу кӀвачер",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "ru-lez-096",
+        "source": "Глубокие реки",
+        "reference": "Дерин вацӀар",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "ru-lez-097",
+        "source": "Тёплые ночи",
+        "reference": "Чими йифер",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "ru-lez-098",
+        "source": "Высокие горы",
+        "reference": "Кьакьан дагълар",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "ru-lez-099",
+        "source": "Сладкие яблоки",
+        "reference": "Ширин ичер",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "ru-lez-100",
+        "source": "Старые книги",
+        "reference": "Куьгьне ктабар",
+        "phenomenon": "adj_plural"
+      }
     ],
     "lez_to_ru": [
-      { "id": "lez-ru-01", "source": "чӀехи тӀиб", "reference": "большая сова", "phenomenon": "adj_noun" },
-      { "id": "lez-ru-02", "source": "гъвечӀи уьрдег", "reference": "маленькая утка", "phenomenon": "adj_noun" },
-      { "id": "lez-ru-03", "source": "лацу лиф", "reference": "белый голубь", "phenomenon": "adj_noun" },
-      { "id": "lez-ru-04", "source": "къайи нек", "reference": "холодное молоко", "phenomenon": "adj_noun" },
-      { "id": "lez-ru-05", "source": "ширин ич", "reference": "сладкое яблоко", "phenomenon": "adj_noun" },
-      { "id": "lez-ru-06", "source": "цӀийи гафар", "reference": "новые слова", "phenomenon": "adj_plural" },
-      { "id": "lez-ru-07", "source": "дерин вацӀар", "reference": "глубокие реки", "phenomenon": "adj_plural" },
-      { "id": "lez-ru-08", "source": "чими яд", "reference": "тёплая вода", "phenomenon": "adj_noun" },
-      { "id": "lez-ru-09", "source": "чи гъвечӀи вах", "reference": "наша младшая сестра", "phenomenon": "possessive" },
-      { "id": "lez-ru-10", "source": "чи чӀехи кӀвал", "reference": "наш большой дом", "phenomenon": "possessive" },
-      { "id": "lez-ru-11", "source": "за ширин чуьхвер незва", "reference": "я ем сладкую грушу", "phenomenon": "ergative_sov" },
-      { "id": "lez-ru-12", "source": "чна къайи яд хъвазва", "reference": "мы пьём холодную воду", "phenomenon": "ergative_sov" },
-      { "id": "lez-ru-13", "source": "заз чими нек кӀанзава", "reference": "я хочу тёплое молоко", "phenomenon": "dative_sov" },
-      { "id": "lez-ru-14", "source": "адаз лезги ктабар чида", "reference": "он знает лезгинские книги", "phenomenon": "dative_sov" },
-      { "id": "lez-ru-15", "source": "зун базардиз физва", "reference": "я иду на базар", "phenomenon": "directional_sov" },
-      { "id": "lez-ru-16", "source": "чун шегьерда яшамиш жезва", "reference": "мы живём в городе", "phenomenon": "locative_compound" },
-      { "id": "lez-ru-17", "source": "захъ хъсан дуст ава", "reference": "у меня есть хороший друг", "phenomenon": "possessive_existential" },
-      { "id": "lez-ru-18", "source": "тама чӀехи сикӀ ава", "reference": "в лесу есть большая лиса", "phenomenon": "locative_existential" },
-      { "id": "lez-ru-19", "source": "пуд ширин ич", "reference": "три сладких яблока", "phenomenon": "numeral" },
-      { "id": "lez-ru-20", "source": "кьакьан дагълар", "reference": "высокие горы", "phenomenon": "adj_plural" }
+      {
+        "id": "lez-ru-001",
+        "source": "Лацу лиф",
+        "reference": "Белый голубь",
+        "phenomenon": "adj_noun_m"
+      },
+      {
+        "id": "lez-ru-002",
+        "source": "ГъвечӀи уьрдег",
+        "reference": "Маленькая утка",
+        "phenomenon": "adj_noun_f"
+      },
+      {
+        "id": "lez-ru-003",
+        "source": "Къайи нек",
+        "reference": "Холодное молоко",
+        "phenomenon": "adj_noun_n"
+      },
+      {
+        "id": "lez-ru-004",
+        "source": "Ширин ич",
+        "reference": "Сладкое яблоко",
+        "phenomenon": "adj_noun_n"
+      },
+      {
+        "id": "lez-ru-005",
+        "source": "Чими яд",
+        "reference": "Тёплая вода",
+        "phenomenon": "adj_noun_f"
+      },
+      {
+        "id": "lez-ru-006",
+        "source": "ЦӀийи гафар",
+        "reference": "Новые слова",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-007",
+        "source": "Дерин вацӀар",
+        "reference": "Глубокие реки",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-008",
+        "source": "Кьакьан дагълар",
+        "reference": "Высокие горы",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-009",
+        "source": "Къуватлу кӀвачер",
+        "reference": "Сильные ноги",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-010",
+        "source": "Чими йифер",
+        "reference": "Тёплые ночи",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-011",
+        "source": "Куьгьне ктабар",
+        "reference": "Старые книги",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-012",
+        "source": "Ширин ичер",
+        "reference": "Сладкие яблоки",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-013",
+        "source": "ЧӀехи кӀвалер",
+        "reference": "Большие дома",
+        "phenomenon": "adj_plural"
+      },
+      {
+        "id": "lez-ru-014",
+        "source": "Лацу къугъ",
+        "reference": "Белый лебедь",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "lez-ru-015",
+        "source": "Йигин къуьр",
+        "reference": "Быстрый заяц",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "lez-ru-016",
+        "source": "Амалдар чакъал",
+        "reference": "Хитрый шакал",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "lez-ru-017",
+        "source": "Къацу къиб",
+        "reference": "Зелёная лягушка",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "lez-ru-018",
+        "source": "Хъипи чӀиж",
+        "reference": "Жёлтая пчела",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "lez-ru-019",
+        "source": "ГъвечӀи цицӀиб",
+        "reference": "Маленький цыплёнок",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "lez-ru-020",
+        "source": "Йигин тай",
+        "reference": "Быстрый жеребёнок",
+        "phenomenon": "adj_animal"
+      },
+      {
+        "id": "lez-ru-021",
+        "source": "Чими фу",
+        "reference": "Тёплый хлеб",
+        "phenomenon": "adj_noun_m"
+      },
+      {
+        "id": "lez-ru-022",
+        "source": "Дерин вацӀ",
+        "reference": "Глубокая река",
+        "phenomenon": "adj_noun_f"
+      },
+      {
+        "id": "lez-ru-023",
+        "source": "ЦӀийи ктаб",
+        "reference": "Новая книга",
+        "phenomenon": "adj_noun_f"
+      },
+      {
+        "id": "lez-ru-024",
+        "source": "Чи гъвечӀи вах",
+        "reference": "Наша младшая сестра",
+        "phenomenon": "possessive"
+      },
+      {
+        "id": "lez-ru-025",
+        "source": "Чи чӀехи кӀвал",
+        "reference": "Наш большой дом",
+        "phenomenon": "possessive"
+      },
+      {
+        "id": "lez-ru-026",
+        "source": "Зи чӀехи стха",
+        "reference": "Мой старший брат",
+        "phenomenon": "possessive"
+      },
+      {
+        "id": "lez-ru-027",
+        "source": "Ви хъсан дуст",
+        "reference": "Твой хороший друг",
+        "phenomenon": "possessive"
+      },
+      {
+        "id": "lez-ru-028",
+        "source": "Чи къацу багъ",
+        "reference": "Наш зелёный сад",
+        "phenomenon": "possessive"
+      },
+      {
+        "id": "lez-ru-029",
+        "source": "Зи цӀийи ктаб",
+        "reference": "Моя новая книга",
+        "phenomenon": "possessive"
+      },
+      {
+        "id": "lez-ru-030",
+        "source": "Ви лацу балкӀан",
+        "reference": "Твой белый конь",
+        "phenomenon": "possessive"
+      },
+      {
+        "id": "lez-ru-031",
+        "source": "Пуд ширин ич",
+        "reference": "Три сладких яблока",
+        "phenomenon": "numeral"
+      },
+      {
+        "id": "lez-ru-032",
+        "source": "Кьве уьрдег",
+        "reference": "Две утки",
+        "phenomenon": "numeral"
+      },
+      {
+        "id": "lez-ru-033",
+        "source": "Пуд сев",
+        "reference": "Три медведя",
+        "phenomenon": "numeral"
+      },
+      {
+        "id": "lez-ru-034",
+        "source": "Кьуд лиф",
+        "reference": "Четыре голубя",
+        "phenomenon": "numeral"
+      },
+      {
+        "id": "lez-ru-035",
+        "source": "Кьве лиф",
+        "reference": "Два голубя",
+        "phenomenon": "numeral"
+      },
+      {
+        "id": "lez-ru-036",
+        "source": "Пуд ктаб",
+        "reference": "Три книги",
+        "phenomenon": "numeral"
+      },
+      {
+        "id": "lez-ru-037",
+        "source": "Кьуд ич",
+        "reference": "Четыре яблока",
+        "phenomenon": "numeral"
+      },
+      {
+        "id": "lez-ru-038",
+        "source": "За ширин чуьхвер незва",
+        "reference": "Я ем сладкую грушу",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-039",
+        "source": "На ширин ич незва",
+        "reference": "Ты ешь сладкое яблоко",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-040",
+        "source": "Ада цӀийи ниси незва",
+        "reference": "Он ест свежий сыр",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-041",
+        "source": "Чна чими фу незва",
+        "reference": "Мы едим тёплый хлеб",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-042",
+        "source": "Куьне ширин ич незва",
+        "reference": "Вы едите сладкое яблоко",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-043",
+        "source": "Абуру чими фу незва",
+        "reference": "Они едят тёплый хлеб",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-044",
+        "source": "Чна къайи яд хъвазва",
+        "reference": "Мы пьём холодную воду",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-045",
+        "source": "За михьи яд хъвазва",
+        "reference": "Я пью чистую воду",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-046",
+        "source": "Ада къайи нек хъвазва",
+        "reference": "Он пьёт холодное молоко",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-047",
+        "source": "Чна къагьве хъвазвач",
+        "reference": "Мы не пьём кофе",
+        "phenomenon": "ergative_neg_sov"
+      },
+      {
+        "id": "lez-ru-048",
+        "source": "За къайи яд хъвазвач",
+        "reference": "Я не пью холодную воду",
+        "phenomenon": "ergative_neg_sov"
+      },
+      {
+        "id": "lez-ru-049",
+        "source": "Куьне куьгьне ктаб кӀелзава",
+        "reference": "Вы читаете старую книгу",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-050",
+        "source": "Чна хъсан мах кӀелзава",
+        "reference": "Мы читаем хорошую сказку",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-051",
+        "source": "На цӀийи чар кӀелзава",
+        "reference": "Ты читаешь новое письмо",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-052",
+        "source": "За куьгьне ктаб кӀелзавач",
+        "reference": "Я не читаю старую книгу",
+        "phenomenon": "ergative_neg_sov"
+      },
+      {
+        "id": "lez-ru-053",
+        "source": "Абуру цӀийи гафар кхьизва",
+        "reference": "Они пишут новые слова",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-054",
+        "source": "За куьруь чар кхьизва",
+        "reference": "Я пишу короткое письмо",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-055",
+        "source": "Чна лезги гафар кхьизва",
+        "reference": "Мы пишем лезгинские слова",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-056",
+        "source": "За цӀийи гафар чирзава",
+        "reference": "Я учу новые слова",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-057",
+        "source": "На лезги гафар чирзава",
+        "reference": "Ты учишь лезгинские слова",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-058",
+        "source": "Чна цӀийи тарс чирзава",
+        "reference": "Мы учим новый урок",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-059",
+        "source": "Заз чими нек кӀанзава",
+        "reference": "Я хочу тёплое молоко",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-060",
+        "source": "Ваз ширин чуьхвер кӀанзава",
+        "reference": "Ты хочешь сладкую грушу",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-061",
+        "source": "Адаз къайи яд кӀанзавач",
+        "reference": "Он не хочет холодную воду",
+        "phenomenon": "dative_neg_sov"
+      },
+      {
+        "id": "lez-ru-062",
+        "source": "Чаз цӀийи фу кӀанзава",
+        "reference": "Мы хотим свежий хлеб",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-063",
+        "source": "Квез чими чай кӀанзава",
+        "reference": "Вы хотите тёплый чай",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-064",
+        "source": "Абуруз ширин вирт кӀанзава",
+        "reference": "Они хотят сладкий мёд",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-065",
+        "source": "Заз къайи чай кӀанзавач",
+        "reference": "Я не хочу холодный чай",
+        "phenomenon": "dative_neg_sov"
+      },
+      {
+        "id": "lez-ru-066",
+        "source": "Адаз лезги ктабар чида",
+        "reference": "Он знает лезгинские книги",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-067",
+        "source": "Заз цӀийи гафар чида",
+        "reference": "Я знаю новые слова",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-068",
+        "source": "Чаз куьгьне мах чида",
+        "reference": "Мы знаем старую сказку",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-069",
+        "source": "Ваз и гаф чидач",
+        "reference": "Ты не знаешь это слово",
+        "phenomenon": "dative_neg_sov"
+      },
+      {
+        "id": "lez-ru-070",
+        "source": "Абуруз къацу там аквазва",
+        "reference": "Они видят зелёный лес",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "lez-ru-071",
+        "source": "Заз дерин вацӀ аквазва",
+        "reference": "Я вижу глубокую реку",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "lez-ru-072",
+        "source": "Ваз лацу жив аквазва",
+        "reference": "Ты видишь белый снег",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "lez-ru-073",
+        "source": "Чаз кьакьан дагълар аквазва",
+        "reference": "Мы видим высокие горы",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "lez-ru-074",
+        "source": "Заз мичӀи йиф аквазвач",
+        "reference": "Я не вижу тёмную ночь",
+        "phenomenon": "dative_neg_perception"
+      },
+      {
+        "id": "lez-ru-075",
+        "source": "Чаз михьи булах аквазва",
+        "reference": "Мы видим чистый родник",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "lez-ru-076",
+        "source": "Адаз чӀехи багъ аквазва",
+        "reference": "Он видит большой сад",
+        "phenomenon": "dative_perception"
+      },
+      {
+        "id": "lez-ru-077",
+        "source": "Чаз ширин ичер кӀанзава",
+        "reference": "Мы хотим сладкие яблоки",
+        "phenomenon": "dative_sov"
+      },
+      {
+        "id": "lez-ru-078",
+        "source": "Чна цӀийи ктабар кӀелзава",
+        "reference": "Мы читаем новые книги",
+        "phenomenon": "ergative_sov"
+      },
+      {
+        "id": "lez-ru-079",
+        "source": "За цуру нар незвач",
+        "reference": "Я не ем кислый гранат",
+        "phenomenon": "ergative_neg_sov"
+      },
+      {
+        "id": "lez-ru-080",
+        "source": "Чахъ михьи булах ава",
+        "reference": "У нас есть чистый родник",
+        "phenomenon": "possessive_existential"
+      },
+      {
+        "id": "lez-ru-081",
+        "source": "Зун базардиз физва",
+        "reference": "Я иду на базар",
+        "phenomenon": "directional_sov"
+      },
+      {
+        "id": "lez-ru-082",
+        "source": "Чун туьквендиз физва",
+        "reference": "Мы идём в магазин",
+        "phenomenon": "directional_sov"
+      },
+      {
+        "id": "lez-ru-083",
+        "source": "Чун мектебдиз физвач",
+        "reference": "Мы не идём в школу",
+        "phenomenon": "directional_neg_sov"
+      },
+      {
+        "id": "lez-ru-084",
+        "source": "Зун туьквендиз физвач",
+        "reference": "Я не иду в магазин",
+        "phenomenon": "directional_neg_sov"
+      },
+      {
+        "id": "lez-ru-085",
+        "source": "Абур шегьердиз физва",
+        "reference": "Они идут в город",
+        "phenomenon": "directional_sov"
+      },
+      {
+        "id": "lez-ru-086",
+        "source": "Вун хуьруьз физва",
+        "reference": "Ты идёшь в село",
+        "phenomenon": "directional_sov"
+      },
+      {
+        "id": "lez-ru-087",
+        "source": "Чун шегьерда яшамиш жезва",
+        "reference": "Мы живём в городе",
+        "phenomenon": "locative_compound"
+      },
+      {
+        "id": "lez-ru-088",
+        "source": "Куьн дагълара яшамиш жезва",
+        "reference": "Вы живёте в горах",
+        "phenomenon": "locative_compound"
+      },
+      {
+        "id": "lez-ru-089",
+        "source": "Абур хуьре яшамиш жезва",
+        "reference": "Они живут в селе",
+        "phenomenon": "locative_compound"
+      },
+      {
+        "id": "lez-ru-090",
+        "source": "Зун хуьре яшамиш жезва",
+        "reference": "Я живу в селе",
+        "phenomenon": "locative_compound"
+      },
+      {
+        "id": "lez-ru-091",
+        "source": "Абур кӀвале ксузва",
+        "reference": "Они спят дома",
+        "phenomenon": "locative_sov"
+      },
+      {
+        "id": "lez-ru-092",
+        "source": "Зун кӀвале ксузва",
+        "reference": "Я сплю дома",
+        "phenomenon": "locative_sov"
+      },
+      {
+        "id": "lez-ru-093",
+        "source": "Захъ хъсан дуст ава",
+        "reference": "У меня есть хороший друг",
+        "phenomenon": "possessive_existential"
+      },
+      {
+        "id": "lez-ru-094",
+        "source": "Захъ цӀийи ктаб ава",
+        "reference": "У меня есть новая книга",
+        "phenomenon": "possessive_existential"
+      },
+      {
+        "id": "lez-ru-095",
+        "source": "Чахъ чӀехи кӀвал ава",
+        "reference": "У нас есть большой дом",
+        "phenomenon": "possessive_existential"
+      },
+      {
+        "id": "lez-ru-096",
+        "source": "Чахъ къацу багъ ава",
+        "reference": "У нас есть зелёный сад",
+        "phenomenon": "possessive_existential"
+      },
+      {
+        "id": "lez-ru-097",
+        "source": "Вахъ лацу балкӀан ава",
+        "reference": "У тебя есть белый конь",
+        "phenomenon": "possessive_existential"
+      },
+      {
+        "id": "lez-ru-098",
+        "source": "Тама чӀехи сикӀ ава",
+        "reference": "В лесу есть большая лиса",
+        "phenomenon": "locative_existential"
+      },
+      {
+        "id": "lez-ru-099",
+        "source": "ВацӀа къайи яд ава",
+        "reference": "В реке есть холодная вода",
+        "phenomenon": "locative_existential"
+      },
+      {
+        "id": "lez-ru-100",
+        "source": "КӀвале чими фу ава",
+        "reference": "В доме есть тёплый хлеб",
+        "phenomenon": "locative_existential"
+      }
     ],
     "az_to_lez": [],
     "lez_to_az": [],

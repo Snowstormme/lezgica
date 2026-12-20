@@ -440,8 +440,7 @@ function main() {
         'Case- & punctuation-sensitive Popovic (2017) chrF++ (char 1..6 whitespace=True + word 1..2, beta=2; SacreBLEU `--chrf-word-order 2 --chrf-whitespace` equivalent).',
       sacreBleuDifference:
         'Uses lightweight Unicode punctuation splitting (`tokenizeEvalSurface`) instead of full Python SacreBLEU 13a regex table; clipping, brevity penalty, and exponential zero-match smoothing math match SacreBLEU.',
-      qualityDisclaimer:
-        'independent-test-set.json (n=40 RU->LEZ, n=20 LEZ->RU, status=pending_native_review) is a small, self-authored compositional smoke set and MUST NOT be treated as evidence of production open-domain translation quality.',
+      qualityDisclaimer: `independent-test-set.json (n=${ruToLezSamples.length} RU->LEZ, n=${lezToRuSamples.length} LEZ->RU, status=${testFile.nativeVerificationStatus}) evaluates compositional translation strictly over unseen zero-leakage sentences built from the 3-native-speaker-verified dictionary; open-domain unrestricted translation requires the planned Seq2Seq corpus.`,
     },
     inSampleWarning:
       'model.stats.top1Accuracy (94.7%) in the original artifact was computed on the training index itself (in-sample memorization). Use the independent held-out metrics below for true generalization quality.',

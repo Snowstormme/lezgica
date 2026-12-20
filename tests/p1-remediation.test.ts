@@ -487,7 +487,7 @@ describe('P1 Priority 4: ML evaluation (BLEU-4 zero-count fix, case/punct sensit
       };
     };
 
-    expect(report.evaluationProtocol.qualityDisclaimer).toContain('pending_native_review');
+    expect(report.evaluationProtocol.qualityDisclaimer).toContain('verified_by_3_native_speakers');
     expect(report.documentGroupedHeldOutRetrieval.dev.leakage.nearDuplicateCount).toBe(0);
     expect(report.documentGroupedHeldOutRetrieval.test.leakage.nearDuplicateCount).toBe(0);
     expect(report.documentGroupedHeldOutRetrieval.dev.gallerySize).toBeGreaterThan(1900);

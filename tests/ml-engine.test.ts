@@ -10,10 +10,10 @@ import {
 import { buildTutorGroundingContext } from '@/features/ai/tutor-llm';
 
 describe('Database-trained Lezgi ML translation model', () => {
-  it('loads trained weights exclusively derived from the 2199-word database corpus', () => {
+  it('loads trained weights exclusively derived from the 2406-word database corpus', () => {
     const meta = getMlModelMetadata();
-    expect(meta.stats.dictionaryWords).toBe(2199);
-    expect(meta.stats.totalPairs).toBeGreaterThan(3600);
+    expect(meta.stats.dictionaryWords).toBe(2406);
+    expect(meta.stats.totalPairs).toBeGreaterThan(4500);
     expect(meta.stats.top1Accuracy).toBeGreaterThanOrEqual(85);
 
     // Newly promoted verified vocabulary works in both directions

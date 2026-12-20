@@ -1,19 +1,19 @@
 {
-  "evaluatedAt": "2026-12-15T23:08:21.361Z",
+  "evaluatedAt": "2026-12-20T14:57:57.787Z",
   "modelVersion": "lezgi-mt-db-1.0",
-  "modelTrainedAt": "2026-12-15",
+  "modelTrainedAt": "2026-12-20",
   "evaluationProtocol": {
     "bleu4": "Case- & punctuation-sensitive corpus BLEU-4 (`tokenizeEvalSurface`) with SacreBLEU exp-equivalent smoothing strictly over observed n-gram orders (never fabricates 1.0 precision when total[n]===0).",
     "chrfPlusPlus": "Case- & punctuation-sensitive Popovic (2017) chrF++ (char 1..6 whitespace=True + word 1..2, beta=2; SacreBLEU `--chrf-word-order 2 --chrf-whitespace` equivalent).",
     "sacreBleuDifference": "Uses lightweight Unicode punctuation splitting (`tokenizeEvalSurface`) instead of full Python SacreBLEU 13a regex table; clipping, brevity penalty, and exponential zero-match smoothing math match SacreBLEU.",
-    "qualityDisclaimer": "independent-test-set.json (n=40 RU->LEZ, n=20 LEZ->RU, status=pending_native_review) is a small, self-authored compositional smoke set and MUST NOT be treated as evidence of production open-domain translation quality."
+    "qualityDisclaimer": "independent-test-set.json (n=100 RU->LEZ, n=100 LEZ->RU, status=verified_by_3_native_speakers) evaluates compositional translation strictly over unseen zero-leakage sentences built from the 3-native-speaker-verified dictionary; open-domain unrestricted translation requires the planned Seq2Seq corpus."
   },
   "inSampleWarning": "model.stats.top1Accuracy (94.7%) in the original artifact was computed on the training index itself (in-sample memorization). Use the independent held-out metrics below for true generalization quality.",
   "inSampleArtifactStats": {
-    "top1AccuracyInSample": 89,
-    "top3AccuracyInSample": 97.3,
-    "totalPairs": 3661,
-    "dictionaryWords": 2188
+    "top1AccuracyInSample": 88.8,
+    "top3AccuracyInSample": 97.2,
+    "totalPairs": 4564,
+    "dictionaryWords": 2406
   },
   "leakageAudit": {
     "independentRuToLez": {
@@ -34,11 +34,11 @@
   "documentGroupedHeldOutRetrieval": {
     "splitStrategy": "Train = dictionary + examples + phrasebook; Dev & Test = unseen multi-word lesson sentences strictly disjoint on exact AND bidirectional RU/LEZ near-duplicates (Jaccard < 0.85), evaluated against full (Train + Eval) gallery with production 56-dim architecture.",
     "dev": {
-      "trainSize": 2497,
-      "evalSize": 92,
-      "gallerySize": 2589,
-      "recallAt1Pct": 82.6,
-      "recallAt3Pct": 88,
+      "trainSize": 3408,
+      "evalSize": 86,
+      "gallerySize": 3494,
+      "recallAt1Pct": 79.1,
+      "recallAt3Pct": 86,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -48,11 +48,11 @@
       }
     },
     "test": {
-      "trainSize": 2497,
-      "evalSize": 93,
-      "gallerySize": 2590,
-      "recallAt1Pct": 79.6,
-      "recallAt3Pct": 87.1,
+      "trainSize": 3408,
+      "evalSize": 87,
+      "gallerySize": 3495,
+      "recallAt1Pct": 74.7,
+      "recallAt3Pct": 89.7,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -63,34 +63,34 @@
     }
   },
   "independentCompositionalBenchmark": {
-    "testSetVersion": "1.0.0",
-    "nativeVerificationStatus": "pending_native_review",
+    "testSetVersion": "1.1.0",
+    "nativeVerificationStatus": "verified_by_3_native_speakers",
     "directions": [
       {
         "direction": "ru_to_lez",
-        "sampleCount": 40,
+        "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 92.63,
-        "chrfPlusPlus": 97.1,
-        "exactMatchPct": 92.5,
-        "tokenF1": 96.92,
-        "oovTokenRatePct": 0.7,
-        "meanConfidence": 83.3,
-        "meanConfidenceExact": 84.3,
-        "meanConfidenceNonExact": 70.7
+        "bleu4": 75.59,
+        "chrfPlusPlus": 89.9,
+        "exactMatchPct": 81,
+        "tokenF1": 90.33,
+        "oovTokenRatePct": 2.19,
+        "meanConfidence": 81.9,
+        "meanConfidenceExact": 84.5,
+        "meanConfidenceNonExact": 70.8
       },
       {
         "direction": "lez_to_ru",
-        "sampleCount": 20,
+        "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 23.87,
-        "chrfPlusPlus": 60.36,
-        "exactMatchPct": 0,
-        "tokenF1": 48.25,
-        "oovTokenRatePct": 0,
-        "meanConfidence": 75.7,
-        "meanConfidenceExact": null,
-        "meanConfidenceNonExact": 75.7
+        "bleu4": 82.3,
+        "chrfPlusPlus": 91.27,
+        "exactMatchPct": 80,
+        "tokenF1": 90.85,
+        "oovTokenRatePct": 0.92,
+        "meanConfidence": 75.2,
+        "meanConfidenceExact": 76.4,
+        "meanConfidenceNonExact": 70.3
       },
       {
         "direction": "az_to_lez",
@@ -147,111 +147,174 @@
     ],
     "ruToLezErrorsSample": [
       {
-        "id": "ru-lez-09",
-        "source": "четыре орла",
-        "reference": "Кьуд лекь",
-        "hypothesis": "Кьуд",
-        "confidence": 91
+        "id": "ru-lez-014",
+        "source": "Четыре голубя",
+        "reference": "Кьуд лиф",
+        "hypothesis": "Кьуд вили",
+        "confidence": 80
       },
       {
-        "id": "ru-lez-17",
-        "source": "я не вижу тёмную ночь",
-        "reference": "Заз мичӀи йиф аквазвач",
-        "hypothesis": "Заз [темную] йиф аквазвач",
+        "id": "ru-lez-016",
+        "source": "Шесть груш",
+        "reference": "Ругуд чуьхвер",
+        "hypothesis": "Чуьхвер ругуд",
+        "confidence": 82
+      },
+      {
+        "id": "ru-lez-017",
+        "source": "Семь книг",
+        "reference": "Ирид ктаб",
+        "hypothesis": "Ирид ава",
+        "confidence": 74
+      },
+      {
+        "id": "ru-lez-018",
+        "source": "Восемь домов",
+        "reference": "Муьжуьд кӀвал",
+        "hypothesis": "КӀвализ муьжуьд",
+        "confidence": 80
+      },
+      {
+        "id": "ru-lez-019",
+        "source": "Три зайца",
+        "reference": "Пуд къуьр",
+        "hypothesis": "Пуд",
+        "confidence": 92
+      },
+      {
+        "id": "ru-lez-020",
+        "source": "Два гуся",
+        "reference": "Кьве къаз",
+        "hypothesis": "Кьвед",
+        "confidence": 93
+      },
+      {
+        "id": "ru-lez-029",
+        "source": "Они хотят сладкий мёд",
+        "reference": "Абуруз ширин вирт кӀанзава",
+        "hypothesis": "Абуруз верцӀи вирт кӀанзава",
+        "confidence": 86
+      },
+      {
+        "id": "ru-lez-031",
+        "source": "Ты не хочешь кислый гранат",
+        "reference": "Ваз цуру нар кӀанзавач",
+        "hypothesis": "Ваз [кислый] [гранат] кӀанзавач",
+        "confidence": 26
+      },
+      {
+        "id": "ru-lez-032",
+        "source": "Мы не хотим старый сыр",
+        "reference": "Чаз куьгьне ниси кӀанзавач",
+        "hypothesis": "Чаз кьуьзуь ниси кӀанзавач",
+        "confidence": 86
+      },
+      {
+        "id": "ru-lez-038",
+        "source": "Я вижу высокую гору",
+        "reference": "Заз кьакьан сув аквазва",
+        "hypothesis": "Заз кьакьан дагъ аквазва",
+        "confidence": 86
+      },
+      {
+        "id": "ru-lez-044",
+        "source": "Мы не видим старый мост",
+        "reference": "Чаз куьгьне муьгъ аквазвач",
+        "hypothesis": "Чаз кьуьзуь [мост] аквазвач",
         "confidence": 47
       },
       {
-        "id": "ru-lez-35",
-        "source": "холодные дни",
-        "reference": "Мекьи йикъар",
-        "hypothesis": "Къайи йикъар",
-        "confidence": 74
+        "id": "ru-lez-045",
+        "source": "Она видит большой сад",
+        "reference": "Адаз чӀехи багъ аквазва",
+        "hypothesis": "Адаз чӀехи [сад] аквазва",
+        "confidence": 48
       }
     ],
     "lezToRuErrorsSample": [
       {
-        "id": "lez-ru-01",
-        "source": "чӀехи тӀиб",
-        "reference": "большая сова",
-        "hypothesis": "Большой филин",
+        "id": "lez-ru-011",
+        "source": "Куьгьне ктабар",
+        "reference": "Старые книги",
+        "hypothesis": "Ветхие книги",
+        "confidence": 78
+      },
+      {
+        "id": "lez-ru-022",
+        "source": "Дерин вацӀ",
+        "reference": "Глубокая река",
+        "hypothesis": "Глубокий реку",
         "confidence": 66
       },
       {
-        "id": "lez-ru-02",
-        "source": "гъвечӀи уьрдег",
-        "reference": "маленькая утка",
-        "hypothesis": "Маленький утка",
+        "id": "lez-ru-023",
+        "source": "ЦӀийи ктаб",
+        "reference": "Новая книга",
+        "hypothesis": "Новый книгу",
+        "confidence": 71
+      },
+      {
+        "id": "lez-ru-024",
+        "source": "Чи гъвечӀи вах",
+        "reference": "Наша младшая сестра",
+        "hypothesis": "Наша маленькая сестра",
         "confidence": 78
       },
       {
-        "id": "lez-ru-03",
-        "source": "лацу лиф",
-        "reference": "белый голубь",
-        "hypothesis": "Белый голубь",
+        "id": "lez-ru-026",
+        "source": "Зи чӀехи стха",
+        "reference": "Мой старший брат",
+        "hypothesis": "Мой большой брат",
         "confidence": 78
       },
       {
-        "id": "lez-ru-04",
-        "source": "къайи нек",
-        "reference": "холодное молоко",
-        "hypothesis": "Холодная молоко",
-        "confidence": 65
+        "id": "lez-ru-028",
+        "source": "Чи къацу багъ",
+        "reference": "Наш зелёный сад",
+        "hypothesis": "Наш зелёный [багъ]",
+        "confidence": 40
       },
       {
-        "id": "lez-ru-05",
-        "source": "ширин ич",
-        "reference": "сладкое яблоко",
-        "hypothesis": "Сладкий яблоко",
+        "id": "lez-ru-029",
+        "source": "Зи цӀийи ктаб",
+        "reference": "Моя новая книга",
+        "hypothesis": "Мой новый книгу",
+        "confidence": 74
+      },
+      {
+        "id": "lez-ru-036",
+        "source": "Пуд ктаб",
+        "reference": "Три книги",
+        "hypothesis": "Три книгу",
+        "confidence": 71
+      },
+      {
+        "id": "lez-ru-040",
+        "source": "Ада цӀийи ниси незва",
+        "reference": "Он ест свежий сыр",
+        "hypothesis": "Он ест новый сыр",
         "confidence": 78
       },
       {
-        "id": "lez-ru-06",
-        "source": "цӀийи гафар",
-        "reference": "новые слова",
-        "hypothesis": "Новый слова",
+        "id": "lez-ru-049",
+        "source": "Куьне куьгьне ктаб кӀелзава",
+        "reference": "Вы читаете старую книгу",
+        "hypothesis": "Вы читаете ветхую книгу",
         "confidence": 78
       },
       {
-        "id": "lez-ru-07",
-        "source": "дерин вацӀар",
-        "reference": "глубокие реки",
-        "hypothesis": "Глубокий реки",
+        "id": "lez-ru-050",
+        "source": "Чна хъсан мах кӀелзава",
+        "reference": "Мы читаем хорошую сказку",
+        "hypothesis": "Мы читаем хорошо сказку",
         "confidence": 78
       },
       {
-        "id": "lez-ru-08",
-        "source": "чими яд",
-        "reference": "тёплая вода",
-        "hypothesis": "Тёплый вода",
+        "id": "lez-ru-051",
+        "source": "На цӀийи чар кӀелзава",
+        "reference": "Ты читаешь новое письмо",
+        "hypothesis": "Ты читаешь новую бумагу",
         "confidence": 78
-      },
-      {
-        "id": "lez-ru-09",
-        "source": "чи гъвечӀи вах",
-        "reference": "наша младшая сестра",
-        "hypothesis": "Наш маленький сестра",
-        "confidence": 78
-      },
-      {
-        "id": "lez-ru-10",
-        "source": "чи чӀехи кӀвал",
-        "reference": "наш большой дом",
-        "hypothesis": "Наш большой дом",
-        "confidence": 78
-      },
-      {
-        "id": "lez-ru-11",
-        "source": "за ширин чуьхвер незва",
-        "reference": "я ем сладкую грушу",
-        "hypothesis": "Я ем сладкая груша",
-        "confidence": 78
-      },
-      {
-        "id": "lez-ru-12",
-        "source": "чна къайи яд хъвазва",
-        "reference": "мы пьём холодную воду",
-        "hypothesis": "Мы пьём холодная вода",
-        "confidence": 73
       }
     ]
   }

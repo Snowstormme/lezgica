@@ -604,7 +604,14 @@
     "grammar_notes_ru": "Косвенная основа: якӀ-. Гьерен як — баранина; къушран як — мясо птицы.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "yak-ex-1",
+        "sentence_lez": "Къе як авач.",
+        "translation_ru": "Сегодня мяса нет.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "як"
   },
   {
@@ -615,7 +622,14 @@
     "grammar_notes_ru": "Косвенная основа: некӀе-.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "nek-ex-1",
+        "sentence_lez": "Абуру нек хъвазва.",
+        "translation_ru": "Они пьют молоко.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "нек"
   },
   {
@@ -626,7 +640,14 @@
     "grammar_notes_ru": "Таза ниси — свежий сыр.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "nisi-ex-1",
+        "sentence_lez": "Ниси ва чӀем.",
+        "translation_ru": "Сыр и масло.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "ниси́"
   },
   {
@@ -636,7 +657,17 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "qel-ex-1",
+        "sentence_lez": "Кьел квачир ихтилатар.",
+        "translation_ru": "Глупые разговоры.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "кьел",
     "grammar_notes_ru": "Пищевая приправа для приготовления блюд и символ гостеприимства."
   },
@@ -648,7 +679,14 @@
     "grammar_notes_ru": "Из молока или растений.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "chem-ex-1",
+        "sentence_lez": "Им чӀем я.",
+        "translation_ru": "Это масло.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "чӏем"
   },
   {
@@ -658,7 +696,17 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "virt-ex-1",
+        "sentence_lez": "Хам вирт.",
+        "translation_ru": "Натуральный мёд.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "вирт",
     "grammar_notes_ru": "Сладкий природный продукт, производимый пчёлами."
   },
@@ -670,7 +718,14 @@
     "grammar_notes_ru": "Мн. ч.: ичер.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "ich-ex-1",
+        "sentence_lez": "За яру ич незва.",
+        "translation_ru": "Я ем красное яблоко.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "ич"
   },
   {
@@ -681,7 +736,17 @@
     "grammar_notes_ru": "Мн. ч.: чуьхверар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "chuxver-ex-1",
+        "sentence_lez": "Чуьхвердин тар.",
+        "translation_ru": "Грушевое дерево.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "чуьхве́р"
   },
   {
@@ -692,7 +757,14 @@
     "grammar_notes_ru": "Мн. ч.: хинкӀар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "xink-ex-1",
+        "sentence_lez": "Чна хинкӀар незва.",
+        "translation_ru": "Мы едим хинкал.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "хинкӏ"
   },
   {
@@ -721,7 +793,17 @@
     "grammar_notes_ru": "ТӀямлу — вкусный.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tyam-ex-1",
+        "sentence_lez": "ТӀям квайди.",
+        "translation_ru": "Вкусный.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "тӏям"
   },
   {
@@ -732,7 +814,17 @@
     "grammar_notes_ru": "Мн. ч.: къапар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "qab-ex-1",
+        "sentence_lez": "Чешмегар твадай къаб.",
+        "translation_ru": "Футляр для очков.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "transcription_ru": "къаб"
   },
   {
@@ -743,7 +835,14 @@
     "grammar_notes_ru": "Истикандиз чай цун — налить чай в стакан.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "istikan-ex-1",
+        "sentence_lez": "ЧӀехи истикан ва гъвечӀи тӀур.",
+        "translation_ru": "Большой стакан и маленькая ложка.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "истика́н"
   },
   {
@@ -754,7 +853,14 @@
     "grammar_notes_ru": "Мн. ч.: тӀурар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "tur-ex-1",
+        "sentence_lez": "Им тӀур я.",
+        "translation_ru": "Это ложка.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "тӏур"
   },
   {
@@ -764,7 +870,14 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "chaydan-ex-1",
+        "sentence_lez": "Им чайдан я.",
+        "translation_ru": "Это чайник.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "чайда́н",
     "grammar_notes_ru": "Сосуд для кипячения воды или заваривания чая."
   },
@@ -775,7 +888,14 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "qahve-ex-1",
+        "sentence_lez": "Ада къагьве хъвазва.",
+        "translation_ru": "Он пьёт кофе.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "къагьве́",
     "grammar_notes_ru": "Горячий ароматный напиток из обжаренных кофейных зёрен."
   },
@@ -786,7 +906,14 @@
     "part_of_speech": "noun",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "mexer-ex-1",
+        "sentence_lez": "Им мехъер я.",
+        "translation_ru": "Это свадьба.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "мехъе́р",
     "grammar_notes_ru": "Торжество по случаю заключения брака, свадебный обряд."
   },
@@ -798,7 +925,14 @@
     "grammar_notes_ru": "Мн. ч.: межлисар.",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "mezhlis-ex-1",
+        "sentence_lez": "Им межлис я.",
+        "translation_ru": "Это собрание.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "межли́с"
   },
   {
@@ -827,7 +961,14 @@
     "grammar_notes_ru": "От «мугьман» (гость).",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "muhmanval-ex-1",
+        "sentence_lez": "Им мугьманпересвал я.",
+        "translation_ru": "Это гостеприимство.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "мугьманпересва́л"
   },
   {
@@ -837,7 +978,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-xun-ex-1",
+        "sentence_lez": "Хъун лазим я.",
+        "translation_ru": "Нужно пить.",
+        "status": "published"
+      }
+    ],
     "grammar_notes_ru": "Наст. вр.: хъвазва.",
     "transcription_ru": "хъун"
   },
@@ -848,7 +996,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-gun-ex-1",
+        "sentence_lez": "Гун лазим я.",
+        "translation_ru": "Нужно давать.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "гун",
     "grammar_notes_ru": "Передавать что-либо в руки или во владение другому человеку."
   },
@@ -859,7 +1014,14 @@
     "part_of_speech": "verb",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "v-kachun-ex-1",
+        "sentence_lez": "ЦӀийи ктаб къачун.",
+        "translation_ru": "Взять (получить) новую книгу.",
+        "status": "published"
+      }
+    ],
     "transcription_ru": "къачу́н",
     "grammar_notes_ru": "Принимать, брать себе; также покупать."
   },
