@@ -14,11 +14,18 @@
     "binding": "AI"
   },
   "observability": {
-    "enabled": true
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false
+    }
   },
   "vars": {
     "NEXT_PUBLIC_SUPABASE_URL": "https://tvodnkeytyqqzqvzdczc.supabase.co",
     "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR2b2Rua2V5dHlxcXpxdnpkY3pjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUxODM5MDgsImV4cCI6MjExMDc1OTkwOH0.8R5fFgDdUdfHpuDNwry-hovwd7PdRV8HnCOYWMyLk_k",
-    "NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION": "kpXCGA9r5heEhpuqa2CuOWD0u0iayrjh2X3N6NRujtQ"
+    "NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION": "kpXCGA9r5heEhpuqa2CuOWD0u0iayrjh2X3N6NRujtQ",
+    "NEXT_PUBLIC_CF_ANALYTICS_TOKEN": "9f9f338dd9c1450a88c4f161fb7c1217"
   }
 }
