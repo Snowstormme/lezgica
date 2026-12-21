@@ -12,7 +12,7 @@ describe('Content JSON bundle & Zod schema integrity (Stage 3)', () => {
     expect(bundle.words.length).toBe(2227);
     expect(bundle.units.length).toBe(11);
     expect(bundle.lessons.length).toBe(88);
-    expect(bundle.phrases.length).toBe(40);
+    expect(bundle.phrases.length).toBe(119);
 
     const publishedWords = bundle.words.filter((w) => w.status === 'published');
     const nonPublishedWords = bundle.words.filter(

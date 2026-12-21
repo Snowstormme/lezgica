@@ -14,6 +14,15 @@
         "sentence_lez": "Гьаятда кицӀ ава.",
         "translation_ru": "Во дворе есть собака.",
         "status": "published"
+      },
+      {
+        "slug": "animal-kits-ex-2",
+        "sentence_lez": "Гъуьрчен кицӀ.",
+        "translation_ru": "Охотничья собака.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-kits.jpg"
@@ -52,6 +61,15 @@
         "sentence_lez": "Им гуьрчег чӀулав балкӀан я.",
         "translation_ru": "Это красивый вороной конь.",
         "status": "published"
+      },
+      {
+        "slug": "animal-balkan-ex-2",
+        "sentence_lez": "БалкӀандал акьадарна.",
+        "translation_ru": "Посадил на лошадь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-balkan.jpg"
@@ -71,6 +89,15 @@
         "sentence_lez": "Чи гьаятда кал ава.",
         "translation_ru": "В нашем дворе есть корова.",
         "status": "published"
+      },
+      {
+        "slug": "animal-kal-ex-2",
+        "sentence_lez": "За зи кал гьадал алкӀурна.",
+        "translation_ru": "Я сбыл ему свою корову.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-kal.jpg"
@@ -90,6 +117,15 @@
         "sentence_lez": "ЧӀехи яц.",
         "translation_ru": "Большой бык.",
         "status": "published"
+      },
+      {
+        "slug": "animal-yats-ex-2",
+        "sentence_lez": "Тумакь яц.",
+        "translation_ru": "Бык с обрубленным хвостом.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-yats.jpg"
@@ -109,6 +145,15 @@
         "sentence_lez": "Ангье, атӀа хеб аквазвани?",
         "translation_ru": "Вон ту овцу видишь?",
         "status": "published"
+      },
+      {
+        "slug": "animal-xeb-ex-2",
+        "sentence_lez": "Бугъаз хеб.",
+        "translation_ru": "Суягная овца.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-xeb.jpg"
@@ -128,6 +173,15 @@
         "sentence_lez": "Лацу кӀел.",
         "translation_ru": "Белый ягнёнок.",
         "status": "published"
+      },
+      {
+        "slug": "animal-kel-ex-2",
+        "sentence_lez": "Гъилив вердиш кӀел.",
+        "translation_ru": "Приручённый ягнёнок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-kel.jpg"
@@ -147,6 +201,15 @@
         "sentence_lez": "Яйлахда цӀегь ава.",
         "translation_ru": "На горном пастбище есть коза.",
         "status": "published"
+      },
+      {
+        "slug": "animal-tsegh-ex-2",
+        "sentence_lez": "ЧӀурун цӀегь.",
+        "translation_ru": "Дикая коза.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-tsegh.jpg"
@@ -166,6 +229,15 @@
         "sentence_lez": "ГъвечӀи лам.",
         "translation_ru": "Маленький осёл.",
         "status": "published"
+      },
+      {
+        "slug": "animal-lam-ex-2",
+        "sentence_lez": "Ам лам хьтинди я.",
+        "translation_ru": "Он как осёл.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-lam.jpg"
@@ -185,6 +257,15 @@
         "sentence_lez": "Гьаятда верч ва кӀек ава.",
         "translation_ru": "Во дворе есть курица и петух.",
         "status": "published"
+      },
+      {
+        "slug": "animal-verch-ex-2",
+        "sentence_lez": "Верч какайрал ацукьнава.",
+        "translation_ru": "Курица сидит на яйцах.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-verch.jpg"
@@ -204,6 +285,15 @@
         "sentence_lez": "Яру кӀек.",
         "translation_ru": "Красный петух.",
         "status": "published"
+      },
+      {
+        "slug": "animal-kek-ex-2",
+        "sentence_lez": "КӀекер кикӀизва.",
+        "translation_ru": "Петухи дерутся.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-kek.jpg"
@@ -223,6 +313,15 @@
         "sentence_lez": "Тама жанавур ава.",
         "translation_ru": "В лесу есть волк.",
         "status": "published"
+      },
+      {
+        "slug": "animal-zhanavur-ex-2",
+        "sentence_lez": "Жанавурди ав чӀугвазва.",
+        "translation_ru": "Волк воет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-zhanavur.jpg"
@@ -242,6 +341,15 @@
         "sentence_lez": "Яру сикӀ тама ава.",
         "translation_ru": "Рыжая лиса находится в лесу.",
         "status": "published"
+      },
+      {
+        "slug": "animal-sik-ex-2",
+        "sentence_lez": "СикӀ ракьара гьатна.",
+        "translation_ru": "Лиса попала в капкан.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-sik.jpg"
@@ -261,6 +369,15 @@
         "sentence_lez": "ЧӀехи сев.",
         "translation_ru": "Большой медведь.",
         "status": "published"
+      },
+      {
+        "slug": "animal-sev-ex-2",
+        "sentence_lez": "Сев чилада гьатнавай.",
+        "translation_ru": "Медведь во время зимней спячки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-sev.jpg"
@@ -280,6 +397,15 @@
         "sentence_lez": "Лацу къуьр.",
         "translation_ru": "Белый заяц.",
         "status": "published"
+      },
+      {
+        "slug": "animal-qur-ex-2",
+        "sentence_lez": "Къуьр мадни зарбдиз катна.",
+        "translation_ru": "Заяц побежал ещё быстрее.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-qur.jpg"
@@ -356,6 +482,15 @@
         "sentence_lez": "ЧӀулав гъуьлягъ.",
         "translation_ru": "Чёрная змея.",
         "status": "published"
+      },
+      {
+        "slug": "animal-ghulyagh-ex-2",
+        "sentence_lez": "Гъуьлягъдин агъу.",
+        "translation_ru": "Змеиный яд.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-ghulyagh.jpg"
@@ -375,6 +510,15 @@
         "sentence_lez": "ГъвечӀи кьиф.",
         "translation_ru": "Маленькая мышь.",
         "status": "published"
+      },
+      {
+        "slug": "animal-qif-ex-2",
+        "sentence_lez": "Чуьлдин кьиф.",
+        "translation_ru": "Полевая мышь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-qif.jpg"
@@ -394,6 +538,15 @@
         "sentence_lez": "Лацу лиф цава ава.",
         "translation_ru": "Белый голубь в небе.",
         "status": "published"
+      },
+      {
+        "slug": "animal-lif-ex-2",
+        "sentence_lez": "Вили лиф.",
+        "translation_ru": "Сизый голубь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-lif.jpg"
@@ -451,6 +604,15 @@
         "sentence_lez": "Лацу къаз.",
         "translation_ru": "Белый гусь.",
         "status": "published"
+      },
+      {
+        "slug": "animal-qaz-ex-2",
+        "sentence_lez": "ЧӀуру къаз.",
+        "translation_ru": "Дикий гусь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-qaz.jpg"
@@ -679,6 +841,15 @@
         "sentence_lez": "Гуьрчег чепелукь.",
         "translation_ru": "Красивая бабочка.",
         "status": "published"
+      },
+      {
+        "slug": "animal-chepeluq-ex-2",
+        "sentence_lez": "Чепелукьар кулурдал кьада.",
+        "translation_ru": "Бабочек ловят сачком.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-chepeluq.jpg"
@@ -736,6 +907,15 @@
         "sentence_lez": "ЧӀехи фил.",
         "translation_ru": "Большой слон.",
         "status": "published"
+      },
+      {
+        "slug": "animal-fil-ex-2",
+        "sentence_lez": "Эркек фил.",
+        "translation_ru": "Слон - самец.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-fil.jpg"
@@ -812,6 +992,15 @@
         "sentence_lez": "Гьаятда гъвечӀи дана ава.",
         "translation_ru": "Во дворе есть маленький телёнок.",
         "status": "published"
+      },
+      {
+        "slug": "animal-dana-ex-2",
+        "sentence_lez": "Дана калихъ агалдарна.",
+        "translation_ru": "Телёнка подпустили к корове.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-dana.jpg"
@@ -831,6 +1020,15 @@
         "sentence_lez": "Яйлахда чӀехи гьер ава.",
         "translation_ru": "На горном пастбище есть большой баран.",
         "status": "published"
+      },
+      {
+        "slug": "animal-gher-ex-2",
+        "sentence_lez": "Гвеж гьер.",
+        "translation_ru": "Молодой баран.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-gher.jpg"
@@ -888,6 +1086,15 @@
         "sentence_lez": "Цава кард ава.",
         "translation_ru": "В небе есть сокол.",
         "status": "published"
+      },
+      {
+        "slug": "animal-kard-ex-2",
+        "sentence_lez": "Хам кард.",
+        "translation_ru": "Необученный сокол.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-kard.jpg"
@@ -907,6 +1114,15 @@
         "sentence_lez": "Тама билбилер ава.",
         "translation_ru": "В лесу есть соловьи.",
         "status": "published"
+      },
+      {
+        "slug": "animal-bilbil-ex-2",
+        "sentence_lez": "Багъда билбил рахазва.",
+        "translation_ru": "В саду поёт соловей.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-bilbil.jpg"
@@ -926,6 +1142,15 @@
         "sentence_lez": "Цава чубарукар ава.",
         "translation_ru": "В небе есть ласточки.",
         "status": "published"
+      },
+      {
+        "slug": "animal-swallow-ex-2",
+        "sentence_lez": "Чубарукдин шараг.",
+        "translation_ru": "Птенчик ласточки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "image_path": "/images/animals/animal-swallow.jpg"
@@ -1006,6 +1231,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "animal-cicib-ex-2",
+        "sentence_lez": "Чрай цицӀиб.",
+        "translation_ru": "Жареный цыплёнок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1047,6 +1281,15 @@
         "sentence_lez": "Им кьун я.",
         "translation_ru": "Это козёл.",
         "status": "published"
+      },
+      {
+        "slug": "animal-qun-ex-2",
+        "sentence_lez": "Ахта кьун.",
+        "translation_ru": "Выхолощенный козёл.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1098,7 +1341,14 @@
     "image_path": "/images/animals/animal-suvan-cegh.jpg",
     "status": "published",
     "verified": true,
-    "examples": []
+    "examples": [
+      {
+        "slug": "animal-suvan-cegh-ex-1",
+        "sentence_lez": "Им суван цӀегь я.",
+        "translation_ru": "Это горный тур.",
+        "status": "published"
+      }
+    ]
   },
   {
     "slug": "animal-durna",
@@ -1176,6 +1426,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "animal-tvet-ex-2",
+        "sentence_lez": "КӀвалин тӀветӀ.",
+        "translation_ru": "Комнатная муха.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1211,7 +1470,14 @@
     "image_path": "/images/animals/animal-cinerug.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-cinerug-ex-1",
+        "sentence_lez": "Им чинеруг я.",
+        "translation_ru": "Это ястреб.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1229,7 +1495,14 @@
     "image_path": "/images/animals/animal-calaghan.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-calaghan-ex-1",
+        "sentence_lez": "Им чалагъан я.",
+        "translation_ru": "Это коршун.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1247,7 +1520,14 @@
     "image_path": "/images/animals/animal-turtur.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-turtur-ex-1",
+        "sentence_lez": "Им туртур я.",
+        "translation_ru": "Это перепел.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1265,7 +1545,14 @@
     "image_path": "/images/animals/animal-kerekul.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-kerekul-ex-1",
+        "sentence_lez": "Им керекул я.",
+        "translation_ru": "Это сорока.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1283,7 +1570,14 @@
     "image_path": "/images/animals/animal-papis.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-papis-ex-1",
+        "sentence_lez": "Им пӀапӀиш я.",
+        "translation_ru": "Это жаворонок.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1301,7 +1595,14 @@
     "image_path": "/images/animals/animal-tutuqus.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-tutuqus-ex-1",
+        "sentence_lez": "Им туьтуькъуш я.",
+        "translation_ru": "Это попугай.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1319,7 +1620,14 @@
     "image_path": "/images/animals/animal-tavus.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-tavus-ex-1",
+        "sentence_lez": "Им тӀавус къуш я.",
+        "translation_ru": "Это павлин.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1337,7 +1645,14 @@
     "image_path": "/images/animals/animal-xunduz.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-xunduz-ex-1",
+        "sentence_lez": "Им хундуз я.",
+        "translation_ru": "Это бобр.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1355,7 +1670,14 @@
     "image_path": "/images/animals/animal-qatir.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-qatir-ex-1",
+        "sentence_lez": "Им къатир я.",
+        "translation_ru": "Это мул.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1373,7 +1695,14 @@
     "image_path": "/images/animals/animal-ruc.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-ruc-ex-1",
+        "sentence_lez": "Им руьц я.",
+        "translation_ru": "Это уж.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1391,7 +1720,14 @@
     "image_path": "/images/animals/animal-kit.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-kit-ex-1",
+        "sentence_lez": "Им кит я.",
+        "translation_ru": "Это кит.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1409,7 +1745,14 @@
     "image_path": "/images/animals/animal-tyulen.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-tyulen-ex-1",
+        "sentence_lez": "Им тюлень я.",
+        "translation_ru": "Это тюлень.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1427,7 +1770,14 @@
     "image_path": "/images/animals/animal-sazan.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-sazan-ex-1",
+        "sentence_lez": "Им сазан я.",
+        "translation_ru": "Это сазан.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1445,7 +1795,26 @@
     "image_path": "/images/animals/animal-qirxayagh.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-qirxayagh-ex-1",
+        "sentence_lez": "Къирхаягъдин къармах.",
+        "translation_ru": "Клешня рака.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "animal-qirxayagh-ex-2",
+        "sentence_lez": "Къирхаягъдин гардан.",
+        "translation_ru": "Раковая шейка.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1463,7 +1832,14 @@
     "image_path": "/images/animals/animal-micek.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-micek-ex-1",
+        "sentence_lez": "Им мичек я.",
+        "translation_ru": "Это комар.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1481,7 +1857,14 @@
     "image_path": "/images/animals/animal-xuz.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-xuz-ex-1",
+        "sentence_lez": "Им хуз я.",
+        "translation_ru": "Это оса.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1499,7 +1882,14 @@
     "image_path": "/images/animals/animal-kvak.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-kvak-ex-1",
+        "sentence_lez": "Им квак я.",
+        "translation_ru": "Это червь.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1517,7 +1907,14 @@
     "image_path": "/images/animals/animal-skyunt.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-skyunt-ex-1",
+        "sentence_lez": "Им шкьуьнт я.",
+        "translation_ru": "Это улитка.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1535,7 +1932,17 @@
     "image_path": "/images/animals/animal-ghuc.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-ghuc-ex-1",
+        "sentence_lez": "Тух тежер гъуьчӀ хьтинди.",
+        "translation_ru": "Ненасытный как моль.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1553,7 +1960,14 @@
     "image_path": "/images/animals/animal-tarun.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-tarun-ex-1",
+        "sentence_lez": "Им тарун я.",
+        "translation_ru": "Это таракан.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1571,7 +1985,14 @@
     "image_path": "/images/animals/animal-cut.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-cut-ex-1",
+        "sentence_lez": "Им чӀут я.",
+        "translation_ru": "Это блоха.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",
@@ -1589,7 +2010,14 @@
     "image_path": "/images/animals/animal-kklam.jpg",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "animal-kklam-ex-1",
+        "sentence_lez": "Им ккӀлам я.",
+        "translation_ru": "Это клещ.",
+        "status": "published"
+      }
+    ],
     "sourceId": "talibov-gadzhiev-1966",
     "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
     "license": "dictionary-reference",

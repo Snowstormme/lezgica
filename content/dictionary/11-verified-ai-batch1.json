@@ -259,6 +259,15 @@
         "sentence_lez": "Им вак я.",
         "translation_ru": "Это свинья.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0077-ex-2",
+        "sentence_lez": "Бугъаз вак.",
+        "translation_ru": "Супоросая свинья.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -354,6 +363,15 @@
         "slug": "dict-v4-0093-ex-1",
         "sentence_lez": "Гар акъатна.",
         "translation_ru": "Подул, поднялся ветер.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0093-ex-2",
+        "sentence_lez": "ДакӀардай гар атана.",
+        "translation_ru": "Из окна подул ветер.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -481,6 +499,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0125-ex-2",
+        "sentence_lez": "Гуьлуьтрин дабанар.",
+        "translation_ru": "Пятки носков, чулок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -532,6 +559,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0128-ex-2",
+        "sentence_lez": "Руша рапунихъ гъал акалзавай.",
+        "translation_ru": "Девушка вдевала нитку в ушко иголки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -556,6 +592,15 @@
         "sentence_lez": "Къе гьава мекьи я.",
         "translation_ru": "Сегодня погода холодная.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0133-ex-2",
+        "sentence_lez": "Гьавадин ачухвал.",
+        "translation_ru": "Ясность погоды.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -779,6 +824,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0183-ex-2",
+        "sentence_lez": "Дуьнья акур.",
+        "translation_ru": "Повидавший свет, походивший по свету, видавший виды, бывалый, опытный.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -847,6 +901,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0205-ex-2",
+        "sentence_lez": "Запундин карч.",
+        "translation_ru": "Рожок для хранения жидкого мыла.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -870,6 +933,15 @@
         "slug": "dict-v4-0237-ex-1",
         "sentence_lez": "Катзавай балкӀанар акъваз хьана.",
         "translation_ru": "Скачущие лошади остановились.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0237-ex-2",
+        "sentence_lez": "КӀвалахикай катун.",
+        "translation_ru": "Избегать работы.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -950,6 +1022,15 @@
         "sentence_lez": "Им куьлег я.",
         "translation_ru": "Это ключ.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0255-ex-2",
+        "sentence_lez": "Куьлегдал ахъаюн.",
+        "translation_ru": "Открывать ключом.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -1001,6 +1082,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0262-ex-2",
+        "sentence_lez": "Къвал квай югъ.",
+        "translation_ru": "Дождливый день.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -1024,6 +1114,15 @@
         "slug": "dict-v4-0263-ex-1",
         "sentence_lez": "Къван квай.",
         "translation_ru": "Каменистый.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0263-ex-2",
+        "sentence_lez": "За гуьнедай къван авадарна.",
+        "translation_ru": "Я покатил камень по откосу.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -1152,6 +1251,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0282-ex-2",
+        "sentence_lez": "Сару лавар.",
+        "translation_ru": "Верблюд тёмножёлтой масти.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -1224,6 +1332,15 @@
         "slug": "dict-v4-0297-ex-1",
         "sentence_lez": "Ам яргъи мез авайди я.",
         "translation_ru": "У него длинный язык.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0297-ex-2",
+        "sentence_lez": "Пис мез авай.",
+        "translation_ru": "Злоязычный, злоречивый.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -1324,6 +1441,15 @@
         "sentence_lez": "Им муг я.",
         "translation_ru": "Это гнездо.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0306-ex-2",
+        "sentence_lez": "ТипӀрен муг.",
+        "translation_ru": "Совиное гнездо.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -1399,6 +1525,15 @@
         "sentence_lez": "Им набатат я.",
         "translation_ru": "Это растение.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0312-ex-2",
+        "sentence_lez": "Кьен гадардай набататар.",
+        "translation_ru": "Ползучие, стелющиеся растения.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -1517,7 +1652,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0327-ex-1",
+        "sentence_lez": "Барабардиз паюн.",
+        "translation_ru": "Делить поровну.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B0%D1%8E%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -1540,6 +1685,15 @@
         "sentence_lez": "Им пек я.",
         "translation_ru": "Это тряпка.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0329-ex-2",
+        "sentence_lez": "Столдивай пек гуьцӀ.",
+        "translation_ru": "Протри стол тряпкой.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -1661,6 +1815,15 @@
         "slug": "dict-v4-0339-ex-1",
         "sentence_lez": "Раб ягъай яргъан.",
         "translation_ru": "Стёганое одеяло.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0339-ex-2",
+        "sentence_lez": "Ада вичин тупӀуз раб акьадарна.",
+        "translation_ru": "Он иголкой уколол себе палец.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -1833,6 +1996,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0353-ex-2",
+        "sentence_lez": "Сив аладарун.",
+        "translation_ru": "Разинуть рот.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -1977,6 +2149,15 @@
         "sentence_lez": "Им терез я.",
         "translation_ru": "Это весы.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0370-ex-2",
+        "sentence_lez": "Терездал чӀугун.",
+        "translation_ru": "Взвешивать на весах.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2253,6 +2434,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0395-ex-2",
+        "sentence_lez": "Хзан ругуд касдикай ибарат я.",
+        "translation_ru": "Семья состоит из шести человек.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2318,6 +2508,15 @@
         "sentence_lez": "Хъуьруьн лазим я.",
         "translation_ru": "Нужно смеяться.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0403-ex-2",
+        "sentence_lez": "Кап капуз ягъиз хъуьруьн.",
+        "translation_ru": "Смеяться, хлопая в ладоши.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2358,6 +2557,15 @@
         "slug": "dict-v4-0405-ex-1",
         "sentence_lez": "Кирпичдин цал.",
         "translation_ru": "Стена из кирпича.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0405-ex-2",
+        "sentence_lez": "Къеледин цал.",
+        "translation_ru": "Крепостная стена.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -2416,6 +2624,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0407-ex-2",
+        "sentence_lez": "КичӀе туш чаз цӀай тӀурфан.",
+        "translation_ru": "Мы пройдём сквозь огонь и воду.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2439,6 +2656,15 @@
         "slug": "dict-v4-0413-ex-1",
         "sentence_lez": "Акьалдай чукӀул.",
         "translation_ru": "Складной нож.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0413-ex-2",
+        "sentence_lez": "Ам вучтин чукӀул я?",
+        "translation_ru": "Что за нож?",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -2467,6 +2693,15 @@
         "sentence_lez": "Им чухва я.",
         "translation_ru": "Это черкеска.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0415-ex-2",
+        "sentence_lez": "Рехи чухва.",
+        "translation_ru": "Серая черкеска.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2515,6 +2750,15 @@
         "sentence_lez": "Чуьхуьн лазим я.",
         "translation_ru": "Нужно мыть.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0418-ex-2",
+        "sentence_lez": "Къапар-тӀурар чуьхуьн.",
+        "translation_ru": "Мыть посуду.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2539,6 +2783,15 @@
         "sentence_lez": "ЧӀугун лазим я.",
         "translation_ru": "Нужно курить.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0422-ex-2",
+        "sentence_lez": "ПӀапӀрус чӀугун.",
+        "translation_ru": "Курить папиросу, курить.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2604,6 +2857,15 @@
         "sentence_lez": "Эгъуьнун лазим я.",
         "translation_ru": "Нужно бурить.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0430-ex-2",
+        "sentence_lez": "Буругъдин машиндал эгъуьнун.",
+        "translation_ru": "Бурить бурильной машиной.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2652,6 +2914,15 @@
         "sentence_lez": "Элкъуьн лазим я.",
         "translation_ru": "Нужно вращаться.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0436-ex-2",
+        "sentence_lez": "Бугъадиз элкъуьн.",
+        "translation_ru": "Испаряться, превращаться в пар.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2679,6 +2950,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0437-ex-2",
+        "sentence_lez": "Бугъадиз элкъуьрун.",
+        "translation_ru": "Превращать в пар.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2702,6 +2982,15 @@
         "slug": "dict-v4-0439-ex-1",
         "sentence_lez": "Ам эркек я.",
         "translation_ru": "Он мужчина.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0439-ex-2",
+        "sentence_lez": "Эркек жинсинин.",
+        "translation_ru": "Мужского рода.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -2757,6 +3046,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0446-ex-2",
+        "sentence_lez": "Къуьруь якӀв.",
+        "translation_ru": "Тупой топор.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -2801,6 +3099,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-user-eb-ex-2",
+        "sentence_lez": "Чантадихъ еб акална.",
+        "translation_ru": "К сумке привязал верёвку.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "owner-native-review",
@@ -2822,6 +3129,15 @@
         "slug": "dict-v4-user-gam-ex-1",
         "sentence_lez": "Папа гам ршазва.",
         "translation_ru": "Женщина делает основу для ковра.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-user-gam-ex-2",
+        "sentence_lez": "КӀвал ацӀай гам.",
+        "translation_ru": "Ковёр во всю комнату.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -2915,6 +3231,15 @@
         "sentence_lez": "Им чарх я.",
         "translation_ru": "Это скала.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-user-charx-ex-2",
+        "sentence_lez": "Чархар авай дагъ.",
+        "translation_ru": "Скалистая гора.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "owner-native-review",
@@ -2936,6 +3261,15 @@
         "slug": "dict-v4-user-karas-ex-1",
         "sentence_lez": "КӀарасдин кӀус.",
         "translation_ru": "Деревяшка.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-user-karas-ex-2",
+        "sentence_lez": "Ада якӀв кӀарасда акӀурна.",
+        "translation_ru": "Он всадил топор в дерево.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -3029,6 +3363,15 @@
         "sentence_lez": "Им ажал я.",
         "translation_ru": "Это смерть.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0013-ex-2",
+        "sentence_lez": "Ажал агакьун.",
+        "translation_ru": "Наступать - о смертном часе.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3053,6 +3396,15 @@
         "sentence_lez": "Им азадвал я.",
         "translation_ru": "Это свобода.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0015-ex-2",
+        "sentence_lez": "Азадвал къазанмишун.",
+        "translation_ru": "Завоёвывать свободу, добиваться свободы, освобождения.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3124,6 +3476,15 @@
         "slug": "dict-v4-0089-ex-1",
         "sentence_lez": "Гатун вядеда.",
         "translation_ru": "В летнее время.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0089-ex-2",
+        "sentence_lez": "Гьа вядеда.",
+        "translation_ru": "В то время.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -3275,6 +3636,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0169-ex-2",
+        "sentence_lez": "Ада дин зяйи авуна.",
+        "translation_ru": "Он отрёкся от веры, религии.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3326,6 +3696,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0184-ex-2",
+        "sentence_lez": "Дяведин инвалид.",
+        "translation_ru": "Инвалид войны.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3349,6 +3728,15 @@
         "slug": "dict-v4-0203-ex-1",
         "sentence_lez": "Куьгьне замана.",
         "translation_ru": "Старое время.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0203-ex-2",
+        "sentence_lez": "Къадим заманаяр.",
+        "translation_ru": "Древние времена.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -3479,6 +3867,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0249-ex-2",
+        "sentence_lez": "КичӀевал авун.",
+        "translation_ru": "Проявлять боязнь, страх.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3551,6 +3948,15 @@
         "sentence_lez": "Им кьадар я.",
         "translation_ru": "Это судьба.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0270-ex-2",
+        "sentence_lez": "Къаза кьадар.",
+        "translation_ru": "Рок, фатум, судьба, предопределение.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3575,6 +3981,15 @@
         "sentence_lez": "Им кьиникь я.",
         "translation_ru": "Это смерть.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0274-ex-2",
+        "sentence_lez": "Адан кьиникь рикӀел алачир.",
+        "translation_ru": "Его смерть была неожиданна.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3625,6 +4040,15 @@
         "slug": "dict-v4-0294-ex-1",
         "sentence_lez": "Мас авай къаш.",
         "translation_ru": "Драгоценный камень.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0294-ex-2",
+        "sentence_lez": "Техилдин мас аватна.",
+        "translation_ru": "Цена на зерно снизилась, упала.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -3806,6 +4230,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0380-ex-2",
+        "sentence_lez": "ТӀарвал гун.",
+        "translation_ru": "Причинять боль, делать больно.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -3829,6 +4262,15 @@
         "slug": "dict-v4-0387-ex-1",
         "sentence_lez": "Фикир тагана.",
         "translation_ru": "Не уделив внимания.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0387-ex-2",
+        "sentence_lez": "Фикир ачухун.",
+        "translation_ru": "Разъяснять мысль.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -3905,6 +4347,15 @@
         "sentence_lez": "Им ярар я.",
         "translation_ru": "Это корь.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0447-ex-2",
+        "sentence_lez": "Ярар атун.",
+        "translation_ru": "Болеть корью.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -4080,7 +4531,26 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0009-ex-1",
+        "sentence_lez": "Агъуз аватун.",
+        "translation_ru": "Падать вниз.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0009-ex-2",
+        "sentence_lez": "Агъуз вегьин.",
+        "translation_ru": "Бросать вниз, спускать вниз.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B0%D0%B3%D1%8A%D1%83%D0%B7",
     "license": "CC-BY-SA-4.0",
@@ -4284,6 +4754,15 @@
         "sentence_lez": "Им алишвериш я.",
         "translation_ru": "Это торговля.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0023-ex-2",
+        "sentence_lez": "Алишвериш авун.",
+        "translation_ru": "Заниматься торговлей, коммерцией, куплейпродажей.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -4324,6 +4803,15 @@
         "slug": "dict-v4-0025-ex-1",
         "sentence_lez": "Аллагь къалум хьурай !",
         "translation_ru": "Клянусь богом!",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0025-ex-2",
+        "sentence_lez": "Аллагь патал каци кьифни кьадач.",
+        "translation_ru": "Для бога кошка мышку не тронет.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -4372,6 +4860,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0028-ex-2",
+        "sentence_lez": "Яру алтун.",
+        "translation_ru": "Красное золото.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -4414,7 +4911,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0031-ex-1",
+        "sentence_lez": "Америкадин Сад хьанвай Штатар.",
+        "translation_ru": "Соединённые Штаты Америки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%B4%D0%B8%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -4686,6 +5193,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0045-ex-2",
+        "sentence_lez": "Ачкар пурр авуна къарагъна.",
+        "translation_ru": "Фазан вспорхнул.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -4709,6 +5225,15 @@
         "slug": "dict-v4-0048-ex-1",
         "sentence_lez": "Багьа я.",
         "translation_ru": "Дорого.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0048-ex-2",
+        "sentence_lez": "Багьа парча.",
+        "translation_ru": "Дорогой материал.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -5126,6 +5651,15 @@
         "sentence_lez": "Им бугъ я.",
         "translation_ru": "Это пар.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0072-ex-2",
+        "sentence_lez": "Бугъ алахьун.",
+        "translation_ru": "Подниматься - о паре.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -5173,6 +5707,15 @@
         "slug": "dict-v4-0075-ex-1",
         "sentence_lez": "Им зи хиве авай бурж я.",
         "translation_ru": "Это моя обязанность.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0075-ex-2",
+        "sentence_lez": "Ада вичин хиве авай бурж ада авуна.",
+        "translation_ru": "Он выполнил свой долг.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -5402,6 +5945,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0086-ex-2",
+        "sentence_lez": "Агъадилай виниз.",
+        "translation_ru": "Снизу вверх.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -5546,6 +6098,15 @@
         "sentence_lez": "Им гафалаг я.",
         "translation_ru": "Это словарь.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0096-ex-2",
+        "sentence_lez": "Терминологиядин гафалаг.",
+        "translation_ru": "Терминологический словарь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -5703,6 +6264,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0104-ex-2",
+        "sentence_lez": "Гимидин елкенар.",
+        "translation_ru": "Паруса корабля, корабельные паруса.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -5727,6 +6297,15 @@
         "sentence_lez": "Им гимиш я.",
         "translation_ru": "Это серебро.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0105-ex-2",
+        "sentence_lez": "Гимишдин цам.",
+        "translation_ru": "Серебряный браслет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -5745,7 +6324,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0106-ex-1",
+        "sentence_lez": "Гимишдин цам.",
+        "translation_ru": "Серебряный браслет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D0%B8%D0%BC%D0%B8%D1%88%D0%B4%D0%B8%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -5931,6 +6520,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0115-ex-2",
+        "sentence_lez": "Гурмагъдай туп-туп гум акъатиз башламишна.",
+        "translation_ru": "Из трубы дым повалил клубами.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -5955,6 +6553,15 @@
         "sentence_lez": "Им гунагь я.",
         "translation_ru": "Это грех.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0116-ex-2",
+        "sentence_lez": "Гунагь хьун.",
+        "translation_ru": "Становиться грешным.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -5979,6 +6586,15 @@
         "sentence_lez": "Им гурцӀул я.",
         "translation_ru": "Это щенок.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0120-ex-2",
+        "sentence_lez": "Тумакь гурцӀул.",
+        "translation_ru": "Куцый щенок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -6048,6 +6664,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0129-ex-2",
+        "sentence_lez": "Гъалиб хьун.",
+        "translation_ru": "Побеждать, одолевать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -6071,6 +6696,15 @@
         "slug": "dict-v4-0130-ex-1",
         "sentence_lez": "Ам ял галай гъед я.",
         "translation_ru": "Эта рыба с душком.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0130-ex-2",
+        "sentence_lez": "Кьурай гъед.",
+        "translation_ru": "Вяленая рыба.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -6123,6 +6757,15 @@
         "slug": "dict-v4-0132-ex-1",
         "sentence_lez": "Гъуьр чувалдиз ичӀирна.",
         "translation_ru": "Пересыпал муку в мешок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0132-ex-2",
+        "sentence_lez": "Са гъапа авай гъуьр.",
+        "translation_ru": "Горсть муки.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -6331,6 +6974,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0145-ex-2",
+        "sentence_lez": "Гьекь акъатна.",
+        "translation_ru": "Появился пот.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -6430,6 +7082,15 @@
         "sentence_lez": "Зун Дагъустандай я.",
         "translation_ru": "Я из Дагестана.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0152-ex-2",
+        "sentence_lez": "Дагъустан чӀалар.",
+        "translation_ru": "Дагестанские языки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -6448,7 +7109,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0153-ex-1",
+        "sentence_lez": "Дадлу авун.",
+        "translation_ru": "Делать вкусным.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B0%D0%B4%D0%BB%D1%83",
     "license": "CC-BY-SA-4.0",
@@ -6470,6 +7141,15 @@
         "slug": "dict-v4-0154-ex-1",
         "sentence_lez": "Хуьруьз далдамар атанва.",
         "translation_ru": "В село прибыли барабанщик и зурнисты.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0154-ex-2",
+        "sentence_lez": "Далдамдин ван.",
+        "translation_ru": "Бой барабана.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -6525,6 +7205,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0156-ex-2",
+        "sentence_lez": "Далу агалдун.",
+        "translation_ru": "Прислоняться спиной.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -6548,6 +7237,15 @@
         "slug": "dict-v4-0157-ex-1",
         "sentence_lez": "Дар куьче.",
         "translation_ru": "Узкая улица.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0157-ex-2",
+        "sentence_lez": "Дар авун.",
+        "translation_ru": "Делать узким, тесным.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -6911,6 +7609,15 @@
         "sentence_lez": "Им душманвал я.",
         "translation_ru": "Это вражда.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0181-ex-2",
+        "sentence_lez": "Душманвал авун.",
+        "translation_ru": "Враждовать, проявлять враждебность.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -6935,6 +7642,15 @@
         "sentence_lez": "Им дуьа я.",
         "translation_ru": "Это молитва.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0182-ex-2",
+        "sentence_lez": "Дуьа авун.",
+        "translation_ru": "Молиться, читать молитву.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -6958,6 +7674,15 @@
         "slug": "dict-v4-0185-ex-1",
         "sentence_lez": "Зазни гьакьван еке кӀвал ава.",
         "translation_ru": "И у меня такая большая комната.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0185-ex-2",
+        "sentence_lez": "Акьван еке ич.",
+        "translation_ru": "Такое большое яблоко.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -6986,6 +7711,15 @@
         "sentence_lez": "Им жалгъа я.",
         "translation_ru": "Это сустав.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0186-ex-2",
+        "sentence_lez": "Жалгъада хтун.",
+        "translation_ru": "Вправить сустав.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7057,6 +7791,15 @@
         "slug": "dict-v4-0189-ex-1",
         "sentence_lez": "Тамун жигъир.",
         "translation_ru": "Просека.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0189-ex-2",
+        "sentence_lez": "Жигъирдай абур кестирма фена.",
+        "translation_ru": "По тропинке они пошли напрямик.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -7133,6 +7876,15 @@
         "sentence_lez": "Им жузна я.",
         "translation_ru": "Это вопрос.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0193-ex-2",
+        "sentence_lez": "Са къатда жузнаяр гун.",
+        "translation_ru": "Непрерывно задавать вопросы.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7208,6 +7960,15 @@
         "sentence_lez": "Им жумун я.",
         "translation_ru": "Это айва.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0196-ex-2",
+        "sentence_lez": "Жумун тар.",
+        "translation_ru": "Айвовое дерево.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7379,6 +8140,15 @@
         "sentence_lez": "Им зарар я.",
         "translation_ru": "Это вред.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0207-ex-2",
+        "sentence_lez": "Зарар авун.",
+        "translation_ru": "Вредить, причинять вред, ущерб.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7475,6 +8245,15 @@
         "sentence_lez": "Им зиян я.",
         "translation_ru": "Это вред.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0211-ex-2",
+        "sentence_lez": "Зиян гун.",
+        "translation_ru": "Вредить, причинять, приносить вред, ущерб.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7550,6 +8329,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0215-ex-2",
+        "sentence_lez": "Вилериз иви хъиткьинун.",
+        "translation_ru": "Налиться кровью - о глазах.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7568,7 +8356,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0216-ex-1",
+        "sentence_lez": "Идеологиядин кӀвалах.",
+        "translation_ru": "Идеологическая работа.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B4%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D0%B4%D0%B8%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -7590,6 +8388,15 @@
         "slug": "dict-v4-0217-ex-1",
         "sentence_lez": "КӀвалин иеси.",
         "translation_ru": "Владелец дома, домохозяин.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0217-ex-2",
+        "sentence_lez": "Иеси хьун.",
+        "translation_ru": "Быть, оказаться хозяином, владельцем, собственником.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -7641,6 +8448,15 @@
         "slug": "dict-v4-0219-ex-1",
         "sentence_lez": "Илимдин сессия.",
         "translation_ru": "Научная сессия.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0219-ex-2",
+        "sentence_lez": "Илимрин академия.",
+        "translation_ru": "Академия наук.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -7802,6 +8618,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0226-ex-2",
+        "sentence_lez": "Ихтибардай аватун.",
+        "translation_ru": "Терять доверие.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7931,6 +8756,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0232-ex-2",
+        "sentence_lez": "Кака алагъарун.",
+        "translation_ru": "Лупить яйцо.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -7982,6 +8816,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0234-ex-2",
+        "sentence_lez": "Канабдин кьур.",
+        "translation_ru": "Стебель конопли.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -8005,6 +8848,15 @@
         "slug": "dict-v4-0235-ex-1",
         "sentence_lez": "Экуьнин капӀ.",
         "translation_ru": "Утренняя молитва.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0235-ex-2",
+        "sentence_lez": "Нисинин капӀ.",
+        "translation_ru": "Полуденная молитва.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -8056,6 +8908,15 @@
         "slug": "dict-v4-0238-ex-1",
         "sentence_lez": "Каф алай.",
         "translation_ru": "Пенистый.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0238-ex-2",
+        "sentence_lez": "Цел каф акьалтна.",
+        "translation_ru": "Вода вспенилась, покрылась пеной.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -8135,6 +8996,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0242-ex-2",
+        "sentence_lez": "АлукӀна келледал бапӀах.",
+        "translation_ru": "Надел на голову папаху.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -8158,6 +9028,15 @@
         "slug": "dict-v4-0243-ex-1",
         "sentence_lez": "Кесиб инсан.",
         "translation_ru": "Бедный человек.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0243-ex-2",
+        "sentence_lez": "АкьалтӀай кесиб.",
+        "translation_ru": "Самый что ни на есть бедный.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -8209,6 +9088,15 @@
         "slug": "dict-v4-0245-ex-1",
         "sentence_lez": "Кирс делил.",
         "translation_ru": "Косвенное доказательство.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0245-ex-2",
+        "sentence_lez": "Кирс обжект.",
+        "translation_ru": "Косвенное дополнение.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -8316,7 +9204,26 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0253-ex-1",
+        "sentence_lez": "Къеняй ктӀай.",
+        "translation_ru": "Гнилой внутри, с гнилой сердцевиной.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0253-ex-2",
+        "sentence_lez": "КтӀай яд.",
+        "translation_ru": "Гнилая вода.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D1%82%D3%80%D0%B0%D0%B9",
     "license": "CC-BY-SA-4.0",
@@ -8333,7 +9240,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0256-ex-1",
+        "sentence_lez": "Къазанжисуз хьун.",
+        "translation_ru": "Становиться бесприбыльным.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D1%8A%D0%B0%D0%B7%D0%B0%D0%BD%D0%B6%D0%B8%D1%81%D1%83%D0%B7",
     "license": "CC-BY-SA-4.0",
@@ -8452,7 +9369,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0272-ex-1",
+        "sentence_lez": "КьецӀил хьун.",
+        "translation_ru": "Становиться голым, обнажаться.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D1%8C%D0%B5%D1%86%D3%80%D0%B8%D0%BB",
     "license": "CC-BY-SA-4.0",
@@ -8486,7 +9413,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0277-ex-1",
+        "sentence_lez": "КӀарасдин тӀур.",
+        "translation_ru": "Деревянная ложка.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D3%80%D0%B0%D1%80%D0%B0%D1%81%D0%B4%D0%B8%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -8503,7 +9440,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0280-ex-1",
+        "sentence_lez": "КӀвачи-кӀвачи фин.",
+        "translation_ru": "Идти пешком.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D3%80%D0%B2%D0%B0%D1%87%D0%B8-%D0%BA%D3%80%D0%B2%D0%B0%D1%87%D0%B8",
     "license": "CC-BY-SA-4.0",
@@ -8525,6 +9472,15 @@
         "slug": "dict-v4-0281-ex-1",
         "sentence_lez": "КӀезрияр кьадай куткун.",
         "translation_ru": "Кошёлка для ловли рыб.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0281-ex-2",
+        "sentence_lez": "КӀезрияр кьадай къармах.",
+        "translation_ru": "Крючок для ловли рыбы.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -8617,6 +9573,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0288-ex-2",
+        "sentence_lez": "Табийвилин лишан.",
+        "translation_ru": "Знак покорности, подчинённости.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -8682,6 +9647,15 @@
         "sentence_lez": "Им мал я.",
         "translation_ru": "Это скот.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0292-ex-2",
+        "sentence_lez": "Бугъаз мал.",
+        "translation_ru": "Стельный скот.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -8706,6 +9680,15 @@
         "sentence_lez": "Им малумат я.",
         "translation_ru": "Это информация.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0293-ex-2",
+        "sentence_lez": "Малумат гун.",
+        "translation_ru": "Уведомлять, извещать, информировать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -8733,6 +9716,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0295-ex-2",
+        "sentence_lez": "Масан стха.",
+        "translation_ru": "Дорогой брат.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -8751,7 +9743,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0296-ex-1",
+        "sentence_lez": "Машмашдин цил.",
+        "translation_ru": "Косточка абрикоса.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B0%D1%88%D0%BC%D0%B0%D1%88%D0%B4%D0%B8%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -8836,7 +9838,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0315-ex-1",
+        "sentence_lez": "Недай хъчар.",
+        "translation_ru": "Съедобные травы.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BD%D0%B5%D0%B4%D0%B0%D0%B9",
     "license": "CC-BY-SA-4.0",
@@ -8886,6 +9898,15 @@
         "slug": "dict-v4-0317-ex-1",
         "sentence_lez": "Ахцегь нугъат.",
         "translation_ru": "Ахтынский диалект.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0317-ex-2",
+        "sentence_lez": "Гюне нугъат.",
+        "translation_ru": "Гюнейский диалект.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -9034,7 +10055,26 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0328-ex-1",
+        "sentence_lez": "Педагогикадин институт.",
+        "translation_ru": "Педагогический институт.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0328-ex-2",
+        "sentence_lez": "Педагогикадин рекьяй.",
+        "translation_ru": "С точки зрения педагогики.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BF%D0%B5%D0%B4%D0%B0%D0%B3%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0%D0%B4%D0%B8%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -9523,6 +10563,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0384-ex-2",
+        "sentence_lez": "Столдал улуб ала.",
+        "translation_ru": "На столе лежит книга.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -9547,6 +10596,15 @@
         "sentence_lez": "Заз урус чӀал хъсандиз чида.",
         "translation_ru": "Я хорошо знаю русский язык.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0385-ex-2",
+        "sentence_lez": "И гафар урус чӀалай къачурбур я.",
+        "translation_ru": "Эти слова заимствованы из русского языка.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -9691,7 +10749,17 @@
     "audio_status": "draft",
     "status": "published",
     "verified": true,
-    "examples": [],
+    "examples": [
+      {
+        "slug": "dict-v4-0400-ex-1",
+        "sentence_lez": "Хордин кружок.",
+        "translation_ru": "Хоровой кружок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
     "sourceReference": "https://ru.wiktionary.org/wiki/%D1%85%D0%BE%D1%80%D0%B4%D0%B8%D0%BD",
     "license": "CC-BY-SA-4.0",
@@ -9775,6 +10843,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0410-ex-2",
+        "sentence_lez": "Чапрас хьун.",
+        "translation_ru": "Становиться косым, косить.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -9798,6 +10875,15 @@
         "slug": "dict-v4-0411-ex-1",
         "sentence_lez": "И чехир атӀадалай хейлин туьнт я.",
         "translation_ru": "Это вино гораздо крепче того.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0411-ex-2",
+        "sentence_lez": "Чехир хъун.",
+        "translation_ru": "Пить вино.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -9826,6 +10912,15 @@
         "sentence_lez": "Им чехирчивал я.",
         "translation_ru": "Это виноделие.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-0412-ex-2",
+        "sentence_lez": "Чехирчивал авун.",
+        "translation_ru": "Заниматься виноделием.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -9849,6 +10944,15 @@
         "slug": "dict-v4-0414-ex-1",
         "sentence_lez": "Чуплах хьанвай тарцин хилер.",
         "translation_ru": "Обнажённые ветви дерева.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0414-ex-2",
+        "sentence_lez": "Чуплах авун.",
+        "translation_ru": "Обнажать, оголять.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -10132,6 +11236,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0440-ex-2",
+        "sentence_lez": "Эхиримжи вахтара адаз туькӀуьзвач.",
+        "translation_ru": "В последнее время ему не везёт.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "ruwiktionary-cc-by-sa-4",
@@ -10278,6 +11391,15 @@
         "sentence_lez": "Им угь я.",
         "translation_ru": "Это стон.",
         "status": "published"
+      },
+      {
+        "slug": "dict-v4-owner-ugh-ex-2",
+        "sentence_lez": "Угь ягъун.",
+        "translation_ru": "Стонать, охать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "sourceId": "owner-review-direct",
@@ -10391,6 +11513,15 @@
         "slug": "dict-v4-owner-paru-ex-1",
         "sentence_lez": "Къванцин пару.",
         "translation_ru": "Каменная ограда.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-owner-paru-ex-2",
+        "sentence_lez": "Ракьун пару.",
+        "translation_ru": "Железная ограда.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",

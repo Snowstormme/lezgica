@@ -67,6 +67,15 @@
         "sentence_lez": "Ви хизан гьикӀ я?",
         "translation_ru": "Как твоя семья?",
         "status": "published"
+      },
+      {
+        "slug": "xizan-ex-2",
+        "sentence_lez": "Ирид кьил хизан.",
+        "translation_ru": "Семья из семи человек.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -85,6 +94,15 @@
         "sentence_lez": "Зи буба кӀвале ава.",
         "translation_ru": "Мой отец дома.",
         "status": "published"
+      },
+      {
+        "slug": "buba-ex-2",
+        "sentence_lez": "И арада рушан буба атана акъатна.",
+        "translation_ru": "В это время вдруг появляется отец девушки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -103,6 +121,15 @@
         "sentence_lez": "Азиз диде, ваз пара чухсагъул!",
         "translation_ru": "Дорогая мама, большое тебе спасибо!",
         "status": "published"
+      },
+      {
+        "slug": "dide-ex-2",
+        "sentence_lez": "Багьа диде.",
+        "translation_ru": "Дорогая мама.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -121,6 +148,15 @@
         "sentence_lez": "Ам зи чӀехи хва я.",
         "translation_ru": "Он мой старший сын.",
         "status": "published"
+      },
+      {
+        "slug": "xva-ex-2",
+        "sentence_lez": "За зи хва къуллугъдал акъвазарна.",
+        "translation_ru": "Я определил своего сына на работу.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -139,6 +175,15 @@
         "sentence_lez": "И руш хъсандиз кӀелзава.",
         "translation_ru": "Эта девочка (девушка) хорошо учится.",
         "status": "published"
+      },
+      {
+        "slug": "rush-ex-2",
+        "sentence_lez": "Руш агакьна.",
+        "translation_ru": "Девушка достигла зрелости.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -157,6 +202,15 @@
         "sentence_lez": "Жегьил гада дагъдиз фена.",
         "translation_ru": "Молодой парень пошёл в горы.",
         "status": "published"
+      },
+      {
+        "slug": "gada-ex-2",
+        "sentence_lez": "Ада мугьманар вилив хуьз къапудив гада акъвазарна.",
+        "translation_ru": "Он поставил у ворот мальчика ожидать гостей.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -211,6 +265,15 @@
         "sentence_lez": "Ша чна чими чай хъван!",
         "translation_ru": "Давай выпьем горячего чаю!",
         "status": "published"
+      },
+      {
+        "slug": "chay-ex-2",
+        "sentence_lez": "Чай демда тун.",
+        "translation_ru": "Заварить чай и оставить для настоя.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -229,6 +292,15 @@
         "sentence_lez": "Суфрадал чими фу ала.",
         "translation_ru": "На столе (скатерти) лежит горячий хлеб.",
         "status": "published"
+      },
+      {
+        "slug": "fu-ex-2",
+        "sentence_lez": "Акад фу.",
+        "translation_ru": "Хлеб, испечённый в аке.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -247,6 +319,15 @@
         "sentence_lez": "Заз къайи яд це, минет я.",
         "translation_ru": "Дай мне холодной воды, пожалуйста.",
         "status": "published"
+      },
+      {
+        "slug": "yad-ex-2",
+        "sentence_lez": "Салахъ яд агалдара.",
+        "translation_ru": "Пусти воду в огород.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -337,6 +418,15 @@
         "sentence_lez": "Ахпа за ваз зенг ийида.",
         "translation_ru": "Потом я тебе позвоню.",
         "status": "published"
+      },
+      {
+        "slug": "axpa-ex-2",
+        "sentence_lez": "Садра зун кӀвализ хъфин, ахпа чун килигда.",
+        "translation_ru": "Сперва я схожу домой, а потом мы посмотрим как быть.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -391,6 +481,15 @@
         "sentence_lez": "Мягькем рехъ хьуй!",
         "translation_ru": "Доброго (надёжного) пути!",
         "status": "published"
+      },
+      {
+        "slug": "rex-ex-2",
+        "sentence_lez": "Рехъ акъудун.",
+        "translation_ru": "Отправлять, подготавливать в путь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -427,6 +526,15 @@
         "sentence_lez": "Гила геж я, кӀвализ хъфин.",
         "translation_ru": "Сейчас уже поздно, пойдём домой.",
         "status": "published"
+      },
+      {
+        "slug": "gezh-ex-2",
+        "sentence_lez": "Геж атун.",
+        "translation_ru": "Поздно приходить.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -445,6 +553,15 @@
         "sentence_lez": "Фад хъша!",
         "translation_ru": "Возвращайся скорее!",
         "status": "published"
+      },
+      {
+        "slug": "fad-ex-2",
+        "sentence_lez": "Са тӀимил фад.",
+        "translation_ru": "Недавно, немного раньше.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -463,6 +580,15 @@
         "sentence_lez": "Мад са сеферда тикрар ая.",
         "translation_ru": "Повтори ещё один раз.",
         "status": "published"
+      },
+      {
+        "slug": "mad-ex-2",
+        "sentence_lez": "Рекье чахъ мад юлдашар агалтна.",
+        "translation_ru": "В пути к нам присоединились ещё товарищи.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -481,6 +607,15 @@
         "sentence_lez": "Виридаз салам!",
         "translation_ru": "Всем привет!",
         "status": "published"
+      },
+      {
+        "slug": "viri-ex-2",
+        "sentence_lez": "Вири кӀвачел акьалдарун.",
+        "translation_ru": "Поднять всех на ноги.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -517,6 +652,15 @@
         "sentence_lez": "Бахтлу уьмуьр хьуй ваз!",
         "translation_ru": "Счастливой тебе жизни!",
         "status": "published"
+      },
+      {
+        "slug": "baxtlu-ex-2",
+        "sentence_lez": "Бахтлу авун.",
+        "translation_ru": "Делать счастливым, осчастливливать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -535,6 +679,15 @@
         "sentence_lez": "За ваз чӀехи бахт тӀалабзава.",
         "translation_ru": "Я желаю тебе большого счастья.",
         "status": "published"
+      },
+      {
+        "slug": "baxt-ex-2",
+        "sentence_lez": "Бахтуни атӀун.",
+        "translation_ru": "Быть везучим, быть счастливым.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -610,6 +763,15 @@
         "sentence_lez": "Къе як авач.",
         "translation_ru": "Сегодня мяса нет.",
         "status": "published"
+      },
+      {
+        "slug": "yak-ex-2",
+        "sentence_lez": "Гатай як.",
+        "translation_ru": "Рубленое мясо.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "як"
@@ -628,6 +790,15 @@
         "sentence_lez": "Абуру нек хъвазва.",
         "translation_ru": "Они пьют молоко.",
         "status": "published"
+      },
+      {
+        "slug": "nek-ex-2",
+        "sentence_lez": "Нек куьзна кӀанда.",
+        "translation_ru": "Необходимо процедить молоко.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "нек"
@@ -646,6 +817,15 @@
         "sentence_lez": "Ниси ва чӀем.",
         "translation_ru": "Сыр и масло.",
         "status": "published"
+      },
+      {
+        "slug": "nisi-ex-2",
+        "sentence_lez": "Вил-вил хьайи ниси.",
+        "translation_ru": "Ноздреватый сыр.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "ниси́"
@@ -662,6 +842,15 @@
         "slug": "qel-ex-1",
         "sentence_lez": "Кьел квачир ихтилатар.",
         "translation_ru": "Глупые разговоры.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "qel-ex-2",
+        "sentence_lez": "Са капа авай кьел.",
+        "translation_ru": "Горсть соли.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -685,6 +874,15 @@
         "sentence_lez": "Им чӀем я.",
         "translation_ru": "Это масло.",
         "status": "published"
+      },
+      {
+        "slug": "chem-ex-2",
+        "sentence_lez": "Сур чӀем.",
+        "translation_ru": "Старое масло.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "чӏем"
@@ -701,6 +899,15 @@
         "slug": "virt-ex-1",
         "sentence_lez": "Хам вирт.",
         "translation_ru": "Натуральный мёд.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "virt-ex-2",
+        "sentence_lez": "ЦӀурурай вирт.",
+        "translation_ru": "Топлёный мёд.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -724,6 +931,15 @@
         "sentence_lez": "За яру ич незва.",
         "translation_ru": "Я ем красное яблоко.",
         "status": "published"
+      },
+      {
+        "slug": "ich-ex-2",
+        "sentence_lez": "Акьван еке ич.",
+        "translation_ru": "Такое большое яблоко.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "ич"
@@ -741,6 +957,15 @@
         "slug": "chuxver-ex-1",
         "sentence_lez": "Чуьхвердин тар.",
         "translation_ru": "Грушевое дерево.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "chuxver-ex-2",
+        "sentence_lez": "Акьван чуьхвер.",
+        "translation_ru": "Такая большая груша.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -763,6 +988,15 @@
         "sentence_lez": "Чна хинкӀар незва.",
         "translation_ru": "Мы едим хинкал.",
         "status": "published"
+      },
+      {
+        "slug": "xink-ex-2",
+        "sentence_lez": "Хумрав хинкӀар.",
+        "translation_ru": "Хинкал с финикообразными, рожкообразными галушками.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "хинкӏ"
@@ -781,6 +1015,15 @@
         "sentence_lez": "Къе хуьрек гудай югъ тушни?",
         "translation_ru": "Разве сегодня не тот день, когда дают обед?",
         "status": "pending_review"
+      },
+      {
+        "slug": "xurek-ex-2",
+        "sentence_lez": "ВерцӀи хуьрек.",
+        "translation_ru": "Вкусная пища, лакомое блюдо.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "хуьре́к"
@@ -859,6 +1102,15 @@
         "sentence_lez": "Им тӀур я.",
         "translation_ru": "Это ложка.",
         "status": "published"
+      },
+      {
+        "slug": "tur-ex-2",
+        "sentence_lez": "Алтундин яд ганвай тӀурар.",
+        "translation_ru": "Позолоченные ложки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "тӏур"
@@ -876,6 +1128,15 @@
         "sentence_lez": "Им чайдан я.",
         "translation_ru": "Это чайник.",
         "status": "published"
+      },
+      {
+        "slug": "chaydan-ex-2",
+        "sentence_lez": "Чайдандин кӀуф.",
+        "translation_ru": "Носик чайника.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "чайда́н",
@@ -912,6 +1173,15 @@
         "sentence_lez": "Им мехъер я.",
         "translation_ru": "Это свадьба.",
         "status": "published"
+      },
+      {
+        "slug": "mexer-ex-2",
+        "sentence_lez": "Гур мехъер.",
+        "translation_ru": "Оживлённая, шумная свадьба.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "мехъе́р",
@@ -984,6 +1254,15 @@
         "sentence_lez": "Хъун лазим я.",
         "translation_ru": "Нужно пить.",
         "status": "published"
+      },
+      {
+        "slug": "v-xun-ex-2",
+        "sentence_lez": "Чай дишлема хъун.",
+        "translation_ru": "Пить чай вприкуску.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "grammar_notes_ru": "Наст. вр.: хъвазва.",
@@ -1002,6 +1281,15 @@
         "sentence_lez": "Гун лазим я.",
         "translation_ru": "Нужно давать.",
         "status": "published"
+      },
+      {
+        "slug": "v-gun-ex-2",
+        "sentence_lez": "Азадвал гун.",
+        "translation_ru": "Давать свободу, освобождать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гун",
@@ -1020,6 +1308,15 @@
         "sentence_lez": "ЦӀийи ктаб къачун.",
         "translation_ru": "Взять (получить) новую книгу.",
         "status": "published"
+      },
+      {
+        "slug": "v-kachun-ex-2",
+        "sentence_lez": "Бинедиз къачун.",
+        "translation_ru": "Брать в основу.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "къачу́н",
@@ -1040,6 +1337,15 @@
         "sentence_lez": "За чими фу незва.",
         "translation_ru": "Я ем тёплый хлеб.",
         "status": "published"
+      },
+      {
+        "slug": "v-tun-ex-2",
+        "sentence_lez": "Иштагьдалди тӀуьн.",
+        "translation_ru": "Есть с аппетитом.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   }

@@ -14,6 +14,15 @@
         "sentence_lez": "Лацу жив.",
         "translation_ru": "Белый снег.",
         "status": "published"
+      },
+      {
+        "slug": "adj-latsu-ex-2",
+        "sentence_lez": "Гагь лацу жеда, гагь чӀулав.",
+        "translation_ru": "То белеет, то чернеет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -32,6 +41,15 @@
         "sentence_lez": "ЧӀулав чай.",
         "translation_ru": "Чёрный чай.",
         "status": "published"
+      },
+      {
+        "slug": "adj-chulav-ex-2",
+        "sentence_lez": "Гьакьекьар хьтин чӀулав вилер.",
+        "translation_ru": "Чёрные как агат глаза.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -50,6 +68,15 @@
         "sentence_lez": "Яру ич.",
         "translation_ru": "Красное яблоко.",
         "status": "published"
+      },
+      {
+        "slug": "adj-yaru-ex-2",
+        "sentence_lez": "Яру авун.",
+        "translation_ru": "Делать красным, красить в красный цвет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -68,6 +95,15 @@
         "sentence_lez": "Къацу векь.",
         "translation_ru": "Зелёная трава.",
         "status": "published"
+      },
+      {
+        "slug": "adj-katsu-ex-2",
+        "sentence_lez": "Къацу куьп.",
+        "translation_ru": "Раствор зелёной краски.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -86,6 +122,15 @@
         "sentence_lez": "Хъипи цуьк.",
         "translation_ru": "Жёлтый цветок.",
         "status": "published"
+      },
+      {
+        "slug": "adj-qipi-ex-2",
+        "sentence_lez": "Хъипи ранг.",
+        "translation_ru": "Жёлтый цвет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -104,6 +149,15 @@
         "sentence_lez": "Рехи цифер.",
         "translation_ru": "Серые облака.",
         "status": "published"
+      },
+      {
+        "slug": "adj-rehi-ex-2",
+        "sentence_lez": "Рехи магьут.",
+        "translation_ru": "Серое сукно.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -122,6 +176,15 @@
         "sentence_lez": "ВерцӀи вирт.",
         "translation_ru": "Сладкий мёд.",
         "status": "published"
+      },
+      {
+        "slug": "adj-vertsi-ex-2",
+        "sentence_lez": "ВерцӀи хуьрек.",
+        "translation_ru": "Вкусная пища, лакомое блюдо.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -140,6 +203,15 @@
         "sentence_lez": "Ширин чай.",
         "translation_ru": "Сладкий чай.",
         "status": "published"
+      },
+      {
+        "slug": "adj-shirin-ex-2",
+        "sentence_lez": "Ширин затӀарал рикӀ алайди.",
+        "translation_ru": "Любитель сладкого, сладкоежка.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -158,6 +230,15 @@
         "sentence_lez": "Туькьуьл дад.",
         "translation_ru": "Горький вкус.",
         "status": "published"
+      },
+      {
+        "slug": "adj-tukyul-ex-2",
+        "sentence_lez": "Чайдихъ туькьуьл дад гала.",
+        "translation_ru": "Чай имеет горький привкус.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -176,6 +257,15 @@
         "sentence_lez": "Къайи булахдин яд.",
         "translation_ru": "Холодная родниковая вода.",
         "status": "published"
+      },
+      {
+        "slug": "adj-kayi-ex-2",
+        "sentence_lez": "Къайи чай.",
+        "translation_ru": "Холодный чай.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -194,6 +284,15 @@
         "sentence_lez": "Къе гьава мекьи я.",
         "translation_ru": "Сегодня погода холодная.",
         "status": "published"
+      },
+      {
+        "slug": "adj-mekyi-ex-2",
+        "sentence_lez": "Гьаваяр мекьи я.",
+        "translation_ru": "Погода холодная.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -212,6 +311,15 @@
         "sentence_lez": "Куьруь рехъ.",
         "translation_ru": "Короткая дорога.",
         "status": "published"
+      },
+      {
+        "slug": "adj-kuru-ex-2",
+        "sentence_lez": "Куьруь авун.",
+        "translation_ru": "Делать коротким, укорачивать, сокращать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -230,6 +338,15 @@
         "sentence_lez": "Дерин гьуьл.",
         "translation_ru": "Глубокое море.",
         "status": "published"
+      },
+      {
+        "slug": "adj-derin-ex-2",
+        "sentence_lez": "Дерин къуй.",
+        "translation_ru": "Глубокий колодец.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -248,6 +365,15 @@
         "sentence_lez": "ГуьтӀуь куьче.",
         "translation_ru": "Узкая улица.",
         "status": "published"
+      },
+      {
+        "slug": "adj-gutu-ex-2",
+        "sentence_lez": "ГуьтӀуь парча.",
+        "translation_ru": "Узкая материя.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -266,6 +392,15 @@
         "sentence_lez": "Куьгьне хуьр.",
         "translation_ru": "Древнее село.",
         "status": "published"
+      },
+      {
+        "slug": "adj-kugne-ex-2",
+        "sentence_lez": "Куьгьне аба.",
+        "translation_ru": "Старый халат.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -284,6 +419,15 @@
         "sentence_lez": "ЭрчӀи патахъ элкъуьгъ.",
         "translation_ru": "Поверни направо.",
         "status": "published"
+      },
+      {
+        "slug": "adj-erchi-ex-2",
+        "sentence_lez": "ЭрчӀи кӀвач.",
+        "translation_ru": "Правая нога.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -302,6 +446,15 @@
         "sentence_lez": "Чапла пата хуьр ава.",
         "translation_ru": "С левой стороны находится село.",
         "status": "published"
+      },
+      {
+        "slug": "adj-chapla-ex-2",
+        "sentence_lez": "Чапла кӀвач.",
+        "translation_ru": "Левая нога.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -320,6 +473,15 @@
         "sentence_lez": "Чи дагълар гзаф гуьрчег я.",
         "translation_ru": "Наши горы очень красивые.",
         "status": "published"
+      },
+      {
+        "slug": "adj-gurcheg-ex-2",
+        "sentence_lez": "Гуьрчег авун.",
+        "translation_ru": "Делать красивым, украшать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -356,6 +518,15 @@
         "sentence_lez": "Зун гишин я.",
         "translation_ru": "Я голоден.",
         "status": "published"
+      },
+      {
+        "slug": "adj-gishin-ex-2",
+        "sentence_lez": "Заз гишинда.",
+        "translation_ru": "Я голоден.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -374,6 +545,15 @@
         "sentence_lez": "Им зи гъвечӀи стха я.",
         "translation_ru": "Это мой младший брат.",
         "status": "published"
+      },
+      {
+        "slug": "adj-ghvechi-ex-2",
+        "sentence_lez": "ГъвечӀи стха.",
+        "translation_ru": "Младший брат.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -392,6 +572,15 @@
         "sentence_lez": "Буюр, чими чай хъухъ.",
         "translation_ru": "Пожалуйста, выпей тёплого чаю.",
         "status": "published"
+      },
+      {
+        "slug": "adj-chimi-ex-2",
+        "sentence_lez": "Чими саламар.",
+        "translation_ru": "Горячий, пламенный привет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -410,6 +599,15 @@
         "sentence_lez": "Им цӀийи ктаб я.",
         "translation_ru": "Это новая книга.",
         "status": "published"
+      },
+      {
+        "slug": "adj-tsiyi-ex-2",
+        "sentence_lez": "Къелемар, карандашар ва гьакӀни цӀийи улубар.",
+        "translation_ru": "Ручки, карандаши, а также новые книги.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -428,6 +626,15 @@
         "sentence_lez": "Яргъи рехъ.",
         "translation_ru": "Длинная дорога.",
         "status": "published"
+      },
+      {
+        "slug": "adj-yarghi-ex-2",
+        "sentence_lez": "Яргъи кух галай гуьлуьтар.",
+        "translation_ru": "Носки с длинными паголенками.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -446,6 +653,15 @@
         "sentence_lez": "Гьяркьуь куьче.",
         "translation_ru": "Широкая улица.",
         "status": "published"
+      },
+      {
+        "slug": "adj-gyarqu-ex-2",
+        "sentence_lez": "Гьяркьуь кьаскьанар алай нехирбан.",
+        "translation_ru": "Широкоплечий пастух.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -464,6 +680,15 @@
         "sentence_lez": "Зайиф ван.",
         "translation_ru": "Слабый голос.",
         "status": "published"
+      },
+      {
+        "slug": "adj-zayif-ex-2",
+        "sentence_lez": "Зайиф тереф.",
+        "translation_ru": "Слабая сторона.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -482,6 +707,15 @@
         "sentence_lez": "Кьуьзуь лам.",
         "translation_ru": "Старый осёл.",
         "status": "published"
+      },
+      {
+        "slug": "adj-quzu-ex-2",
+        "sentence_lez": "Вядесуз хьана кьуьзуь.",
+        "translation_ru": "Преждевременно постарел.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -500,6 +734,15 @@
         "sentence_lez": "Йигин балкӀан.",
         "translation_ru": "Быстрый конь.",
         "status": "published"
+      },
+      {
+        "slug": "adj-yigin-ex-2",
+        "sentence_lez": "Йигин вацӀ.",
+        "translation_ru": "Быстрая река.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -518,6 +761,15 @@
         "sentence_lez": "Яваш хъалхъас къиб.",
         "translation_ru": "Медленная черепаха.",
         "status": "published"
+      },
+      {
+        "slug": "adj-yavash-ex-2",
+        "sentence_lez": "Яваш сесиналди.",
+        "translation_ru": "Тихим голосом.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -536,6 +788,15 @@
         "sentence_lez": "Акьуллу кицӀ.",
         "translation_ru": "Умная собака.",
         "status": "published"
+      },
+      {
+        "slug": "adj-aqullu-ex-2",
+        "sentence_lez": "Гзаф акьуллу.",
+        "translation_ru": "Очень умный.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -554,6 +815,15 @@
         "sentence_lez": "Амалдар сикӀ.",
         "translation_ru": "Хитрая лиса.",
         "status": "published"
+      },
+      {
+        "slug": "adj-amaldar-ex-2",
+        "sentence_lez": "Амалдар инсан.",
+        "translation_ru": "Хитрый, изворотливый человек.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -572,6 +842,15 @@
         "sentence_lez": "ЧӀуран къаз.",
         "translation_ru": "Дикий гусь.",
         "status": "published"
+      },
+      {
+        "slug": "adj-churan-ex-2",
+        "sentence_lez": "ЧӀуран гьайван.",
+        "translation_ru": "Дикое животное.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -590,6 +869,15 @@
         "sentence_lez": "КӀвалин кац.",
         "translation_ru": "Домашняя кошка.",
         "status": "published"
+      },
+      {
+        "slug": "adj-kvalin-ex-2",
+        "sentence_lez": "КӀвалин гьайван.",
+        "translation_ru": "Домашнее животное.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -608,6 +896,15 @@
         "sentence_lez": "Кьакьан дагъ.",
         "translation_ru": "Высокая гора.",
         "status": "published"
+      },
+      {
+        "slug": "adj-qaqan-ex-2",
+        "sentence_lez": "Кьакьан буйдин.",
+        "translation_ru": "Высокого роста.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -626,6 +923,15 @@
         "sentence_lez": "Вили цав.",
         "translation_ru": "Синее небо.",
         "status": "published"
+      },
+      {
+        "slug": "adj-vili-ex-2",
+        "sentence_lez": "Вили авун.",
+        "translation_ru": "Синить, делать синим, окрашивать в синий цвет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -644,6 +950,15 @@
         "sentence_lez": "Михьи яд.",
         "translation_ru": "Чистая вода.",
         "status": "published"
+      },
+      {
+        "slug": "adj-mixi-ex-2",
+        "sentence_lez": "Михьи гъилер.",
+        "translation_ru": "Чистые руки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -662,6 +977,15 @@
         "sentence_lez": "КӀеви гаф.",
         "translation_ru": "Твёрдое слово.",
         "status": "published"
+      },
+      {
+        "slug": "adj-kevi-ex-2",
+        "sentence_lez": "Къаяб хьтин кӀеви.",
+        "translation_ru": "Твёрдый как утёс.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -680,6 +1004,15 @@
         "sentence_lez": "Залан кӀвалах.",
         "translation_ru": "Тяжёлая работа.",
         "status": "published"
+      },
+      {
+        "slug": "adj-zalan-ex-2",
+        "sentence_lez": "Залан гъвар.",
+        "translation_ru": "Тяжёлое бревно.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -698,6 +1031,15 @@
         "sentence_lez": "Кьезил рехъ.",
         "translation_ru": "Лёгкая дорога.",
         "status": "published"
+      },
+      {
+        "slug": "adj-qezil-ex-2",
+        "sentence_lez": "Кьезил кӀвалах.",
+        "translation_ru": "Лёгкая, легко исполнимая работа.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -716,6 +1058,15 @@
         "sentence_lez": "ЯцӀу кац.",
         "translation_ru": "Толстый кот.",
         "status": "published"
+      },
+      {
+        "slug": "adj-yatsu-ex-2",
+        "sentence_lez": "ЯцӀу пӀузарар.",
+        "translation_ru": "Толстые губы.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   }

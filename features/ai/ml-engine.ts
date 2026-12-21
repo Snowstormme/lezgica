@@ -357,6 +357,9 @@ const LEZ_SOV_CLAUSE_VERBS = new Set([
   'рахазвач',
   'гъавурда акьазва',
   'гъавурда акьазвач',
+  'ава',
+  'авач',
+  'авани',
 ]);
 
 const LEZ_INTERROGATIVE_WORDS = new Set([
@@ -845,7 +848,9 @@ function applyRussianNounPhraseAgreement(
                 : poss.m;
         continue;
       }
-      const adj = parseRuAdjectiveStem(mod);
+      // Normalize predicative/adverbial "хорошо" directly preceding a noun into adjective "хороший"
+      const adjSource = mod === 'хорошо' ? 'хороший' : mod;
+      const adj = parseRuAdjectiveStem(adjSource);
       if (adj) {
         words[j] = inflectRuAdjective(adj, gn, isDirectObj && gn === 'f', false);
         continue;
@@ -1387,15 +1392,36 @@ export function runDatabaseMlTranslation(
     }
 
     // Deterministic SOV verb-final placement when an overt finite verb precedes objects/locatives
-    const verbIdx = orderedChunks.findIndex((ch) => LEZ_SOV_CLAUSE_VERBS.has(ch.join(' ')));
-    if (verbIdx >= 0 && verbIdx < orderedChunks.length - 1) {
-      const verbChunk = orderedChunks[verbIdx];
+    if (
+      orderedChunks[0]?.length === 2 &&
+      LEZ_POSSESSIVE_LOC2.has(orderedChunks[0][0]!) &&
+      (orderedChunks[0][1] === 'ава' || orderedChunks[0][1] === 'авач')
+    ) {
       orderedChunks = [
-        ...orderedChunks.slice(0, verbIdx),
-        ...orderedChunks.slice(verbIdx + 1),
-        verbChunk,
+        [orderedChunks[0][0]!],
+        ...orderedChunks.slice(1),
+        [orderedChunks[0][1]!],
       ];
-    } else if (orderedChunks.length <= 6) {
+    } else if (
+      orderedChunks[0]?.length === 2 &&
+      LEZ_PRONOUN_CASE[orderedChunks[0][0]!] === 'dative' &&
+      (orderedChunks[0][1] === 'кӀанда' || orderedChunks[0][1] === 'кӀанзава')
+    ) {
+      orderedChunks = [
+        [orderedChunks[0][0]!],
+        ...orderedChunks.slice(1),
+        ['кӀанзава'],
+      ];
+    } else {
+      const verbIdx = orderedChunks.findIndex((ch) => LEZ_SOV_CLAUSE_VERBS.has(ch.join(' ')));
+      if (verbIdx >= 0 && verbIdx < orderedChunks.length - 1) {
+        const verbChunk = orderedChunks[verbIdx];
+        orderedChunks = [
+          ...orderedChunks.slice(0, verbIdx),
+          ...orderedChunks.slice(verbIdx + 1),
+          verbChunk,
+        ];
+      } else if (orderedChunks.length <= 6) {
       // Fallback: learned statistical SOV position priors (e.g. "ава", "авач", "я")
       let bestOrder = orderedChunks;
       let bestOrderScore = scoreSequenceWithLmAndPos(orderedChunks, dirStats, true);
@@ -1419,6 +1445,7 @@ export function runDatabaseMlTranslation(
       }
 
       orderedChunks = bestOrder;
+      }
     }
 
     // Yes/No question suffix "-ни" on affirmative clause-final finite verbs when no wh-word is present

@@ -13,6 +13,15 @@
         "sentence_lez": "За лезги чӀал чирзава.",
         "translation_ru": "Я учу лезгинский язык.",
         "status": "published"
+      },
+      {
+        "slug": "chal-ex-2",
+        "sentence_lez": "Абазин чӀал.",
+        "translation_ru": "Абазинский язык.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -31,6 +40,15 @@
         "sentence_lez": "Зун лезги я.",
         "translation_ru": "Я лезгин (лезгинка).",
         "status": "published"
+      },
+      {
+        "slug": "lezgi-ex-2",
+        "sentence_lez": "Лезги чӀалан грамматика.",
+        "translation_ru": "Грамматика лезгинского языка.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -121,6 +139,15 @@
         "sentence_lez": "Лезгидалди рахух!",
         "translation_ru": "Говори по-лезгински!",
         "status": "published"
+      },
+      {
+        "slug": "raxun-ex-2",
+        "sentence_lez": "Айгьамдалди рахун.",
+        "translation_ru": "Говорить намёками.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -193,6 +220,15 @@
         "sentence_lez": "Багъишламиша, заз чидач.",
         "translation_ru": "Извини, я не знаю.",
         "status": "published"
+      },
+      {
+        "slug": "chidach-ex-2",
+        "sentence_lez": "Адан къехуьндин гъиляй гьиниз фидатӀани чидач.",
+        "translation_ru": "Не знаю, куда деваться из-за его попрёков.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -229,6 +265,15 @@
         "sentence_lez": "Им чи сифте тарс я.",
         "translation_ru": "Это наш первый урок.",
         "status": "published"
+      },
+      {
+        "slug": "tars-ex-2",
+        "sentence_lez": "Алгебрадин тарс.",
+        "translation_ru": "Урок алгебры.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -265,6 +310,15 @@
         "sentence_lez": "Къе за цӀуд цӀийи гаф чирна.",
         "translation_ru": "Сегодня я выучил десять новых слов.",
         "status": "published"
+      },
+      {
+        "slug": "gaf-ex-2",
+        "sentence_lez": "Адак зи гаф акатзавач.",
+        "translation_ru": "Мои слова не действуют на него, он не слушает меня.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -451,6 +505,15 @@
         "sentence_lez": "Ви куьмек герек я.",
         "translation_ru": "Нужна твоя помощь.",
         "status": "published"
+      },
+      {
+        "slug": "kumek-ex-2",
+        "sentence_lez": "Куьмек авун.",
+        "translation_ru": "Оказывать помощь, помогать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -523,6 +586,15 @@
         "sentence_lez": "Белки, ам пака къведа.",
         "translation_ru": "Возможно, он придёт завтра.",
         "status": "published"
+      },
+      {
+        "slug": "belki-ex-2",
+        "sentence_lez": "Белки адай са итимвал акъатин.",
+        "translation_ru": "Может быть, он проявит доброту, отзывчивость.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -577,6 +649,15 @@
         "sentence_lez": "Лезги мисалар ва махар.",
         "translation_ru": "Лезгинские пословицы и сказки.",
         "status": "published"
+      },
+      {
+        "slug": "misal-ex-2",
+        "sentence_lez": "Мисал гъун.",
+        "translation_ru": "Приводить пример.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "миса́л"
@@ -595,6 +676,15 @@
         "sentence_lez": "На куьгьне мах кӀелзава.",
         "translation_ru": "Ты читаешь старую сказку.",
         "status": "published"
+      },
+      {
+        "slug": "max-ex-2",
+        "sentence_lez": "Мах ахъаюн.",
+        "translation_ru": "Рассказывать сказку.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "мах"
@@ -631,6 +721,15 @@
         "sentence_lez": "Баркалла, ви жаваб дуьз я!",
         "translation_ru": "Молодец, твой ответ правильный!",
         "status": "published"
+      },
+      {
+        "slug": "zhavab-ex-2",
+        "sentence_lez": "Жаваб гун.",
+        "translation_ru": "Давать ответ, отвечать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "жава́б"
@@ -649,6 +748,15 @@
         "sentence_lez": "Гьарфба-гьарф кӀела кван.",
         "translation_ru": "Прочитайка по буквам.",
         "status": "pending_review"
+      },
+      {
+        "slug": "harf-ex-2",
+        "sentence_lez": "ЧӀехи гьарф.",
+        "translation_ru": "Заглавная, большая буква.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гьарф"
@@ -684,6 +792,15 @@
         "slug": "van-ex-1",
         "sentence_lez": "Ван акъатна.",
         "translation_ru": "Раздался звук.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "van-ex-2",
+        "sentence_lez": "Ван акъудун.",
+        "translation_ru": "Издавать звук.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -784,6 +901,15 @@
         "sentence_lez": "Ада чар кӀелзава.",
         "translation_ru": "Он читает письмо.",
         "status": "published"
+      },
+      {
+        "slug": "char-ex-2",
+        "sentence_lez": "За чар адал агакьарда.",
+        "translation_ru": "Письмо я доставлю ему.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "чар"
@@ -841,6 +967,15 @@
         "sentence_lez": "Ада гзаф гъалатӀар ахъайзава.",
         "translation_ru": "Он делает много ошибок.",
         "status": "pending_review"
+      },
+      {
+        "slug": "ghalat-ex-2",
+        "sentence_lez": "ГъалатӀ квачир гьич са аббе.",
+        "translation_ru": "Не содержащий никакой ошибки, ни малейшего изъяна.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гъала́тӀ"
@@ -880,6 +1015,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "ixtilat-ex-2",
+        "sentence_lez": "Кими ихтилатар.",
+        "translation_ru": "Глупые разговоры.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "ихтила́т"
@@ -898,6 +1042,15 @@
         "sentence_lez": "Изин це.",
         "translation_ru": "Дай разрешение (разреши).",
         "status": "published"
+      },
+      {
+        "slug": "izin-ex-2",
+        "sentence_lez": "Изин гун.",
+        "translation_ru": "Позволять, разрешать.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "изи́н"
@@ -928,6 +1081,15 @@
         "sentence_lez": "За газетдиз кхьида.",
         "translation_ru": "Я напишу в газету.",
         "status": "pending_review"
+      },
+      {
+        "slug": "v-khin-ex-2",
+        "sentence_lez": "Диктант кхьин.",
+        "translation_ru": "Писать диктант.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "grammar_notes_ru": "Буд. вр.: кхьида.",
@@ -946,6 +1108,15 @@
         "sentence_lez": "За ктаб кӀелзава.",
         "translation_ru": "Я читаю книгу.",
         "status": "published"
+      },
+      {
+        "slug": "v-kelun-ex-2",
+        "sentence_lez": "Корректура кӀелун.",
+        "translation_ru": "Читать корректуру.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "кӀелу́н",
@@ -966,6 +1137,15 @@
         "sentence_lez": "На дуьз лугьузва.",
         "translation_ru": "Ты правильно говоришь.",
         "status": "published"
+      },
+      {
+        "slug": "v-lugun-ex-2",
+        "sentence_lez": "Тир гьал лугьун.",
+        "translation_ru": "Говорить как есть, как было.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -984,6 +1164,15 @@
         "sentence_lez": "За кӀвалах ийизва.",
         "translation_ru": "Я работаю (делаю работу).",
         "status": "published"
+      },
+      {
+        "slug": "v-avun-ex-2",
+        "sentence_lez": "Авадан авун.",
+        "translation_ru": "Делать плодородной.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   }

@@ -358,5 +358,716 @@
     "transcription_ru": "баркалла́, ви жава́б дуьз я!",
     "context_note_ru": "Похвала ученику на уроке.",
     "status": "published"
+  },
+  {
+    "slug": "pb-gik-ava-vun",
+    "category": "greetings",
+    "source_ru": "Как ты? Всё ли спокойно?",
+    "target_lez": "Вун гьикӀ ава? Саламат яни?",
+    "transcription_ru": "вун гьикӀ ава́? салама́т яни́?",
+    "context_note_ru": "Тёплый вопрос при встрече.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-xiyir-xuy-vaz",
+    "category": "greetings",
+    "source_ru": "Пусть у тебя будет благополучие!",
+    "target_lez": "Ваз хийирар хьуй!",
+    "transcription_ru": "ваз хийира́р хьуй!",
+    "context_note_ru": "Доброе пожелание при встрече или прощании.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-sagh-xuy-vun",
+    "category": "greetings",
+    "source_ru": "Будь здоров!",
+    "target_lez": "Вун сагъ хьуй!",
+    "transcription_ru": "вун сагъ хьуй!",
+    "context_note_ru": "Пожелание здоровья собеседнику.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-kvalar-gik-ya",
+    "category": "greetings",
+    "source_ru": "Как идут дела?",
+    "target_lez": "КӀвалахар гьикӀ физва?",
+    "transcription_ru": "кӀвалаха́р гьикӀ фи́зва?",
+    "context_note_ru": "Повседневный вопрос о делах.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-viri-xsan-ava",
+    "category": "greetings",
+    "source_ru": "Всё хорошо, спасибо!",
+    "target_lez": "Вири хъсан ава, чухсагъул!",
+    "transcription_ru": "вири́ хъсан ава́, чухсагъу́л!",
+    "context_note_ru": "Вежливый ответ на вопрос о делах.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-xush-atana-kvaliz",
+    "category": "greetings",
+    "source_ru": "Добро пожаловать домой!",
+    "target_lez": "Хуш атанва кӀвализ!",
+    "transcription_ru": "хуш ата́нва кӀвали́з!",
+    "context_note_ru": "Приветствие пришедшего в дом.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-salam-de-qunshidiz",
+    "category": "greetings",
+    "source_ru": "Передай привет соседу!",
+    "target_lez": "Къуншидиз салам лагь!",
+    "transcription_ru": "къуншиди́з сала́м лагь!",
+    "context_note_ru": "Просьба передать привет.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-za-vun-rixela-tuvach",
+    "category": "greetings",
+    "source_ru": "Я тебя не забываю.",
+    "target_lez": "За вун рикӀелай алудзавач.",
+    "transcription_ru": "за вун рикӀела́й алудзава́ч.",
+    "context_note_ru": "Выражение тёплого отношения.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-mad-akudan",
+    "category": "greetings",
+    "source_ru": "Ещё увидимся!",
+    "target_lez": "Мад аквада!",
+    "transcription_ru": "мад аквада́!",
+    "context_note_ru": "Дружеское прощание до следующей встречи.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-yaxshi-rek-xuy",
+    "category": "greetings",
+    "source_ru": "Счастливого пути!",
+    "target_lez": "Рехъ хъсан хьуй!",
+    "transcription_ru": "рехъ хъсан хьуй!",
+    "context_note_ru": "Пожелание благополучной дороги.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-baxishla-za",
+    "category": "greetings",
+    "source_ru": "Прости меня, пожалуйста.",
+    "target_lez": "Багъишламиша зун, зин дуст.",
+    "transcription_ru": "багъишлами́ша зун, зин дуст.",
+    "context_note_ru": "Вежливое извинение.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-saghray-chi-dustar",
+    "category": "greetings",
+    "source_ru": "Да здравствуют наши друзья!",
+    "target_lez": "Сагърай чи дустар!",
+    "transcription_ru": "сагъра́й чи дуста́р!",
+    "context_note_ru": "Торжественное дружеское пожелание.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-za-va-chuxsaghul",
+    "category": "greetings",
+    "source_ru": "Благодарю тебя от души!",
+    "target_lez": "РикӀин сидкьидай чухсагъул!",
+    "transcription_ru": "рикӀи́н сидкьида́й чухсагъу́л!",
+    "context_note_ru": "Искренняя благодарность.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-paka-akudan",
+    "category": "greetings",
+    "source_ru": "Увидимся завтра!",
+    "target_lez": "Пака аквада!",
+    "transcription_ru": "пака́ аквада́!",
+    "context_note_ru": "Прощание до завтра.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-nyanin-vaxt-xsan",
+    "category": "greetings",
+    "source_ru": "Хорошего вечера!",
+    "target_lez": "Нянин вахт хъсан хьуй!",
+    "transcription_ru": "няни́н вахт хъсан хьуй!",
+    "context_note_ru": "Пожелание хорошего вечера.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-vi-tvar-vuch-ya",
+    "category": "greetings",
+    "source_ru": "Как тебя зовут?",
+    "target_lez": "Ви тӀвар вуч я?",
+    "transcription_ru": "ви тӀвар вуч я?",
+    "context_note_ru": "Базовый вопрос при знакомстве.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zi-buba-xure",
+    "category": "family",
+    "source_ru": "Мой отец живёт в селе.",
+    "target_lez": "Зи буба хуьре яшамиш жезва.",
+    "transcription_ru": "зи буба́ хуьре́ яшами́ш же́зва.",
+    "context_note_ru": "Рассказ о родителях.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zi-dide-kvale",
+    "category": "family",
+    "source_ru": "Моя мать сейчас дома.",
+    "target_lez": "Зи диде гила кӀвале ава.",
+    "transcription_ru": "зи диде́ гила́ кӀвале́ ава́.",
+    "context_note_ru": "Упоминание матери.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chi-xzan-chexi-ya",
+    "category": "family",
+    "source_ru": "Наша семья большая и дружная.",
+    "target_lez": "Чи хзан чӀехи ва мегьрибан я.",
+    "transcription_ru": "чи хзан чӀехи́ ва мегьриба́н я.",
+    "context_note_ru": "Описание семьи.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zi-stxa-mektebda",
+    "category": "family",
+    "source_ru": "Мой брат учится в школе.",
+    "target_lez": "Зи стха мектебда кӀелзава.",
+    "transcription_ru": "зи стха мектебда́ кӀелзава́.",
+    "context_note_ru": "Рассказ о брате.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zi-vax-shegherda",
+    "category": "family",
+    "source_ru": "Моя сестра работает в городе.",
+    "target_lez": "Зи вах шегьерда кӀвалахзава.",
+    "transcription_ru": "зи вах шегьерда́ кӀвалахзава́.",
+    "context_note_ru": "Рассказ о сестре.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zi-xalu-atana",
+    "category": "family",
+    "source_ru": "Мой дядя (по матери) приехал.",
+    "target_lez": "Зи халу атанва.",
+    "transcription_ru": "зи халу́ ата́нва.",
+    "context_note_ru": "Новость о приезде родственника.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chi-bade-riki-xsan",
+    "category": "family",
+    "source_ru": "У нашей бабушки доброе сердце.",
+    "target_lez": "Чи бадедихъ хъсан рикӀ ава.",
+    "transcription_ru": "чи бадеди́хъ хъсан рикӀ ава́.",
+    "context_note_ru": "Тёплое высказывание о бабушке.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-gvechi-ayal-ksuna",
+    "category": "family",
+    "source_ru": "Маленький ребёнок уснул.",
+    "target_lez": "ГъвечӀи аял ксунва.",
+    "transcription_ru": "гъвечӀи́ ая́л ксу́нва.",
+    "context_note_ru": "Бытовая фраза о ребёнке.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chi-xtul-yeke-jeza",
+    "category": "family",
+    "source_ru": "Наш внук быстро растёт.",
+    "target_lez": "Чи хтул фад чӀехи жезва.",
+    "transcription_ru": "чи хтул фад чӀехи́ же́зва.",
+    "context_note_ru": "Разговор о детях и внуках.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-aburu-sanal-yashamish",
+    "category": "family",
+    "source_ru": "Они живут вместе.",
+    "target_lez": "Абур санал яшамиш жезва.",
+    "transcription_ru": "абу́р сана́л яшами́ш же́зва.",
+    "context_note_ru": "Фраза с наречием «санал» (вместе).",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zi-xan-daghlara",
+    "category": "family",
+    "source_ru": "Наши родственники живут в горах.",
+    "target_lez": "Чи мукьвабур дагълара яшамиш жезва.",
+    "transcription_ru": "чи мукьвабу́р дагълара́ яшами́ш же́зва.",
+    "context_note_ru": "О родственниках в горах.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zaz-zi-dide-kanzava",
+    "category": "family",
+    "source_ru": "Я очень люблю свою мать.",
+    "target_lez": "Заз зи диде гзаф кӀанзава.",
+    "transcription_ru": "заз зи диде́ гзаф кӀа́нзава.",
+    "context_note_ru": "Выражение любви к матери (датив субъекта).",
+    "status": "published"
+  },
+  {
+    "slug": "pb-buba-kvalax-a",
+    "category": "family",
+    "source_ru": "Отец ушёл на работу.",
+    "target_lez": "Буба кӀвалахдиз фена.",
+    "transcription_ru": "буба́ кӀвалахди́з фена́.",
+    "context_note_ru": "Повседневная семейная фраза.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chi-qunshi-xsan-insan",
+    "category": "family",
+    "source_ru": "Наш сосед — хороший человек.",
+    "target_lez": "Чи къунши хъсан инсан я.",
+    "transcription_ru": "чи къунши́ хъсан инса́н я.",
+    "context_note_ru": "Тёплый отзыв о соседе.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-xzan-kvale-kvatna",
+    "category": "family",
+    "source_ru": "Вся семья собралась дома.",
+    "target_lez": "Вири хзан кӀвале кӀватӀ хьанва.",
+    "transcription_ru": "вири́ хзан кӀвале́ кӀватӀ хьа́нва.",
+    "context_note_ru": "Семейный сбор дома.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-didedi-xurek-xazva",
+    "category": "family",
+    "source_ru": "Мать готовит вкусную еду.",
+    "target_lez": "Дидеди дадлу хуьрек гьазурзава.",
+    "transcription_ru": "дидеди́ дадлу́ хуьре́к гьазурзава́.",
+    "context_note_ru": "Домашняя повседневная фраза.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-muhman-atana",
+    "category": "guest",
+    "source_ru": "К нам пришёл дорогой гость.",
+    "target_lez": "Чахъ играми мугьман атанва.",
+    "transcription_ru": "чахъ играми́ мугьма́н ата́нва.",
+    "context_note_ru": "Сообщение о приходе гостя.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-acuka-sura",
+    "category": "guest",
+    "source_ru": "Садитесь, пожалуйста, за стол.",
+    "target_lez": "Суфрадихъ ацукьа, зин дуст.",
+    "transcription_ru": "суфради́хъ ацу́кьа, зин дуст.",
+    "context_note_ru": "Приглашение гостя к столу.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chimi-chay-xva",
+    "category": "guest",
+    "source_ru": "Выпейте горячего чаю!",
+    "target_lez": "Чими чай хъухъ!",
+    "transcription_ru": "чими́ чай хъухъ!",
+    "context_note_ru": "Вежливое угощение чаем.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-shirin-virt-ava",
+    "category": "guest",
+    "source_ru": "На столе есть сладкий горный мёд.",
+    "target_lez": "Суфрадал ширин суван вирт ава.",
+    "transcription_ru": "суфрада́л шири́н сува́н вирт ава́.",
+    "context_note_ru": "Угощение горным мёдом.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-tsiyi-fu-ne",
+    "category": "guest",
+    "source_ru": "Ешьте свежий хлеб!",
+    "target_lez": "ЦӀийи фу неъ!",
+    "transcription_ru": "цӀийи́ фу неъ!",
+    "context_note_ru": "Предложение свежего хлеба гостю.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-xinkar-dada-ya",
+    "category": "guest",
+    "source_ru": "Хинкал получился очень вкусным.",
+    "target_lez": "ХинкӀар гзаф дадлу хьанва.",
+    "transcription_ru": "хинкӀа́р гзаф дадлу́ хьа́нва.",
+    "context_note_ru": "Похвала угощению.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-vaz-vuch-kanzava",
+    "category": "guest",
+    "source_ru": "Что ты хочешь выпить — чай или кофе?",
+    "target_lez": "Ваз вуч хъваз кӀанзава — чайни я тахьайтӀа къагьвени?",
+    "transcription_ru": "ваз вуч хъваз кӀа́нзава — чайни́ я тахьайтӀа́ къагьвени́?",
+    "context_note_ru": "Предложение напитка гостю.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zaz-samovar-chay",
+    "category": "guest",
+    "source_ru": "Я хочу чай из самовара.",
+    "target_lez": "Заз самовардин чай кӀанзава.",
+    "transcription_ru": "заз самоварди́н чай кӀа́нзава.",
+    "context_note_ru": "Ответ на предложение напитка.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-kvale-qay-yad-ava",
+    "category": "guest",
+    "source_ru": "В доме есть холодная родниковая вода.",
+    "target_lez": "КӀвале булахдин къайи яд ава.",
+    "transcription_ru": "кӀвале́ булахди́н къайи́ яд ава́.",
+    "context_note_ru": "О воде из горного родника.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chi-rek-muhman-xush",
+    "category": "guest",
+    "source_ru": "Гость в нашем доме — всегда радость.",
+    "target_lez": "Мугьман чи кӀвале гьамиша шадвал я.",
+    "transcription_ru": "мугьма́н чи кӀвале́ гьами́ша шадва́л я.",
+    "context_note_ru": "Лезгинская пословица/традиция гостеприимства.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-xurek-chimi-ya",
+    "category": "guest",
+    "source_ru": "Еда ещё горячая.",
+    "target_lez": "Хуьрек гьеле чими я.",
+    "transcription_ru": "хуьре́к гьеле́ чими́ я.",
+    "context_note_ru": "За столом.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-shirin-chuxver-ne",
+    "category": "guest",
+    "source_ru": "Попробуйте сладкую грушу и яблоко.",
+    "target_lez": "Ширин чуьхверни ич неъ.",
+    "transcription_ru": "шири́н чуьхверни́ ич неъ.",
+    "context_note_ru": "Угощение фруктами.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-tsiyi-nisi-xib",
+    "category": "guest",
+    "source_ru": "Этот свежий сыр очень вкусный.",
+    "target_lez": "И цӀийи ниси гзаф дадлу я.",
+    "transcription_ru": "и цӀийи́ ниси́ гзаф дадлу́ я.",
+    "context_note_ru": "Комплимент домашнему сыру.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-giza-xazva-chay",
+    "category": "guest",
+    "source_ru": "Мы с удовольствием пьём зелёный чай.",
+    "target_lez": "Чна шадвилелди къацу чай хъвазва.",
+    "transcription_ru": "чна шадвиле́лди къацу́ чай хъва́зва.",
+    "context_note_ru": "Во время чаепития.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-saghray-gval",
+    "category": "guest",
+    "source_ru": "Спасибо за тёплый приём!",
+    "target_lez": "Чими гьуьрметдай чухсагъул!",
+    "transcription_ru": "чими́ гьуьрметда́й чухсагъу́л!",
+    "context_note_ru": "Благодарность хозяевам.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-mad-shash-kvaliz",
+    "category": "guest",
+    "source_ru": "Приходите к нам ещё в гости!",
+    "target_lez": "Мадни чахъ мугьманвиле ша!",
+    "transcription_ru": "мадни́ чахъ мугьманвиле́ ша!",
+    "context_note_ru": "Приглашение вернуться снова.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-bazar-gina-ava",
+    "category": "road",
+    "source_ru": "Где находится базар?",
+    "target_lez": "Базар гьина ава?",
+    "transcription_ru": "база́р гьина́ ава́?",
+    "context_note_ru": "Вопрос о местонахождении.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-tukven-mukval-ava",
+    "category": "road",
+    "source_ru": "Магазин находится поблизости.",
+    "target_lez": "Туьквен мукьварал ава.",
+    "transcription_ru": "туькве́н мукьвара́л ава́.",
+    "context_note_ru": "Подсказка дороги.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zun-shegherdiz-fizva",
+    "category": "road",
+    "source_ru": "Сегодня я еду в город.",
+    "target_lez": "Къе зун шегьердиз физва.",
+    "transcription_ru": "къе зун шегьерди́з фи́зва.",
+    "context_note_ru": "Планы на поездку.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chun-xuriz-xkfizva",
+    "category": "road",
+    "source_ru": "Завтра мы поедем в наше село.",
+    "target_lez": "Пака чун чи хуьруьз фида.",
+    "transcription_ru": "пака́ чун чи хуьруь́з фида́.",
+    "context_note_ru": "Планы на завтра.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-vun-giniz-fizva",
+    "category": "road",
+    "source_ru": "Куда ты идёшь сейчас?",
+    "target_lez": "Вун гила гьиниз физва?",
+    "transcription_ru": "вун гила́ гьини́з фи́зва?",
+    "context_note_ru": "Вопрос встречному знакомому.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-rek-yargi-ya",
+    "category": "road",
+    "source_ru": "Дорога в горы длинная, но красивая.",
+    "target_lez": "Дагълариз физвай рехъ яргъи, амма гуьрчег я.",
+    "transcription_ru": "дагълари́з физва́й рехъ яргъи́, амма́ гуьрче́г я.",
+    "context_note_ru": "Описание горной дороги.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-mug-vatsal-ala",
+    "category": "road",
+    "source_ru": "Через реку перекинут старый мост.",
+    "target_lez": "ВацӀал куьгьне муьгъ ала.",
+    "transcription_ru": "вацӀа́л куьгьне́ муьгъ ала́.",
+    "context_note_ru": "Описание дороги у реки.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-tam-yargaz-avach",
+    "category": "road",
+    "source_ru": "Лес совсем недалеко от села.",
+    "target_lez": "Там хуьрелай яргъаз авач.",
+    "transcription_ru": "там хуьрела́й яргъа́з ава́ч.",
+    "context_note_ru": "Ориентир на местности.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-bazar-pakam-acux",
+    "category": "road",
+    "source_ru": "Рынок открывается рано утром.",
+    "target_lez": "Базар пакамахъ фад ахъа жеда.",
+    "transcription_ru": "база́р пакама́хъ фад ахъа́ жеда́.",
+    "context_note_ru": "Расписание работы базара.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-sa-saat-xka",
+    "category": "road",
+    "source_ru": "Через час мы будем дома.",
+    "target_lez": "Са сятилай чун кӀвале жеда.",
+    "transcription_ru": "са сяти́лай чун кӀвале́ жеда́.",
+    "context_note_ru": "Время прибытия.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-aniz-gik-fida",
+    "category": "road",
+    "source_ru": "Как мне туда добраться?",
+    "target_lez": "Аниз гьикӀ фида?",
+    "transcription_ru": "ани́з гьикӀ фида́?",
+    "context_note_ru": "Вопрос о маршруте.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-vun-ini-mukval",
+    "category": "road",
+    "source_ru": "Иди прямо по этой улице.",
+    "target_lez": "И куьчедай дуьм-дуьз алад.",
+    "transcription_ru": "и куьчеда́й дуьм-дуьз ала́д.",
+    "context_note_ru": "Указание направления.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-bulax-rek-kvalav",
+    "category": "road",
+    "source_ru": "Родник находится рядом с дорогой.",
+    "target_lez": "Булах рекьин къвалав ава.",
+    "transcription_ru": "була́х рекьи́н къвала́в ава́.",
+    "context_note_ru": "Ориентир у дороги.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chux-gar-ava",
+    "category": "road",
+    "source_ru": "Сегодня в горах сильный ветер.",
+    "target_lez": "Къе дагълара къуватлу гар ава.",
+    "transcription_ru": "къе дагълара́ къуватлу́ гар ава́.",
+    "context_note_ru": "Погода в пути.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-tsav-vilid-ya",
+    "category": "road",
+    "source_ru": "Сегодня небо чистое и голубое.",
+    "target_lez": "Къе цав михьи ва вили я.",
+    "transcription_ru": "къе цав михьи́ ва вили́ я.",
+    "context_note_ru": "Погода днём.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-yif-michi-ya",
+    "category": "road",
+    "source_ru": "Ночь тихая и прохладная.",
+    "target_lez": "Йиф секин ва къайи я.",
+    "transcription_ru": "йиф секи́н ва къайи́ я.",
+    "context_note_ru": "Погода ночью.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-vaz-lezgi-chida-ni",
+    "category": "daily",
+    "source_ru": "Ты понимаешь по-лезгински?",
+    "target_lez": "Вун лезгидалди гъавурда акьазвани?",
+    "transcription_ru": "вун лезгидалди́ гъавурда́ акьазвани́?",
+    "context_note_ru": "Вопрос о знании языка.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-zaz-tsiyi-ktab-kiel",
+    "category": "daily",
+    "source_ru": "Вечером я читаю интересную книгу.",
+    "target_lez": "Няниз за маракьлу ктаб кӀелзава.",
+    "transcription_ru": "няни́з за маракьлу́ ктаб кӀелзава́.",
+    "context_note_ru": "Вечернее занятие.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-na-vuch-kxizva",
+    "category": "daily",
+    "source_ru": "Что ты сейчас пишешь?",
+    "target_lez": "Вуна гила вуч кхьизва?",
+    "transcription_ru": "вуна́ гила́ вуч кхьизва́?",
+    "context_note_ru": "Повседневный вопрос.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-za-tsiyi-gafar-kxizva",
+    "category": "daily",
+    "source_ru": "Я записываю новые слова в тетрадь.",
+    "target_lez": "За дафтардиз цӀийи гафар кхьизва.",
+    "transcription_ru": "за дафтарди́з цӀийи́ гафа́р кхьизва́.",
+    "context_note_ru": "На уроке.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-i-gaf-vuch-manaya",
+    "category": "daily",
+    "source_ru": "Что означает это слово?",
+    "target_lez": "И гафунин мана вуч я?",
+    "transcription_ru": "и гафуни́н мана́ вуч я?",
+    "context_note_ru": "Вопрос о значении слова.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-kumek-tse-zaz",
+    "category": "daily",
+    "source_ru": "Помоги мне, пожалуйста!",
+    "target_lez": "Заз куьмек це, зин дуст!",
+    "transcription_ru": "заз куьме́к це, зин дуст!",
+    "context_note_ru": "Просьба о помощи.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-yavash-raxah",
+    "category": "daily",
+    "source_ru": "Говори, пожалуйста, помедленнее.",
+    "target_lez": "Явашдиз рахух, зин дуст.",
+    "transcription_ru": "ява́шдиз раху́х, зин дуст.",
+    "context_note_ru": "Просьба говорить медленнее.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-mad-sada-lagh",
+    "category": "daily",
+    "source_ru": "Повтори, пожалуйста, ещё раз.",
+    "target_lez": "Мад садра лагь.",
+    "transcription_ru": "мад садра́ лагь.",
+    "context_note_ru": "Просьба повторить фразу.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-qe-gik-tars-ava",
+    "category": "daily",
+    "source_ru": "Сегодня у нас новый урок.",
+    "target_lez": "Къе чахъ цӀийи тарс ава.",
+    "transcription_ru": "къе чахъ цӀийи́ тарс ава́.",
+    "context_note_ru": "Перед началом урока.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-vaxt-shumud-ya",
+    "category": "daily",
+    "source_ru": "Который сейчас час?",
+    "target_lez": "Сят шумуд я?",
+    "transcription_ru": "сят шуму́д я?",
+    "context_note_ru": "Вопрос о времени.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-qe-islen-yug-ya",
+    "category": "daily",
+    "source_ru": "Сегодня понедельник, рабочий день.",
+    "target_lez": "Къе ислен югъ я, кӀвалахдин югъ я.",
+    "transcription_ru": "къе исле́н югъ я, кӀвалахди́н югъ я.",
+    "context_note_ru": "О дне недели.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-za-kvalax-iyizva",
+    "category": "daily",
+    "source_ru": "Я сейчас работаю.",
+    "target_lez": "За гила кӀвалах ийизва.",
+    "transcription_ru": "за гила́ кӀвала́х ийизва́.",
+    "context_note_ru": "О текущем занятии.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-vun-mu-chida",
+    "category": "daily",
+    "source_ru": "Знаешь ли ты эту пословицу?",
+    "target_lez": "Ваз и мисал чидани?",
+    "transcription_ru": "ваз и миса́л чидани́?",
+    "context_note_ru": "Разговор о фольклоре.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-suvan-kula-tama",
+    "category": "daily",
+    "source_ru": "Высоко в горах цветут сады.",
+    "target_lez": "Кьакьан дагълара багълар цуькведа ава.",
+    "transcription_ru": "кьакьа́н дагълара́ багъла́р цуькведа́ ава́.",
+    "context_note_ru": "О природе горного Дагестана.",
+    "status": "published"
+  },
+  {
+    "slug": "pb-chin-shumud-kas",
+    "category": "daily",
+    "source_ru": "Сколько человек здесь сегодня?",
+    "target_lez": "Къе ина шумуд кас ава?",
+    "transcription_ru": "къе ина́ шуму́д кас ава́?",
+    "context_note_ru": "Бытовой вопрос о количестве людей.",
+    "status": "published"
   }
 ]

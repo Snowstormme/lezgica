@@ -552,6 +552,25 @@ function loadStrictDatabaseCorpus(): {
     );
   }
 
+  // 2b. Verified literary parallel sentences & collocations (Talibov & Gadzhiev 1966)
+  const verifiedCorpusPath = path.join(ROOT, 'content', 'ml', 'verified-parallel-corpus.json');
+  if (fs.existsSync(verifiedCorpusPath)) {
+    const vc = JSON.parse(fs.readFileSync(verifiedCorpusPath, 'utf8')) as {
+      pairs?: Array<{ lez: string; ru: string; type?: string }>;
+    };
+    for (const p of vc.pairs ?? []) {
+      sentencePairCount++;
+      addPair(
+        {
+          ru: p.ru,
+          lez: p.lez,
+          source: 'phrasebook',
+        },
+        true
+      );
+    }
+  }
+
   // 3. Course units & lessons (teach_words, example sentences, word_input, matching)
   const coursesDir = path.join(ROOT, 'content', 'courses', 'ru-lez');
   for (const unitDir of fs.readdirSync(coursesDir).sort()) {

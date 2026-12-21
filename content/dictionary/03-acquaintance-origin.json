@@ -31,6 +31,15 @@
         "sentence_lez": "Зи тӀвар Али я.",
         "translation_ru": "Моё имя — Али (Меня зовут Али).",
         "status": "published"
+      },
+      {
+        "slug": "tvar-ex-2",
+        "sentence_lez": "ТӀвар акъудун.",
+        "translation_ru": "Исключать имя.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -67,6 +76,15 @@
         "sentence_lez": "Ам вуж я?",
         "translation_ru": "Кто он (она)?",
         "status": "published"
+      },
+      {
+        "slug": "vuzh-ex-2",
+        "sentence_lez": "Адан аксиниз вуж экъечӀда?",
+        "translation_ru": "Кто выступит против него?",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -85,6 +103,15 @@
         "sentence_lez": "Им вуч я?",
         "translation_ru": "Что это?",
         "status": "published"
+      },
+      {
+        "slug": "vuch-ex-2",
+        "sentence_lez": "Багъдилай винихъ вуч гала?",
+        "translation_ru": "Что за садом дальше, выше?",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -139,6 +166,15 @@
         "sentence_lez": "Гзаф чухсагъул!",
         "translation_ru": "Большое спасибо!",
         "status": "published"
+      },
+      {
+        "slug": "gzaf-ex-2",
+        "sentence_lez": "Гзаф азабар акун.",
+        "translation_ru": "Терпеть, переживать много страданий, мучений.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -175,6 +211,15 @@
         "sentence_lez": "ЧӀехибуруз гьуьрмет ая.",
         "translation_ru": "Уважай старших.",
         "status": "published"
+      },
+      {
+        "slug": "yash-ex-2",
+        "sentence_lez": "Яш тамам хьун.",
+        "translation_ru": "Войти в возраст.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -211,6 +256,15 @@
         "sentence_lez": "Ина шумуд ктаб ава?",
         "translation_ru": "Сколько здесь книг?",
         "status": "published"
+      },
+      {
+        "slug": "shumud-ex-2",
+        "sentence_lez": "Тум са шумуд кӀаламдикай ибарат тир.",
+        "translation_ru": "Хвост состоял из нескольких сочленений.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -229,6 +283,15 @@
         "sentence_lez": "Заз къад йис я.",
         "translation_ru": "Мне двадцать лет.",
         "status": "published"
+      },
+      {
+        "slug": "yis-ex-2",
+        "sentence_lez": "Авадан йис.",
+        "translation_ru": "Урожайный, плодородный год.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -247,6 +310,15 @@
         "sentence_lez": "Ам жегьил гада я.",
         "translation_ru": "Он молодой парень.",
         "status": "published"
+      },
+      {
+        "slug": "zhehil-ex-2",
+        "sentence_lez": "Жегьил гада.",
+        "translation_ru": "Молодой человек, юноша.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -266,6 +338,15 @@
         "sentence_lez": "Им зи чӀехи стха я.",
         "translation_ru": "Это мой старший брат.",
         "status": "published"
+      },
+      {
+        "slug": "chexi-ex-2",
+        "sentence_lez": "ЧӀехи гьарф.",
+        "translation_ru": "Заглавная, большая буква.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -319,6 +400,15 @@
         "sentence_lez": "Вун гьина яшамиш жезва?",
         "translation_ru": "Где ты живёшь?",
         "status": "published"
+      },
+      {
+        "slug": "hina-ex-2",
+        "sentence_lez": "Гьина ава?",
+        "translation_ru": "Где находится?",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -337,6 +427,15 @@
         "sentence_lez": "Заз зи ватан гзаф кӀанзава.",
         "translation_ru": "Я очень люблю свою родину.",
         "status": "published"
+      },
+      {
+        "slug": "vatan-ex-2",
+        "sentence_lez": "Чи ватан.",
+        "translation_ru": "Наша родина.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -355,6 +454,15 @@
         "sentence_lez": "Зун хуьряй я.",
         "translation_ru": "Я из села.",
         "status": "published"
+      },
+      {
+        "slug": "xur-ex-2",
+        "sentence_lez": "И хуьр алпан я.",
+        "translation_ru": "Это село - гибельное, пагубное место.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -373,6 +481,15 @@
         "sentence_lez": "Ам чӀехи шегьерда ава.",
         "translation_ru": "Он находится в большом городе.",
         "status": "published"
+      },
+      {
+        "slug": "sheher-ex-2",
+        "sentence_lez": "Шегьерда гзаф къуватар желб хьанва.",
+        "translation_ru": "В городе сосредоточились, скопились большие силы.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -391,6 +508,15 @@
         "sentence_lez": "Им чи кӀвал я.",
         "translation_ru": "Это наш дом.",
         "status": "published"
+      },
+      {
+        "slug": "kval-ex-2",
+        "sentence_lez": "Инал чна кӀвалер ийида.",
+        "translation_ru": "Здесь мы построим дом.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -409,6 +535,15 @@
         "sentence_lez": "Чи куьче гегьенш я.",
         "translation_ru": "Наша улица широкая.",
         "status": "published"
+      },
+      {
+        "slug": "kuche-ex-2",
+        "sentence_lez": "Куьчедал акъатна.",
+        "translation_ru": "Появился на улице.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -427,6 +562,15 @@
         "sentence_lez": "Чи хуьр кьакьан дагълара ава.",
         "translation_ru": "Наше село находится в высоких горах.",
         "status": "published"
+      },
+      {
+        "slug": "dagh-ex-2",
+        "sentence_lez": "Чун дагъдин кьилел акьалтна.",
+        "translation_ru": "Мы поднялись на вершину горы, дошли до вершины горы.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -445,6 +589,15 @@
         "sentence_lez": "Самур чӀехи вацӀ я.",
         "translation_ru": "Самур — большая река.",
         "status": "published"
+      },
+      {
+        "slug": "vats-ex-2",
+        "sentence_lez": "ВацӀ алахьна.",
+        "translation_ru": "Река разлилась.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -463,6 +616,15 @@
         "sentence_lez": "Им чи бубайрин чил я.",
         "translation_ru": "Это земля наших предков (отцов).",
         "status": "published"
+      },
+      {
+        "slug": "chil-ex-2",
+        "sentence_lez": "Авадан чил.",
+        "translation_ru": "Плодородная земля.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -481,6 +643,15 @@
         "sentence_lez": "Чи хуьр шегьердиз мукьва я.",
         "translation_ru": "Наше село близко к городу.",
         "status": "published"
+      },
+      {
+        "slug": "muqva-ex-2",
+        "sentence_lez": "Мукьва гафар.",
+        "translation_ru": "Родственные слова.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -519,6 +690,15 @@
         "slug": "xalq-ex-1",
         "sentence_lez": "Халкьдин мани.",
         "translation_ru": "Народная песня.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "xalq-ex-2",
+        "sentence_lez": "Игит халкь.",
+        "translation_ru": "Героический народ.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -580,6 +760,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "ulkve-ex-2",
+        "sentence_lez": "Капиталист уьлквеяр.",
+        "translation_ru": "Капиталистические страны.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "уьлкве́"
@@ -598,6 +787,15 @@
         "sentence_lez": "Къайи булахдин яд.",
         "translation_ru": "Холодная родниковая вода.",
         "status": "published"
+      },
+      {
+        "slug": "bulax-ex-2",
+        "sentence_lez": "Булахдин яд.",
+        "translation_ru": "Родниковая, ключевая вода.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "була́х"
@@ -616,6 +814,15 @@
         "sentence_lez": "Адаз чӀехи там аквазва.",
         "translation_ru": "Он видит большой лес.",
         "status": "published"
+      },
+      {
+        "slug": "tam-ex-2",
+        "sentence_lez": "Кьери там.",
+        "translation_ru": "Редкий лес.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "там"
@@ -634,6 +841,15 @@
         "sentence_lez": "ЧӀулав гьуьл.",
         "translation_ru": "Чёрное море.",
         "status": "published"
+      },
+      {
+        "slug": "hul-ex-2",
+        "sentence_lez": "Каспий гьуьл.",
+        "translation_ru": "Каспийское море.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гьуьл"
@@ -673,6 +889,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "rak-ex-2",
+        "sentence_lez": "Ахьа рак.",
+        "translation_ru": "Открытая дверь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "рак"
@@ -691,6 +916,15 @@
         "sentence_lez": "ДакӀардиз килиг.",
         "translation_ru": "Посмотри в окно.",
         "status": "published"
+      },
+      {
+        "slug": "dakar-ex-2",
+        "sentence_lez": "ДакӀардай гар атана.",
+        "translation_ru": "Из окна подул ветер.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "дакӀа́р"
@@ -708,6 +942,15 @@
         "slug": "qav-ex-1",
         "sentence_lez": "КӀвалин къав кӀватна.",
         "translation_ru": "Крыша дома провалилась.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "qav-ex-2",
+        "sentence_lez": "Къавар гьалун.",
+        "translation_ru": "Покрывать крышу.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -766,6 +1009,15 @@
         "sentence_lez": "Куьн базардиз физва.",
         "translation_ru": "Вы идёте на базар.",
         "status": "published"
+      },
+      {
+        "slug": "bazar-ex-2",
+        "sentence_lez": "Базардин югъ.",
+        "translation_ru": "Базарный день.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "база́р"
@@ -950,6 +1202,15 @@
         "sentence_lez": "Къе чими рагъ ава.",
         "translation_ru": "Сегодня тёплое солнце.",
         "status": "published"
+      },
+      {
+        "slug": "ragh-ex-2",
+        "sentence_lez": "Рагъ акьун.",
+        "translation_ru": "Осветиться солнцем.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -968,6 +1229,15 @@
         "sentence_lez": "Къе цав гуьрчег я.",
         "translation_ru": "Сегодня небо красивое.",
         "status": "published"
+      },
+      {
+        "slug": "tsav-ex-2",
+        "sentence_lez": "Цав гьалчӀна.",
+        "translation_ru": "Небо стало пасмурным.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -986,6 +1256,15 @@
         "sentence_lez": "Къе къайи марф ава.",
         "translation_ru": "Сегодня холодный дождь.",
         "status": "published"
+      },
+      {
+        "slug": "marf-ex-2",
+        "sentence_lez": "Марф акатна.",
+        "translation_ru": "Пошёл, начался дождь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1004,6 +1283,15 @@
         "sentence_lez": "Дагълара лацу жив ава.",
         "translation_ru": "В горах лежит белый снег.",
         "status": "published"
+      },
+      {
+        "slug": "zhiv-ex-2",
+        "sentence_lez": "Дагъдин кукӀвал жив алама.",
+        "translation_ru": "На вершине горы ещё лежит снег.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   }

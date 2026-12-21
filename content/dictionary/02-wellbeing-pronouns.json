@@ -67,6 +67,15 @@
         "sentence_lez": "Зи кефияр хъсан я.",
         "translation_ru": "У меня хорошее настроение.",
         "status": "published"
+      },
+      {
+        "slug": "kefi-ex-2",
+        "sentence_lez": "Зи кефияр гьакӀани чӀурузва.",
+        "translation_ru": "Настроение у меня и так плохое.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -85,6 +94,15 @@
         "sentence_lez": "Хъсан я, чухсагъул!",
         "translation_ru": "Хорошо, спасибо!",
         "status": "published"
+      },
+      {
+        "slug": "xiz-ex-2",
+        "sentence_lez": "Ажеб хъсан хьаначни!",
+        "translation_ru": "Как хорошо получилось!",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -103,6 +121,15 @@
         "sentence_lez": "Ам лезгидалди хъсандиз рахазва.",
         "translation_ru": "Он хорошо говорит по-лезгински.",
         "status": "published"
+      },
+      {
+        "slug": "xsandiz-ex-2",
+        "sentence_lez": "ЧӀижери хъсандиз ишлемишзава.",
+        "translation_ru": "Пчёлы хорошо работают.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -121,6 +148,15 @@
         "sentence_lez": "КӀвалахар пис туш.",
         "translation_ru": "Дела неплохо.",
         "status": "published"
+      },
+      {
+        "slug": "pis-ex-2",
+        "sentence_lez": "АкьалтӀай пис.",
+        "translation_ru": "Самый плохой.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -157,6 +193,15 @@
         "sentence_lez": "Ви сагъламвал гьикӀ я?",
         "translation_ru": "Как твоё здоровье?",
         "status": "published"
+      },
+      {
+        "slug": "saghlamval-ex-2",
+        "sentence_lez": "Сагъламвал хуьн.",
+        "translation_ru": "Беречь здоровье.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -175,6 +220,15 @@
         "sentence_lez": "Сагълам инсан бахтлу я.",
         "translation_ru": "Здоровый человек счастлив.",
         "status": "published"
+      },
+      {
+        "slug": "saghlam-ex-2",
+        "sentence_lez": "Сагълам жегьил.",
+        "translation_ru": "Парень с крепким здоровьем.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -193,6 +247,15 @@
         "sentence_lez": "Зун кӀвалахал физва.",
         "translation_ru": "Я иду на работу.",
         "status": "published"
+      },
+      {
+        "slug": "kvalax-ex-2",
+        "sentence_lez": "Ада югъ акадар тийиз кӀвалахдай.",
+        "translation_ru": "Он работал, не пропуская дня.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -211,6 +274,15 @@
         "sentence_lez": "Ви кӀвалахар гьикӀ я?",
         "translation_ru": "Как твои дела?",
         "status": "published"
+      },
+      {
+        "slug": "kvalaxar-ex-2",
+        "sentence_lez": "Куьлуь-шуьлуь кӀвалахар.",
+        "translation_ru": "Мелкие дела.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -229,6 +301,15 @@
         "sentence_lez": "Уьмуьр гьикӀ физва?",
         "translation_ru": "Как идёт жизнь?",
         "status": "published"
+      },
+      {
+        "slug": "umur-ex-2",
+        "sentence_lez": "Адаз четин уьмуьр кьисмет хьана.",
+        "translation_ru": "На его долю выпала тяжёлая жизнь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -247,6 +328,15 @@
         "sentence_lez": "Вун акуна зун шад я.",
         "translation_ru": "Я рад тебя видеть.",
         "status": "published"
+      },
+      {
+        "slug": "shad-ex-2",
+        "sentence_lez": "Зун сергьятсуз шад я.",
+        "translation_ru": "Я безгранично рад.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -319,6 +409,15 @@
         "sentence_lez": "Им зи кӀвал я.",
         "translation_ru": "Это мой дом.",
         "status": "published"
+      },
+      {
+        "slug": "zi-ex-2",
+        "sentence_lez": "Вун аквадай вилер авахьрай зи.",
+        "translation_ru": "Пусть ослепнут мои глаза, чтобы не видеть тебя.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -337,6 +436,15 @@
         "sentence_lez": "Заз лезги чӀал кӀанзава.",
         "translation_ru": "Я люблю лезгинский язык (мне нравится).",
         "status": "published"
+      },
+      {
+        "slug": "zaz-ex-2",
+        "sentence_lez": "Багъда ичер амаз-амаз, ада заз ганач.",
+        "translation_ru": "Хотя в саду яблоки и оставались, он мне не дал.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -391,6 +499,15 @@
         "sentence_lez": "Ви тӀвар вуж я?",
         "translation_ru": "Как тебя зовут (кто твоё имя)?",
         "status": "published"
+      },
+      {
+        "slug": "vi-ex-2",
+        "sentence_lez": "АтӀангье ви улуб.",
+        "translation_ru": "Вон твоя книга.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -409,6 +526,15 @@
         "sentence_lez": "Ваз лезги чӀал чидани?",
         "translation_ru": "Ты знаешь лезгинский язык?",
         "status": "published"
+      },
+      {
+        "slug": "vaz-ex-2",
+        "sentence_lez": "Ани ваз вуч хийир гана?",
+        "translation_ru": "Какую пользу тебе принесло то место?",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -427,6 +553,15 @@
         "sentence_lez": "Ам зи дуст я.",
         "translation_ru": "Он (или она) — мой друг.",
         "status": "published"
+      },
+      {
+        "slug": "am-ex-2",
+        "sentence_lez": "Ам тупӀухъ тупӀал галамачиз хтана.",
+        "translation_ru": "Она вернулась без кольца на пальце.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -445,6 +580,15 @@
         "sentence_lez": "Им вуч я?",
         "translation_ru": "Что это?",
         "status": "published"
+      },
+      {
+        "slug": "im-ex-2",
+        "sentence_lez": "Им а кардихъ галаз алакъалу туш.",
+        "translation_ru": "Это не связано с тем делом.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -481,6 +625,15 @@
         "sentence_lez": "Чи хуьр дагълара ава.",
         "translation_ru": "Наше село находится в горах.",
         "status": "published"
+      },
+      {
+        "slug": "chi-ex-2",
+        "sentence_lez": "Вуна чи тӀварар.",
+        "translation_ru": "Ты не перепутай наши имена.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -517,6 +670,15 @@
         "sentence_lez": "Куь кӀвал гьина ава?",
         "translation_ru": "Где находится ваш дом?",
         "status": "published"
+      },
+      {
+        "slug": "ku-ex-2",
+        "sentence_lez": "Ибур куь затӀар я.",
+        "translation_ru": "Это ваши вещи.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -535,6 +697,15 @@
         "sentence_lez": "Абур чи мугьманар я.",
         "translation_ru": "Они — наши гости.",
         "status": "published"
+      },
+      {
+        "slug": "abur-ex-2",
+        "sentence_lez": "Абур гзаф акӀанва.",
+        "translation_ru": "Они очень дружны.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -552,6 +723,15 @@
         "slug": "azar-ex-1",
         "sentence_lez": "Азар акъатна.",
         "translation_ru": "Появилась болезнь, распространилась эпидемия.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "azar-ex-2",
+        "sentence_lez": "Азар чӀугун.",
+        "translation_ru": "Долго болеть, страдать от болезни.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -574,6 +754,15 @@
         "sentence_lez": "Зун бизар хьана.",
         "translation_ru": "Я устал (мне надоело).",
         "status": "published"
+      },
+      {
+        "slug": "bizar-ex-2",
+        "sentence_lez": "Бизар авун.",
+        "translation_ru": "Надоедать, докучать, не давать покоя.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "биза́р"
@@ -591,6 +780,15 @@
         "slug": "xel-ex-1",
         "sentence_lez": "Вуна заз хъел гъимир.",
         "translation_ru": "Не зли меня.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "xel-ex-2",
+        "sentence_lez": "Адак хъел акатна.",
+        "translation_ru": "Его охватил гнев, он рассердился.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -613,6 +811,15 @@
         "sentence_lez": "Чи кӀвале мугьман чӀехи шадвал я.",
         "translation_ru": "Гость в нашем доме — большая радость.",
         "status": "published"
+      },
+      {
+        "slug": "shadval-ex-2",
+        "sentence_lez": "Шадвал абурун ргазвай.",
+        "translation_ru": "Радость их бурлила.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "шадва́л"
@@ -631,6 +838,15 @@
         "sentence_lez": "Адахъ хъсан рикӀ ава.",
         "translation_ru": "У него доброе сердце.",
         "status": "published"
+      },
+      {
+        "slug": "rik-ex-2",
+        "sentence_lez": "Аман, тават, зи рикӀ тӀармир!",
+        "translation_ru": "О , красавица, не терзай моё сердце!",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "рикӏ"
@@ -648,6 +864,15 @@
         "slug": "tal-ex-1",
         "sentence_lez": "Вахъ вуч тӀал аватӀа, заз лагь.",
         "translation_ru": "Какая твоя цель, каково твоё желание, скажи мне.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "tal-ex-2",
+        "sentence_lez": "И тӀалди зун акӀажарзава.",
+        "translation_ru": "Меня от боли корчит.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -670,6 +895,15 @@
         "sentence_lez": "Гъам чӀугумир.",
         "translation_ru": "Не печалься.",
         "status": "published"
+      },
+      {
+        "slug": "gham-ex-2",
+        "sentence_lez": "Гъамуни кьун.",
+        "translation_ru": "Быть в горе.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гъам"
@@ -707,6 +941,15 @@
         "sentence_lez": "Ина чими чай ава.",
         "translation_ru": "Здесь есть тёплый чай.",
         "status": "published"
+      },
+      {
+        "slug": "ava-ex-2",
+        "sentence_lez": "Адаз пул ава.",
+        "translation_ru": "У него есть деньги.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -725,6 +968,15 @@
         "sentence_lez": "Къе марф авач.",
         "translation_ru": "Сегодня дождя нет.",
         "status": "published"
+      },
+      {
+        "slug": "avach-ex-2",
+        "sentence_lez": "Чи арада ахьтинди авач.",
+        "translation_ru": "Среди нас такого нет.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -743,6 +995,15 @@
         "sentence_lez": "Къужадин кьил рехи я.",
         "translation_ru": "Голова старика седая.",
         "status": "published"
+      },
+      {
+        "slug": "qil-ex-2",
+        "sentence_lez": "Кьил галтадун.",
+        "translation_ru": "Качать головой.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -761,6 +1022,15 @@
         "sentence_lez": "ЧӀулав вилер.",
         "translation_ru": "Чёрные глаза.",
         "status": "published"
+      },
+      {
+        "slug": "vil-ex-2",
+        "sentence_lez": "Вил акъатун.",
+        "translation_ru": "Вытекать - о глазе.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -779,6 +1049,15 @@
         "sentence_lez": "ЭрчӀи гъил.",
         "translation_ru": "Правая рука.",
         "status": "published"
+      },
+      {
+        "slug": "ghil-ex-2",
+        "sentence_lez": "Гъил агакьун.",
+        "translation_ru": "Доставать рукой.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -797,6 +1076,15 @@
         "sentence_lez": "Чапла кӀвач.",
         "translation_ru": "Левая нога.",
         "status": "published"
+      },
+      {
+        "slug": "kvach-ex-2",
+        "sentence_lez": "КӀвачер акӀурна акъвазун.",
+        "translation_ru": "Стоять, упёршись ногами.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -815,6 +1103,15 @@
         "sentence_lez": "Адан чӀулав балкӀан.",
         "translation_ru": "Его вороной конь.",
         "status": "published"
+      },
+      {
+        "slug": "pron-adan-ex-2",
+        "sentence_lez": "Адан гафар зак акахьзавач.",
+        "translation_ru": "Его слова мне не нравятся.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -851,6 +1148,15 @@
         "sentence_lez": "Захъ кицӀ ава.",
         "translation_ru": "У меня есть собака.",
         "status": "published"
+      },
+      {
+        "slug": "pron-zax-ex-2",
+        "sentence_lez": "Ада захъ хабарар агакьарзава.",
+        "translation_ru": "Он ставит меня в известность.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -869,6 +1175,15 @@
         "sentence_lez": "Вахъ кац авани?",
         "translation_ru": "У тебя есть кошка?",
         "status": "published"
+      },
+      {
+        "slug": "pron-vax-ex-2",
+        "sentence_lez": "Вахъ аман жеч, адахъ иман.",
+        "translation_ru": "У тебя силы не будет, а у него - веры.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -887,6 +1202,15 @@
         "sentence_lez": "Адахъ кьве балкӀан ава.",
         "translation_ru": "У него есть два коня.",
         "status": "published"
+      },
+      {
+        "slug": "pron-adax-ex-2",
+        "sentence_lez": "Адахъ уьгьуьяр гала.",
+        "translation_ru": "У него кашель.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -959,6 +1283,15 @@
         "sentence_lez": "И кац гуьрчег я.",
         "translation_ru": "Эта кошка красивая.",
         "status": "published"
+      },
+      {
+        "slug": "pron-i-attr-ex-2",
+        "sentence_lez": "И кардал вуна агъузвал мийир.",
+        "translation_ru": "В этом деле ты не уступи, не окажись хуже.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -977,6 +1310,15 @@
         "sentence_lez": "АтӀа балкӀан йигин я.",
         "translation_ru": "Вон тот конь быстрый.",
         "status": "published"
+      },
+      {
+        "slug": "pron-ata-ex-2",
+        "sentence_lez": "АтӀада тӀуьна.",
+        "translation_ru": "Вон тот съел.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1031,6 +1373,15 @@
         "sentence_lez": "Ада чар кӀелзава.",
         "translation_ru": "Он читает письмо.",
         "status": "published"
+      },
+      {
+        "slug": "pron-ada-ex-2",
+        "sentence_lez": "Ада тупӀал галудна.",
+        "translation_ru": "Она сняла кольцо.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1049,6 +1400,15 @@
         "sentence_lez": "Адаз лезги чӀал чида.",
         "translation_ru": "Он знает лезгинский язык.",
         "status": "published"
+      },
+      {
+        "slug": "pron-adaz-ex-2",
+        "sentence_lez": "Адаз вичиз гьич бегенмиш падишагь авайди туш.",
+        "translation_ru": "Нет падишаха, который бы ему нравился.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1085,6 +1445,15 @@
         "sentence_lez": "Чаз чи дагълар кӀанзава.",
         "translation_ru": "Мы любим наши горы.",
         "status": "published"
+      },
+      {
+        "slug": "pron-chaz-ex-2",
+        "sentence_lez": "Белки чаз масанал туькӀуьн.",
+        "translation_ru": "Может быть, нам в другом месте повезёт.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1121,6 +1490,15 @@
         "sentence_lez": "Квез гафарган кӀанзавани?",
         "translation_ru": "Вам нужен словарь?",
         "status": "published"
+      },
+      {
+        "slug": "pron-kvez-ex-2",
+        "sentence_lez": "Квез вуч кӀанзава?",
+        "translation_ru": "Что вам надо?",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1139,6 +1517,15 @@
         "sentence_lez": "Абуру хъсан кӀвалах ийизва.",
         "translation_ru": "Они делают хорошую работу.",
         "status": "published"
+      },
+      {
+        "slug": "pron-aburu-ex-2",
+        "sentence_lez": "Абуру кӀвалах батмишарда.",
+        "translation_ru": "Они провалят работу.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },

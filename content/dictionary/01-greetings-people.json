@@ -67,6 +67,15 @@
         "sentence_lez": "Им зи стха я.",
         "translation_ru": "Это мой брат.",
         "status": "published"
+      },
+      {
+        "slug": "stxa-ex-2",
+        "sentence_lez": "Руш стхадихъ галаз хтана.",
+        "translation_ru": "Девушка пришла с братом.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -85,6 +94,15 @@
         "sentence_lez": "Салам, зи играми вах!",
         "translation_ru": "Здравствуй, моя дорогая сестра!",
         "status": "published"
+      },
+      {
+        "slug": "vax-ex-2",
+        "sentence_lez": "Хайи вах.",
+        "translation_ru": "Родная сестра.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -103,6 +121,15 @@
         "sentence_lez": "Вун зи хъсан дуст я.",
         "translation_ru": "Ты мой хороший друг.",
         "status": "published"
+      },
+      {
+        "slug": "dust-ex-2",
+        "sentence_lez": "Азиз дуст.",
+        "translation_ru": "Дорогой друг.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -121,6 +148,15 @@
         "sentence_lez": "Салам, азиз дуст!",
         "translation_ru": "Привет, дорогой друг!",
         "status": "published"
+      },
+      {
+        "slug": "aziz-ex-2",
+        "sentence_lez": "Азиз дуст.",
+        "translation_ru": "Дорогой друг.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -139,6 +175,15 @@
         "sentence_lez": "Играми дустар, куьн гьикӀ я?",
         "translation_ru": "Дорогие друзья, как вы?",
         "status": "published"
+      },
+      {
+        "slug": "igrami-ex-2",
+        "sentence_lez": "Играми диде.",
+        "translation_ru": "Дорогая мама.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -157,6 +202,15 @@
         "sentence_lez": "Чи кӀвализ мугьман атана.",
         "translation_ru": "В наш дом пришёл гость.",
         "status": "published"
+      },
+      {
+        "slug": "muhman-ex-2",
+        "sentence_lez": "Ада мугьманар вилив хуьз къапудив гада акъвазарна.",
+        "translation_ru": "Он поставил у ворот мальчика ожидать гостей.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -175,6 +229,15 @@
         "sentence_lez": "Ам чи къунши я.",
         "translation_ru": "Он наш сосед.",
         "status": "published"
+      },
+      {
+        "slug": "qunshi-ex-2",
+        "sentence_lez": "Къунши гьукумат.",
+        "translation_ru": "Соседнее государство.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -193,6 +256,15 @@
         "sentence_lez": "Ам гзаф хъсан инсан я.",
         "translation_ru": "Он очень хороший человек.",
         "status": "published"
+      },
+      {
+        "slug": "insan-ex-2",
+        "sentence_lez": "Азгъун нефс авай инсан.",
+        "translation_ru": "Человек с алчной душой, жадный человек.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -373,6 +445,15 @@
         "sentence_lez": "Пакама зун фад къарагъна.",
         "translation_ru": "Утром я рано встал.",
         "status": "published"
+      },
+      {
+        "slug": "pakama-ex-2",
+        "sentence_lez": "Пакама хийирар!",
+        "translation_ru": "Доброе утро!",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -427,6 +508,15 @@
         "sentence_lez": "Йиф секин я.",
         "translation_ru": "Ночь спокойная.",
         "status": "published"
+      },
+      {
+        "slug": "yif-ex-2",
+        "sentence_lez": "Варз алай йиф.",
+        "translation_ru": "Лунная ночь.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -445,6 +535,15 @@
         "sentence_lez": "Къе хъсан югъ я.",
         "translation_ru": "Сегодня хороший день.",
         "status": "published"
+      },
+      {
+        "slug": "yugh-ex-2",
+        "sentence_lez": "Алахьай югъ.",
+        "translation_ru": "Ясный день.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -463,6 +562,15 @@
         "sentence_lez": "Къе чи тарс ава.",
         "translation_ru": "Сегодня у нас есть урок.",
         "status": "published"
+      },
+      {
+        "slug": "qe-ex-2",
+        "sentence_lez": "Вун къе чи хуьре акъваз.",
+        "translation_ru": "Ты сегодня оставайся в нашем селе.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -481,6 +589,15 @@
         "sentence_lez": "Пака чун гуьруьшмиш жеда.",
         "translation_ru": "Завтра мы увидимся.",
         "status": "published"
+      },
+      {
+        "slug": "paka-ex-2",
+        "sentence_lez": "Пака за ви патав зи стха ракъурда.",
+        "translation_ru": "Завтра я к тебе пошлю своего брата.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -499,6 +616,15 @@
         "sentence_lez": "Накь зун хуьре тир.",
         "translation_ru": "Вчера я был в селе.",
         "status": "published"
+      },
+      {
+        "slug": "naq-ex-2",
+        "sentence_lez": "АтӀам накь чи кӀвале авай.",
+        "translation_ru": "Вон тот вчера был у нас.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -517,6 +643,15 @@
         "sentence_lez": "Заз вахт ава.",
         "translation_ru": "У меня есть время.",
         "status": "published"
+      },
+      {
+        "slug": "vaxt-ex-2",
+        "sentence_lez": "Алатай вахт.",
+        "translation_ru": "Прошедшее время.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -535,6 +670,15 @@
         "sentence_lez": "Сят шумуд я?",
         "translation_ru": "Который час?",
         "status": "published"
+      },
+      {
+        "slug": "syat-ex-2",
+        "sentence_lez": "Алтун сят.",
+        "translation_ru": "Золотые часы.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "verified": true
@@ -552,6 +696,15 @@
         "slug": "itim-ex-1",
         "sentence_lez": "Таниш хьухь, им зи итим я.",
         "translation_ru": "Познакомься, это мой муж.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "itim-ex-2",
+        "sentence_lez": "Абурар алай итим.",
+        "translation_ru": "Мужчина приятной внешности.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -574,6 +727,15 @@
         "sentence_lez": "Им дишегьли я.",
         "translation_ru": "Это женщина.",
         "status": "published"
+      },
+      {
+        "slug": "dishegli-ex-2",
+        "sentence_lez": "Жегьил дишегьли.",
+        "translation_ru": "Молодая женщина.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "дишегьли́"
@@ -591,6 +753,15 @@
         "slug": "pab-ex-1",
         "sentence_lez": "Паб гъанвай.",
         "translation_ru": "Женатый.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "pab-ex-2",
+        "sentence_lez": "Бугъаз паб.",
+        "translation_ru": "Беременная женщина.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -631,6 +802,15 @@
         "sentence_lez": "ГъвечӀи аял ксузва.",
         "translation_ru": "Маленький ребёнок спит.",
         "status": "published"
+      },
+      {
+        "slug": "ayal-ex-2",
+        "sentence_lez": "Акахьдай аял.",
+        "translation_ru": "Общительный ребёнок.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "ая́л"
@@ -703,6 +883,15 @@
         "sentence_lez": "Им езне я.",
         "translation_ru": "Это зять.",
         "status": "published"
+      },
+      {
+        "slug": "yezne-ex-2",
+        "sentence_lez": "Езне кьун.",
+        "translation_ru": "Выбирать зятя.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "езне́"
@@ -739,6 +928,15 @@
         "sentence_lez": "Къужадин кьил рехи я.",
         "translation_ru": "Голова старика седая.",
         "status": "published"
+      },
+      {
+        "slug": "quzha-ex-2",
+        "sentence_lez": "Кьуьзуь къужаяр.",
+        "translation_ru": "Дряхлые старики.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "къужа́"
@@ -757,6 +955,15 @@
         "sentence_lez": "Жергеяр цӀусад-цӀусад кас аваз физвай.",
         "translation_ru": "Шли рядами по одиннадцать человек.",
         "status": "pending_review"
+      },
+      {
+        "slug": "kas-ex-2",
+        "sentence_lez": "Агьвал авай кас.",
+        "translation_ru": "Состоятельный человек.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "кас"
@@ -775,6 +982,15 @@
         "sentence_lez": "Им жемят я.",
         "translation_ru": "Это общество.",
         "status": "published"
+      },
+      {
+        "slug": "zhemyat-ex-2",
+        "sentence_lez": "Вири жемят.",
+        "translation_ru": "Весь народ, всё общество.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "жемя́т"
@@ -792,6 +1008,15 @@
         "slug": "yetim-ex-1",
         "sentence_lez": "Касни авачир етим.",
         "translation_ru": "Круглый сирота.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "yetim-ex-2",
+        "sentence_lez": "Етим хьун.",
+        "translation_ru": "Сиротеть, становиться сиротой.",
         "status": "published",
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
@@ -817,6 +1042,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "yuldash-ex-2",
+        "sentence_lez": "Адан гилан юлдашар.",
+        "translation_ru": "Его теперешние товарищи.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "юлда́ш"
@@ -835,6 +1069,15 @@
         "sentence_lez": "Хуьре чӀехи сувар ава.",
         "translation_ru": "В селе большой праздник.",
         "status": "published"
+      },
+      {
+        "slug": "suvar-ex-2",
+        "sentence_lez": "Азиз сувар.",
+        "translation_ru": "Чтимый, дорогой сердцу праздник.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "сува́р"
@@ -853,6 +1096,15 @@
         "sentence_lez": "Чими гатфар ва чими гад.",
         "translation_ru": "Тёплая весна и тёплое лето.",
         "status": "published"
+      },
+      {
+        "slug": "gatfar-ex-2",
+        "sentence_lez": "Гатфар алукьна.",
+        "translation_ru": "Весна наступила.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гатфа́р"
@@ -871,6 +1123,15 @@
         "sentence_lez": "Гад алукьна.",
         "translation_ru": "Наступило лето.",
         "status": "published"
+      },
+      {
+        "slug": "gad-ex-2",
+        "sentence_lez": "Гад акуна-такуна акъатна.",
+        "translation_ru": "Лето прошло незаметно.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гад"
@@ -910,6 +1171,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "qud-ex-2",
+        "sentence_lez": "КӀеви кьуьд.",
+        "translation_ru": "Суровая зима.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "кьуьд"
@@ -928,6 +1198,15 @@
         "sentence_lez": "Гьафтеда ирид югъ ава.",
         "translation_ru": "В неделе семь дней.",
         "status": "published"
+      },
+      {
+        "slug": "hafte-ex-2",
+        "sentence_lez": "Гьафтеда садра.",
+        "translation_ru": "Один раз в неделю.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гьафте́"
@@ -946,6 +1225,15 @@
         "sentence_lez": "Къе ислен я.",
         "translation_ru": "Сегодня понедельник.",
         "status": "published"
+      },
+      {
+        "slug": "islen-ex-2",
+        "sentence_lez": "Ислен къуз.",
+        "translation_ru": "В понедельник.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "исле́н"
@@ -999,6 +1287,15 @@
         "sentence_lez": "Къе хемис я.",
         "translation_ru": "Сегодня четверг.",
         "status": "published"
+      },
+      {
+        "slug": "xemis-ex-2",
+        "sentence_lez": "Хемис йиф.",
+        "translation_ru": "Ночь с четверга на пятницу.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "хеми́с",
@@ -1036,6 +1333,15 @@
         "sentence_lez": "Пака киш я.",
         "translation_ru": "Завтра суббота.",
         "status": "published"
+      },
+      {
+        "slug": "kish-ex-2",
+        "sentence_lez": "Киш къуз.",
+        "translation_ru": "В субботу.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "киш"
@@ -1053,6 +1359,15 @@
         "sentence_lez": "Къе гьяд я.",
         "translation_ru": "Сегодня воскресенье.",
         "status": "published"
+      },
+      {
+        "slug": "gyad-ex-2",
+        "sentence_lez": "Гьяд югъ.",
+        "translation_ru": "Воскресный день, воскресенье.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "гьяд",
@@ -1075,6 +1390,15 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "varz-ex-2",
+        "sentence_lez": "Варз акӀана.",
+        "translation_ru": "Луна зашла.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "варз"
@@ -1092,6 +1416,15 @@
         "sentence_lez": "Акун лазим я.",
         "translation_ru": "Нужно видеть.",
         "status": "published"
+      },
+      {
+        "slug": "v-akun-ex-2",
+        "sentence_lez": "Ахвар акун.",
+        "translation_ru": "Видеть сон.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "grammar_notes_ru": "Основа: ва-/вад-. Ахьтин глагол — см. словарь: «акун».",
@@ -1110,6 +1443,15 @@
         "sentence_lez": "Ксун лазим я.",
         "translation_ru": "Нужно спать.",
         "status": "published"
+      },
+      {
+        "slug": "v-ksun-ex-2",
+        "sentence_lez": "КьецӀила ксун.",
+        "translation_ru": "Спать в чём мать родила.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "ксун",
@@ -1128,6 +1470,15 @@
         "sentence_lez": "КӀвале ацукьун.",
         "translation_ru": "Сидеть дома.",
         "status": "published"
+      },
+      {
+        "slug": "v-acukhun-ex-2",
+        "sentence_lez": "Далу далудиз яна ацукьун.",
+        "translation_ru": "Сидеть спиной к спине.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "transcription_ru": "ацукьу́н",
@@ -1146,6 +1497,15 @@
         "sentence_lez": "Атун лазим я.",
         "translation_ru": "Нужно приходить.",
         "status": "published"
+      },
+      {
+        "slug": "v-atun-ex-2",
+        "sentence_lez": "Геж атун.",
+        "translation_ru": "Поздно приходить.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ],
     "grammar_notes_ru": "Буд. вр.: къведа; прош.: атана; повелит.: ша.",
@@ -1166,6 +1526,15 @@
         "sentence_lez": "Зун кӀвализ физва.",
         "translation_ru": "Я иду домой.",
         "status": "published"
+      },
+      {
+        "slug": "v-fin-ex-2",
+        "sentence_lez": "Армиядиз фин.",
+        "translation_ru": "Уходить на военную службу, в армию.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   },
@@ -1184,6 +1553,15 @@
         "sentence_lez": "ДакӀардиз килиг.",
         "translation_ru": "Посмотри в окно.",
         "status": "published"
+      },
+      {
+        "slug": "v-kiligun-ex-2",
+        "sentence_lez": "Вилин тумунай килигун.",
+        "translation_ru": "Смотреть косо.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
       }
     ]
   }
