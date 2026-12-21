@@ -1,30 +1,5 @@
 [
   {
-    "slug": "dict-v4-0016",
-    "lemma_lez": "айгъур",
-    "translation_ru": "жеребец",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Домашнее животное. Мн. ч.: айгъурар. Взрослый некастрированный самец домашней или дикой лошади.",
-    "image_path": "/images/animals/animal-balkan.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0016-ex-1",
-        "sentence_lez": "Им айгъур я.",
-        "translation_ru": "Это жеребец.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B0%D0%B9%D0%B3%D1%8A%D1%83%D1%80",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "айгъу́р"
-  },
-  {
     "slug": "dict-v4-0020",
     "lemma_lez": "акъатун",
     "translation_ru": "выбывать",
@@ -242,40 +217,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
     "transcription_ru": "буксовату́н"
-  },
-  {
-    "slug": "dict-v4-0077",
-    "lemma_lez": "вак",
-    "translation_ru": "свинья",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Домашнее животное. Мн. ч.: вакар. Домашнее или дикое парнокопытное животное с пятачком.",
-    "image_path": "/images/animals/animal-vak.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0077-ex-1",
-        "sentence_lez": "Им вак я.",
-        "translation_ru": "Это свинья.",
-        "status": "published"
-      },
-      {
-        "slug": "dict-v4-0077-ex-2",
-        "sentence_lez": "Бугъаз вак.",
-        "translation_ru": "Супоросая свинья.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B2%D0%B0%D0%BA",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "вак"
   },
   {
     "slug": "dict-v4-0080",
@@ -635,31 +576,6 @@
     "transcription_ru": "гьалчу́н"
   },
   {
-    "slug": "dict-v4-0144",
-    "lemma_lez": "гьашарат",
-    "translation_ru": "насекомое",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Насекомое. Мн. ч.: гьашаратар. Синоним: пепе. Мелкое беспозвоночное животное с шестью ногами и сегментированным телом.",
-    "image_path": "/images/animals/animal-insect.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0144-ex-1",
-        "sentence_lez": "Им гьашарат я.",
-        "translation_ru": "Это насекомое.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D1%8C%D0%B0%D1%88%D0%B0%D1%80%D0%B0%D1%82",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "гьашара́т"
-  },
-  {
     "slug": "dict-v4-0151",
     "lemma_lez": "дабан",
     "translation_ru": "каблук",
@@ -956,31 +872,6 @@
     "transcription_ru": "ка́тун"
   },
   {
-    "slug": "dict-v4-0250",
-    "lemma_lez": "ккал",
-    "translation_ru": "корова",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Домашнее животное. Мн. ч.: калер. Крупное домашнее молочное животное из семейства полорогих.",
-    "image_path": "/images/animals/animal-kal.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0250-ex-1",
-        "sentence_lez": "Им ккал я.",
-        "translation_ru": "Это корова.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D0%BA%D0%B0%D0%BB",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "ккал"
-  },
-  {
     "slug": "dict-v4-0254",
     "lemma_lez": "куьзун",
     "translation_ru": "фильтровать",
@@ -1233,43 +1124,6 @@
     "transcription_ru": "кӀватӀу́н"
   },
   {
-    "slug": "dict-v4-0282",
-    "lemma_lez": "лавар",
-    "translation_ru": "верблюд",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Домашнее животное. Мн. ч.: лаварар. Синоним: деве. Крупное пустынное вьючное животное с одним или двумя горбами.",
-    "image_path": "/images/animals/animal-deve.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0282-ex-1",
-        "sentence_lez": "Нар лавар.",
-        "translation_ru": "Крупный, породистый верблюд.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0282-ex-2",
-        "sentence_lez": "Сару лавар.",
-        "translation_ru": "Верблюд тёмножёлтой масти.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B0%D0%B2%D0%B0%D1%80",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "лава́р"
-  },
-  {
     "slug": "dict-v4-0283",
     "lemma_lez": "лагун",
     "translation_ru": "лагуна",
@@ -1292,31 +1146,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
     "transcription_ru": "лагу́н"
-  },
-  {
-    "slug": "dict-v4-0284",
-    "lemma_lez": "лелев",
-    "translation_ru": "шакал",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Дикое животное. Мн. ч.: лелевар. Дикий хищный зверь семейства псовых, похожий на небольшого волка.",
-    "image_path": "/images/animals/animal-chaqal.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0284-ex-1",
-        "sentence_lez": "Им лелев я.",
-        "translation_ru": "Это шакал.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BB%D0%B5%D0%BB%D0%B5%D0%B2",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "леле́в"
   },
   {
     "slug": "dict-v4-0297",
@@ -1590,34 +1419,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
     "transcription_ru": "наргими́ш"
-  },
-  {
-    "slug": "dict-v4-0319",
-    "lemma_lez": "нуькӀ",
-    "translation_ru": "маленькая птица",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Мн. ч.: нуькӀвер. Небольшое пернатое позвоночное животное с крыльями и клювом.",
-    "image_path": "/images/animals/animal-nuk.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0319-ex-1",
-        "sentence_lez": "Хуьруьн нуькӀ.",
-        "translation_ru": "Воробей.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BD%D1%83%D1%8C%D0%BA%D3%8F",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "нуькӏ"
   },
   {
     "slug": "dict-v4-0320",
@@ -1928,31 +1729,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
     "transcription_ru": "рум гун"
-  },
-  {
-    "slug": "dict-v4-0348",
-    "lemma_lez": "сайга",
-    "translation_ru": "сайга, сайгак",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Дикое животное. Мн. ч.: сайгаяр. Парнокопытная степная антилопа с характерным мягким носом.",
-    "image_path": "/images/animals/animal-saiga.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0348-ex-1",
-        "sentence_lez": "Им сайга я.",
-        "translation_ru": "Это сайга.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D1%81%D0%B0%D0%B9%D0%B3%D0%B0",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "сайга́"
   },
   {
     "slug": "dict-v4-0351",
@@ -3192,29 +2968,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
     "transcription_ru": "цьук"
-  },
-  {
-    "slug": "dict-v4-user-pepe",
-    "lemma_lez": "пепе",
-    "translation_ru": "насекомое",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Насекомое. Мн. ч.: пепеяр. Синоним: гьашарат. Небольшое членистоногое животное с тремя парами лапок.",
-    "image_path": "/images/animals/animal-insect.jpg",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-user-pepe-ex-1",
-        "sentence_lez": "Им пепе я.",
-        "translation_ru": "Это насекомое.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "owner-native-review",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "пепе́"
   },
   {
     "slug": "dict-v4-user-charx",
@@ -6572,40 +6325,6 @@
     "transcription_ru": "гуна́гь"
   },
   {
-    "slug": "dict-v4-0120",
-    "lemma_lez": "гурцӀул",
-    "translation_ru": "щенок",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Домашнее животное. Детёныш собаки.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0120-ex-1",
-        "sentence_lez": "Им гурцӀул я.",
-        "translation_ru": "Это щенок.",
-        "status": "published"
-      },
-      {
-        "slug": "dict-v4-0120-ex-2",
-        "sentence_lez": "Тумакь гурцӀул.",
-        "translation_ru": "Куцый щенок.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D1%83%D1%80%D1%86I%D1%83%D0%BB",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "гурцӀу́л",
-    "image_path": "/images/animals/animal-gurcul.jpg"
-  },
-  {
     "slug": "dict-v4-0122",
     "lemma_lez": "гуьзел",
     "translation_ru": "красивый",
@@ -6681,43 +6400,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "гъали́б"
-  },
-  {
-    "slug": "dict-v4-0130",
-    "lemma_lez": "гъед",
-    "translation_ru": "рыба",
-    "part_of_speech": "animal",
-    "grammar_notes_ru": "Водное животное. Синоним: балугъ. Водное позвоночное животное с жабрами и плавниками, покрытое чешуёй.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0130-ex-1",
-        "sentence_lez": "Ам ял галай гъед я.",
-        "translation_ru": "Эта рыба с душком.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0130-ex-2",
-        "sentence_lez": "Кьурай гъед.",
-        "translation_ru": "Вяленая рыба.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D1%8A%D0%B5%D0%B4",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "гъед",
-    "image_path": "/images/animals/animal-balugh.jpg"
   },
   {
     "slug": "dict-v4-0131",
