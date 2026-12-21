@@ -1,5 +1,5 @@
 {
-  "evaluatedAt": "2026-12-21T10:51:14.022Z",
+  "evaluatedAt": "2026-12-21T19:40:35.552Z",
   "modelVersion": "lezgi-mt-db-1.0",
   "modelTrainedAt": "2026-12-21",
   "evaluationProtocol": {
@@ -10,10 +10,10 @@
   },
   "inSampleWarning": "model.stats.top1Accuracy (94.7%) in the original artifact was computed on the training index itself (in-sample memorization). Use the independent held-out metrics below for true generalization quality.",
   "inSampleArtifactStats": {
-    "top1AccuracyInSample": 89.1,
-    "top3AccuracyInSample": 97.5,
-    "totalPairs": 4068,
-    "dictionaryWords": 2199
+    "top1AccuracyInSample": 89,
+    "top3AccuracyInSample": 97.3,
+    "totalPairs": 4096,
+    "dictionaryWords": 2221
   },
   "leakageAudit": {
     "independentRuToLez": {
@@ -34,11 +34,11 @@
   "documentGroupedHeldOutRetrieval": {
     "splitStrategy": "Train = dictionary + examples + phrasebook; Dev & Test = unseen multi-word lesson sentences strictly disjoint on exact AND bidirectional RU/LEZ near-duplicates (Jaccard < 0.85), evaluated against full (Train + Eval) gallery with production 56-dim architecture.",
     "dev": {
-      "trainSize": 2914,
+      "trainSize": 2941,
       "evalSize": 86,
-      "gallerySize": 3000,
-      "recallAt1Pct": 81.4,
-      "recallAt3Pct": 86,
+      "gallerySize": 3027,
+      "recallAt1Pct": 76.7,
+      "recallAt3Pct": 84.9,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -48,10 +48,10 @@
       }
     },
     "test": {
-      "trainSize": 2914,
+      "trainSize": 2941,
       "evalSize": 87,
-      "gallerySize": 3001,
-      "recallAt1Pct": 79.3,
+      "gallerySize": 3028,
+      "recallAt1Pct": 82.8,
       "recallAt3Pct": 89.7,
       "leakage": {
         "exactSourceMatches": 0,
@@ -70,23 +70,23 @@
         "direction": "ru_to_lez",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 72.25,
-        "chrfPlusPlus": 89.57,
-        "exactMatchPct": 81,
-        "tokenF1": 90.6,
-        "oovTokenRatePct": 3.01,
-        "meanConfidence": 80.2,
-        "meanConfidenceExact": 84.4,
-        "meanConfidenceNonExact": 62.1
+        "bleu4": 72.86,
+        "chrfPlusPlus": 89.36,
+        "exactMatchPct": 80,
+        "tokenF1": 89.6,
+        "oovTokenRatePct": 2.74,
+        "meanConfidence": 80.9,
+        "meanConfidenceExact": 84.5,
+        "meanConfidenceNonExact": 66.3
       },
       {
         "direction": "lez_to_ru",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 80.99,
-        "chrfPlusPlus": 90.14,
+        "bleu4": 80.52,
+        "chrfPlusPlus": 90.28,
         "exactMatchPct": 78,
-        "tokenF1": 90.12,
+        "tokenF1": 89.45,
         "oovTokenRatePct": 0.92,
         "meanConfidence": 75.2,
         "meanConfidenceExact": 76.4,
@@ -151,7 +151,7 @@
         "source": "Четыре голубя",
         "reference": "Кьуд лиф",
         "hypothesis": "Кьуд вили",
-        "confidence": 77
+        "confidence": 80
       },
       {
         "id": "ru-lez-016",
@@ -171,8 +171,8 @@
         "id": "ru-lez-018",
         "source": "Восемь домов",
         "reference": "Муьжуьд кӀвал",
-        "hypothesis": "[домов] муьжуьд",
-        "confidence": 27
+        "hypothesis": "КӀвализ муьжуьд",
+        "confidence": 79
       },
       {
         "id": "ru-lez-019",
@@ -180,6 +180,13 @@
         "reference": "Пуд къуьр",
         "hypothesis": "Пуд [зайца]",
         "confidence": 27
+      },
+      {
+        "id": "ru-lez-020",
+        "source": "Два гуся",
+        "reference": "Кьве къаз",
+        "hypothesis": "Кьвед",
+        "confidence": 92
       },
       {
         "id": "ru-lez-029",
@@ -222,29 +229,22 @@
         "reference": "Чаз куьгьне муьгъ аквазвач",
         "hypothesis": "Чаз кьуьзуь [мост] аквазвач",
         "confidence": 47
-      },
-      {
-        "id": "ru-lez-045",
-        "source": "Она видит большой сад",
-        "reference": "Адаз чӀехи багъ аквазва",
-        "hypothesis": "Адаз чӀехи [сад] аквазва",
-        "confidence": 48
       }
     ],
     "lezToRuErrorsSample": [
+      {
+        "id": "lez-ru-006",
+        "source": "ЦӀийи гафар",
+        "reference": "Новые слова",
+        "hypothesis": "Новый словарь.",
+        "confidence": 91
+      },
       {
         "id": "lez-ru-011",
         "source": "Куьгьне ктабар",
         "reference": "Старые книги",
         "hypothesis": "Ветхие книги",
         "confidence": 78
-      },
-      {
-        "id": "lez-ru-020",
-        "source": "Йигин тай",
-        "reference": "Быстрый жеребёнок",
-        "hypothesis": "Быстрый",
-        "confidence": 91
       },
       {
         "id": "lez-ru-022",

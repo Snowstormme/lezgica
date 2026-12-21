@@ -15,26 +15,26 @@
       "commercialAllowed": false,
       "datasetVersion": "lezgica-corpus-v0.5",
       "lexicalBreakdown": {
-        "publishedEntriesTotal": 2199,
-        "coreLexicalWordsAndPhrases": 1196,
+        "publishedEntriesTotal": 2221,
+        "coreLexicalWordsAndPhrases": 1218,
         "numerals1To1000": 1003,
         "aiDictionaryAwaitingReview": 207,
         "usageExamples": 756,
-        "parallelTrainingPairs": 4068
+        "parallelTrainingPairs": 4096
       },
       "metricsSnapshot": {
-        "inSampleIndexTop1Pct": 89.1,
-        "inSampleIndexTop3Pct": 97.5,
+        "inSampleIndexTop1Pct": 89.0,
+        "inSampleIndexTop3Pct": 97.3,
         "inSampleWarning": "Memorization on training index only — never treat as generalization accuracy.",
-        "heldOutDocDevRecallAt1Pct": 81.4,
-        "heldOutDocTestRecallAt1Pct": 79.3,
-        "heldOutGallerySize": 3001,
+        "heldOutDocDevRecallAt1Pct": 76.7,
+        "heldOutDocTestRecallAt1Pct": 82.8,
+        "heldOutGallerySize": 3028,
         "independentRuToLezSampleCount": 100,
-        "independentRuToLezBleu4": 72.25,
-        "independentRuToLezChrfPP": 89.57,
+        "independentRuToLezBleu4": 72.86,
+        "independentRuToLezChrfPP": 89.36,
         "independentLezToRuSampleCount": 100,
-        "independentLezToRuBleu4": 80.99,
-        "independentLezToRuChrfPP": 90.14,
+        "independentLezToRuBleu4": 80.52,
+        "independentLezToRuChrfPP": 90.28,
         "nativeVerificationStatus": "verified_by_3_native_speakers",
         "evaluationLimitation": "Zero-leakage compositional benchmark (n=100 RU->LEZ, n=100 LEZ->RU, vocabulary & phrase base verified by 3 native speakers); open-domain unrestricted translation requires the planned Seq2Seq corpus."
       }
