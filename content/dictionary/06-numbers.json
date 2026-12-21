@@ -11132,5 +11132,22 @@
     "verified": true,
     "examples": [],
     "transcription_ru": "пай"
+  },
+  {
+    "slug": "dict-v4-0311",
+    "lemma_lez": "муьжуьд",
+    "translation_ru": "восемь",
+    "part_of_speech": "numeral",
+    "grammar_notes_ru": "Натуральное число и количество, следующее за семью.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BC%D1%83%D1%8C%D0%B6%D1%83%D1%8C%D0%B4",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "муьжуь́д"
   }
 ]

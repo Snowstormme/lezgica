@@ -8,8 +8,9 @@ import dict07Particles from './dictionary/07-particles.json';
 import dict08Adjectives from './dictionary/08-adjectives.json';
 import dict09Phrases from './dictionary/09-phrases.json';
 import dict10Animals from './dictionary/10-animals.json';
-import dict11VerifiedAiBatch1 from './dictionary/11-verified-ai-batch1.json';
 import dict12Adverbs from './dictionary/12-adverbs.json';
+import dict13Nouns from './dictionary/13-nouns.json';
+import dict14Verbs from './dictionary/14-verbs.json';
 import corePhrasesJson from './phrasebook/core-phrases.json';
 
 import unit01Json from './courses/ru-lez/unit-01-greetings/unit.json';
@@ -137,8 +138,9 @@ const RAW_DICTIONARY_FILES: unknown[] = [
   dict08Adjectives,
   dict09Phrases,
   dict10Animals,
-  dict11VerifiedAiBatch1,
   dict12Adverbs,
+  dict13Nouns,
+  dict14Verbs,
 ];
 
 const RAW_PHRASEBOOK_FILES: unknown[] = [corePhrasesJson];
