@@ -238,6 +238,27 @@ function loadStrictDatabaseCorpus(): {
               }
             }
           }
+
+          // Extract verified synonyms from grammar_notes_ru: "Синонимы: <syn1>, <syn2>."
+          const synMatch = w.grammar_notes_ru.match(/Синоним(?:ы)?:\s*([^.;]+)/i);
+          if (synMatch) {
+            const syns = synMatch[1]!
+              .split(/[,;/]+/)
+              .map((s: string) => s.trim())
+              .filter((s: string) => s.length >= 2);
+            for (const syn of syns) {
+              for (let vIdx = 0; vIdx < glossVariants.length; vIdx++) {
+                addPair(
+                  {
+                    ru: glossVariants[vIdx],
+                    lez: syn,
+                    source: 'dictionary',
+                  },
+                  vIdx === 0
+                );
+              }
+            }
+          }
         }
       }
 
