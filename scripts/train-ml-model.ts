@@ -566,7 +566,7 @@ function loadStrictDatabaseCorpus(): {
           lez: p.lez,
           source: 'phrasebook',
         },
-        true
+        false
       );
     }
   }
@@ -768,7 +768,7 @@ function trainStatisticalDirection(
       .slice(0, 5)
       .map(([target, prob]) => ({
         target,
-        prob: Number(prob.toFixed(4)),
+        prob: Number(prob.toFixed(3)),
       }));
     if (sorted.length > 0) {
       emTable[s] = sorted;
@@ -819,6 +819,7 @@ function trainStatisticalDirection(
 
   const bigramLogProbs: Record<string, number> = {};
   for (const [key, c] of bigramCounts.entries()) {
+    if (c < 2) continue;
     const prev = key.split('|')[0];
     const denom = prevCounts.get(prev) ?? 1;
     // Add-alpha smoothing

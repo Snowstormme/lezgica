@@ -1,5 +1,5 @@
 {
-  "evaluatedAt": "2026-12-21T19:51:51.958Z",
+  "evaluatedAt": "2026-12-21T20:01:26.845Z",
   "modelVersion": "lezgi-mt-db-1.0",
   "modelTrainedAt": "2026-12-21",
   "evaluationProtocol": {
@@ -10,8 +10,8 @@
   },
   "inSampleWarning": "model.stats.top1Accuracy (94.7%) in the original artifact was computed on the training index itself (in-sample memorization). Use the independent held-out metrics below for true generalization quality.",
   "inSampleArtifactStats": {
-    "top1AccuracyInSample": 88.1,
-    "top3AccuracyInSample": 95.9,
+    "top1AccuracyInSample": 84.3,
+    "top3AccuracyInSample": 93.6,
     "totalPairs": 6880,
     "dictionaryWords": 2221
   },
@@ -34,11 +34,11 @@
   "documentGroupedHeldOutRetrieval": {
     "splitStrategy": "Train = dictionary + examples + phrasebook; Dev & Test = unseen multi-word lesson sentences strictly disjoint on exact AND bidirectional RU/LEZ near-duplicates (Jaccard < 0.85), evaluated against full (Train + Eval) gallery with production 56-dim architecture.",
     "dev": {
-      "trainSize": 5726,
+      "trainSize": 3392,
       "evalSize": 85,
-      "gallerySize": 5811,
-      "recallAt1Pct": 82.4,
-      "recallAt3Pct": 91.8,
+      "gallerySize": 3477,
+      "recallAt1Pct": 80,
+      "recallAt3Pct": 85.9,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -48,11 +48,11 @@
       }
     },
     "test": {
-      "trainSize": 5726,
+      "trainSize": 3392,
       "evalSize": 86,
-      "gallerySize": 5812,
-      "recallAt1Pct": 87.2,
-      "recallAt3Pct": 91.9,
+      "gallerySize": 3478,
+      "recallAt1Pct": 79.1,
+      "recallAt3Pct": 88.4,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -70,27 +70,27 @@
         "direction": "ru_to_lez",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 72.44,
-        "chrfPlusPlus": 88.42,
-        "exactMatchPct": 78,
-        "tokenF1": 89.25,
+        "bleu4": 78,
+        "chrfPlusPlus": 91.29,
+        "exactMatchPct": 83,
+        "tokenF1": 92,
         "oovTokenRatePct": 2.19,
         "meanConfidence": 81.2,
-        "meanConfidenceExact": 84.4,
-        "meanConfidenceNonExact": 69.6
+        "meanConfidenceExact": 84.5,
+        "meanConfidenceNonExact": 65.5
       },
       {
         "direction": "lez_to_ru",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 84.69,
-        "chrfPlusPlus": 91.52,
-        "exactMatchPct": 83,
-        "tokenF1": 93.32,
+        "bleu4": 87.42,
+        "chrfPlusPlus": 92.79,
+        "exactMatchPct": 86,
+        "tokenF1": 94.43,
         "oovTokenRatePct": 0,
         "meanConfidence": 76.8,
-        "meanConfidenceExact": 76.8,
-        "meanConfidenceNonExact": 76.6
+        "meanConfidenceExact": 76.9,
+        "meanConfidenceNonExact": 76.4
       },
       {
         "direction": "az_to_lez",
@@ -189,20 +189,6 @@
         "confidence": 27
       },
       {
-        "id": "ru-lez-024",
-        "source": "Я хочу сладкую грушу",
-        "reference": "Заз ширин чуьхвер кӀанзава",
-        "hypothesis": "Ширин чуьхвер заз кӀанда",
-        "confidence": 79
-      },
-      {
-        "id": "ru-lez-027",
-        "source": "Мы хотим свежий хлеб",
-        "reference": "Чаз цӀийи фу кӀанзава",
-        "hypothesis": "ЦӀийи фу чаз кӀанда",
-        "confidence": 85
-      },
-      {
         "id": "ru-lez-029",
         "source": "Они хотят сладкий мёд",
         "reference": "Абуруз ширин вирт кӀанзава",
@@ -224,11 +210,25 @@
         "confidence": 86
       },
       {
-        "id": "ru-lez-038",
-        "source": "Я вижу высокую гору",
-        "reference": "Заз кьакьан сув аквазва",
-        "hypothesis": "Заз кьакьан дагъ аквазва",
+        "id": "ru-lez-041",
+        "source": "Он не видит чёрного кота",
+        "reference": "Адаз чӀулав кац аквазвач",
+        "hypothesis": "Адаз чӀулав [кота] аквазвач",
+        "confidence": 47
+      },
+      {
+        "id": "ru-lez-044",
+        "source": "Мы не видим старый мост",
+        "reference": "Чаз куьгьне муьгъ аквазвач",
+        "hypothesis": "Чаз кьуьзуь муьгъ аквазвач",
         "confidence": 86
+      },
+      {
+        "id": "ru-lez-048",
+        "source": "Я не ем кислый гранат",
+        "reference": "За цуру нар незвач",
+        "hypothesis": "За [кислый] [гранат] незвач",
+        "confidence": 26
       }
     ],
     "lezToRuErrorsSample": [
@@ -254,13 +254,6 @@
         "confidence": 78
       },
       {
-        "id": "lez-ru-027",
-        "source": "Ви хъсан дуст",
-        "reference": "Твой хороший друг",
-        "hypothesis": "Твоё хорошо друг",
-        "confidence": 78
-      },
-      {
         "id": "lez-ru-030",
         "source": "Ви лацу балкӀан",
         "reference": "Твой белый конь",
@@ -279,13 +272,6 @@
         "source": "Куьне куьгьне ктаб кӀелзава",
         "reference": "Вы читаете старую книгу",
         "hypothesis": "Вы читаете ветхую книгу",
-        "confidence": 78
-      },
-      {
-        "id": "lez-ru-050",
-        "source": "Чна хъсан мах кӀелзава",
-        "reference": "Мы читаем хорошую сказку",
-        "hypothesis": "Мы читаем хорошо сказку",
         "confidence": 78
       },
       {
@@ -315,6 +301,20 @@
         "reference": "Мы хотим свежий хлеб",
         "hypothesis": "Мы хотим новый хлеб",
         "confidence": 76
+      },
+      {
+        "id": "lez-ru-068",
+        "source": "Чаз куьгьне мах чида",
+        "reference": "Мы знаем старую сказку",
+        "hypothesis": "Мы знаем старинную сказку",
+        "confidence": 74
+      },
+      {
+        "id": "lez-ru-079",
+        "source": "За цуру нар незвач",
+        "reference": "Я не ем кислый гранат",
+        "hypothesis": "Я не ем окислять крупный",
+        "confidence": 67
       }
     ]
   }

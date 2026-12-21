@@ -1295,7 +1295,15 @@ export function runDatabaseMlTranslation(
 
     options.sort((a, b) => b.score - a.score);
 
-    if (options.length === 0) {
+    // Prevent Russian dative-governing verbs (e.g. "хочу") from collapsing into a bare Lezgi pronoun (e.g. "заз")
+    const filteredOptions =
+      direction === 'ru_to_lez' &&
+      ['хочу', 'хочешь', 'хочет', 'хотим', 'хотите', 'хотят', 'люблю', 'любишь', 'любит', 'знаю', 'знаешь', 'вижу', 'видишь'].includes(tok)
+        ? options.filter((o) => !(o.targetTokens.length === 1 && LEZ_PRONOUN_CASE[o.targetTokens[0]!]))
+        : options;
+    const finalOptions = filteredOptions.length > 0 ? filteredOptions : options;
+
+    if (finalOptions.length === 0) {
       unknownTokens.push(tok);
       segments.push({
         sourceLabel: tok,
@@ -1312,7 +1320,7 @@ export function runDatabaseMlTranslation(
     } else {
       segments.push({
         sourceLabel: tok,
-        options: options.slice(0, 4),
+        options: finalOptions.slice(0, 4),
         isUnknown: false,
       });
     }
