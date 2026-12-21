@@ -4108,7 +4108,9 @@
           "translation_ru": "Там распространилась эпидемия."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        "гьана"
+      ],
       "dialect": "кюринский (литературный)",
       "original_spelling": "ана",
       "source": {
@@ -4130,7 +4132,10 @@
       "theme": "grammar_function",
       "definition_ru": "Указывает на направление движения из удалённого места.",
       "examples": [],
-      "synonyms": [],
+      "synonyms": [
+        "анхъай",
+        "гьанлай"
+      ],
       "dialect": "кюринский (литературный)",
       "original_spelling": "анай",
       "source": {
@@ -4179,7 +4184,9 @@
           "translation_ru": "Давай мы туда пойдём."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        "гьаниз"
+      ],
       "dialect": "кюринский (литературный)",
       "original_spelling": "аниз",
       "source": {
@@ -4302,7 +4309,7 @@
     },
     {
       "id": "v5-adv-009",
-      "lemma_lez": "вирина",
+      "lemma_lez": "виринра",
       "translation_ru": "везде, всюду",
       "alternative_translations_ru": [],
       "part_of_speech": "adverb",
@@ -4311,14 +4318,14 @@
       "examples": [],
       "synonyms": [],
       "dialect": "кюринский (литературный)",
-      "original_spelling": "вирина",
+      "original_spelling": "виринра",
       "source": {
         "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
         "id": "talibov-gadzhiev-1966",
         "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
         "license": "dictionary-reference",
         "retrieved_at": "2026-12-20",
-        "notes": "Транскрипция: [вирина́]"
+        "notes": "Транскрипция: [виринра́]"
       },
       "review_status": "awaiting_review"
     },
@@ -4439,7 +4446,9 @@
           "translation_ru": "Так не делай."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        "гьакӀ"
+      ],
       "dialect": "кюринский (литературный)",
       "original_spelling": "акӀ",
       "source": {
@@ -4488,7 +4497,9 @@
       "theme": "grammar_function",
       "definition_ru": "Выражает противоположность ожидаемому действию или смыслу.",
       "examples": [],
-      "synonyms": [],
+      "synonyms": [
+        "терсина"
+      ],
       "dialect": "кюринский (литературный)",
       "original_spelling": "аксина",
       "source": {
@@ -4880,7 +4891,9 @@
       "theme": "grammar_function",
       "definition_ru": "Указывает на прошлое, предшествующее время.",
       "examples": [],
-      "synonyms": [],
+      "synonyms": [
+        "вилик"
+      ],
       "dialect": "кюринский (литературный)",
       "original_spelling": "виликдай",
       "source": {
@@ -4907,7 +4920,9 @@
           "translation_ru": "Иди вперёд."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        "вилик"
+      ],
       "dialect": "кюринский (литературный)",
       "original_spelling": "виликди",
       "source": {
