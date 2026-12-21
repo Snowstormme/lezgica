@@ -1,5 +1,5 @@
 {
-  "evaluatedAt": "2026-12-21T20:01:26.845Z",
+  "evaluatedAt": "2026-12-21T20:09:24.148Z",
   "modelVersion": "lezgi-mt-db-1.0",
   "modelTrainedAt": "2026-12-21",
   "evaluationProtocol": {
@@ -10,10 +10,10 @@
   },
   "inSampleWarning": "model.stats.top1Accuracy (94.7%) in the original artifact was computed on the training index itself (in-sample memorization). Use the independent held-out metrics below for true generalization quality.",
   "inSampleArtifactStats": {
-    "top1AccuracyInSample": 84.3,
-    "top3AccuracyInSample": 93.6,
-    "totalPairs": 6880,
-    "dictionaryWords": 2221
+    "top1AccuracyInSample": 85,
+    "top3AccuracyInSample": 94.1,
+    "totalPairs": 6961,
+    "dictionaryWords": 2273
   },
   "leakageAudit": {
     "independentRuToLez": {
@@ -34,11 +34,11 @@
   "documentGroupedHeldOutRetrieval": {
     "splitStrategy": "Train = dictionary + examples + phrasebook; Dev & Test = unseen multi-word lesson sentences strictly disjoint on exact AND bidirectional RU/LEZ near-duplicates (Jaccard < 0.85), evaluated against full (Train + Eval) gallery with production 56-dim architecture.",
     "dev": {
-      "trainSize": 3392,
+      "trainSize": 3485,
       "evalSize": 85,
-      "gallerySize": 3477,
-      "recallAt1Pct": 80,
-      "recallAt3Pct": 85.9,
+      "gallerySize": 3570,
+      "recallAt1Pct": 81.2,
+      "recallAt3Pct": 88.2,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -48,11 +48,11 @@
       }
     },
     "test": {
-      "trainSize": 3392,
+      "trainSize": 3485,
       "evalSize": 86,
-      "gallerySize": 3478,
+      "gallerySize": 3571,
       "recallAt1Pct": 79.1,
-      "recallAt3Pct": 88.4,
+      "recallAt3Pct": 89.5,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -70,14 +70,14 @@
         "direction": "ru_to_lez",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 78,
-        "chrfPlusPlus": 91.29,
-        "exactMatchPct": 83,
-        "tokenF1": 92,
-        "oovTokenRatePct": 2.19,
-        "meanConfidence": 81.2,
-        "meanConfidenceExact": 84.5,
-        "meanConfidenceNonExact": 65.5
+        "bleu4": 80.16,
+        "chrfPlusPlus": 92.12,
+        "exactMatchPct": 85,
+        "tokenF1": 92.9,
+        "oovTokenRatePct": 1.92,
+        "meanConfidence": 81.6,
+        "meanConfidenceExact": 84.4,
+        "meanConfidenceNonExact": 65.8
       },
       {
         "direction": "lez_to_ru",
@@ -151,14 +151,7 @@
         "source": "Четыре голубя",
         "reference": "Кьуд лиф",
         "hypothesis": "Кьуд вили",
-        "confidence": 82
-      },
-      {
-        "id": "ru-lez-016",
-        "source": "Шесть груш",
-        "reference": "Ругуд чуьхвер",
-        "hypothesis": "Ругуд йуьк",
-        "confidence": 81
+        "confidence": 84
       },
       {
         "id": "ru-lez-017",
@@ -210,13 +203,6 @@
         "confidence": 86
       },
       {
-        "id": "ru-lez-041",
-        "source": "Он не видит чёрного кота",
-        "reference": "Адаз чӀулав кац аквазвач",
-        "hypothesis": "Адаз чӀулав [кота] аквазвач",
-        "confidence": 47
-      },
-      {
         "id": "ru-lez-044",
         "source": "Мы не видим старый мост",
         "reference": "Чаз куьгьне муьгъ аквазвач",
@@ -229,6 +215,20 @@
         "reference": "За цуру нар незвач",
         "hypothesis": "За [кислый] [гранат] незвач",
         "confidence": 26
+      },
+      {
+        "id": "ru-lez-055",
+        "source": "Вы едите сладкий виноград",
+        "reference": "Куьне ширин ципицӀ незва",
+        "hypothesis": "Куьне верцӀи [виноград] незва",
+        "confidence": 48
+      },
+      {
+        "id": "ru-lez-056",
+        "source": "Они едят вкусный суп",
+        "reference": "Абуру дадлу шурпа незва",
+        "hypothesis": "Абуру верцӀи сурпа незва",
+        "confidence": 86
       }
     ],
     "lezToRuErrorsSample": [
