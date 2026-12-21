@@ -870,6 +870,83 @@ export function getMlModelMetadata() {
   };
 }
 
+interface ScoredCorpusItem {
+  idx: number;
+  crossSim: number;
+  selfSim: number;
+  combined: number;
+  entry?: IndexedCorpusEntry;
+}
+
+interface SupabaseMatchRow {
+  id: number;
+  ru: string;
+  lez: string;
+  transcription_ru: string | null;
+  source_kind: string | null;
+  cross_sim: number;
+  self_sim: number;
+  combined: number;
+}
+
+async function fetchMatchMlCorpus(
+  qEmb: Float32Array,
+  direction: MlDirection,
+  matchCount = 16
+): Promise<ScoredCorpusItem[] | null> {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  if (!supabaseUrl || !supabaseAnonKey) return null;
+
+  const vecParts = new Array<string>(qEmb.length);
+  for (let d = 0; d < qEmb.length; d++) {
+    vecParts[d] = qEmb[d].toFixed(5);
+  }
+  const queryVec = `[${vecParts.join(',')}]`;
+
+  try {
+    const res = await fetch(`${supabaseUrl}/rest/v1/rpc/match_ml_corpus`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        apikey: supabaseAnonKey,
+        Authorization: `Bearer ${supabaseAnonKey}`,
+      },
+      body: JSON.stringify({
+        query_emb: queryVec,
+        direction,
+        match_count: matchCount,
+      }),
+      signal: AbortSignal.timeout(1500),
+    });
+
+    if (!res.ok) return null;
+    const rows = (await res.json()) as SupabaseMatchRow[];
+    if (!Array.isArray(rows) || rows.length === 0) return null;
+
+    return rows.map((r) => ({
+      idx: r.id,
+      crossSim: r.cross_sim,
+      selfSim: r.self_sim,
+      combined: r.combined,
+      entry: {
+        ru: r.ru,
+        lez: r.lez,
+        transcriptionRu: r.transcription_ru ?? undefined,
+        source:
+          r.source_kind === 'dictionary' ||
+          r.source_kind === 'example' ||
+          r.source_kind === 'phrasebook' ||
+          r.source_kind === 'lesson'
+            ? r.source_kind
+            : 'example',
+      },
+    }));
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Runs inference using ONLY the database-trained Neural Subword Dual-Encoder +
  * IBM Model 1 EM lexical table + Bigram/SOV Beam Decoder.
@@ -877,6 +954,37 @@ export function getMlModelMetadata() {
 export function runDatabaseMlTranslation(
   queryText: string,
   direction: MlDirection
+): MlTranslationOutput {
+  return runDatabaseMlTranslationCore(queryText, direction);
+}
+
+/**
+ * Async inference variant used by API routes & Server Actions:
+ * queries Supabase pgvector (`match_ml_corpus` HNSW) when configured,
+ * with seamless fallback to the local in-memory corpus index.
+ */
+export async function runDatabaseMlTranslationAsync(
+  queryText: string,
+  direction: MlDirection
+): Promise<MlTranslationOutput> {
+  const trimmed = queryText.trim();
+  const normQuery = normalizeMlText(trimmed);
+  if (!normQuery) {
+    return runDatabaseMlTranslationCore(queryText, direction);
+  }
+
+  const rt = getRuntime();
+  const srcEnc = direction === 'ru_to_lez' ? rt.ruEnc : rt.lezEnc;
+  const qEmb = encodeQuery(trimmed, srcEnc);
+  const remoteScored = qEmb ? await fetchMatchMlCorpus(qEmb, direction, 16) : null;
+
+  return runDatabaseMlTranslationCore(queryText, direction, remoteScored ?? undefined);
+}
+
+function runDatabaseMlTranslationCore(
+  queryText: string,
+  direction: MlDirection,
+  precomputedScored?: ScoredCorpusItem[]
 ): MlTranslationOutput {
   const trimmed = queryText.trim();
   const normQuery = normalizeMlText(trimmed);
@@ -904,9 +1012,9 @@ export function runDatabaseMlTranslation(
 
   // 1. Whole-query Neural Dual-Encoder embedding & nearest corpus neighbors
   const qEmb = encodeQuery(trimmed, srcEnc);
-  const scoredCorpus: Array<{ idx: number; crossSim: number; selfSim: number; combined: number }> = [];
+  const scoredCorpus: ScoredCorpusItem[] = precomputedScored ? [...precomputedScored] : [];
 
-  if (qEmb) {
+  if (!precomputedScored && qEmb && tgtCorpusEmb.length >= model.corpus.length * srcEnc.dim) {
     for (let i = 0; i < model.corpus.length; i++) {
       const crossSim = dotInt8Embedding(qEmb, tgtCorpusEmb, i, srcEnc.dim);
       const selfSim = dotInt8Embedding(qEmb, srcCorpusEmb, i, srcEnc.dim);
@@ -923,7 +1031,8 @@ export function runDatabaseMlTranslation(
   const nearestExamples: MlNearestExample[] = [];
   const seenEx = new Set<string>();
   for (const item of scoredCorpus) {
-    const entry: IndexedCorpusEntry = model.corpus[item.idx];
+    const entry: IndexedCorpusEntry | undefined = item.entry ?? model.corpus[item.idx];
+    if (!entry) continue;
     const key = `${normalizeMlText(entry.ru)}|${normalizeMlText(entry.lez)}`;
     if (seenEx.has(key)) continue;
     seenEx.add(key);
@@ -997,49 +1106,51 @@ export function runDatabaseMlTranslation(
 
   if (scoredCorpus.length > 0) {
     const best = scoredCorpus[0];
-    const bestEntry = model.corpus[best.idx];
-    const bestSrcTokens = tokenizeMlWords(
-      direction === 'ru_to_lez' ? bestEntry.ru : bestEntry.lez
-    );
-    const tokenDiff = Math.abs(rawQueryTokens.length - bestSrcTokens.length);
+    const bestEntry = best.entry ?? model.corpus[best.idx];
+    if (bestEntry) {
+      const bestSrcTokens = tokenizeMlWords(
+        direction === 'ru_to_lez' ? bestEntry.ru : bestEntry.lez
+      );
+      const tokenDiff = Math.abs(rawQueryTokens.length - bestSrcTokens.length);
 
-    const isExactNormalizedMatch =
-      normalizeMlText(direction === 'ru_to_lez' ? bestEntry.ru : bestEntry.lez) === normQuery;
+      const isExactNormalizedMatch =
+        normalizeMlText(direction === 'ru_to_lez' ? bestEntry.ru : bestEntry.lez) === normQuery;
 
-    if (
-      (best.combined >= 0.91 && tokenDiff <= 1) ||
-      isExactNormalizedMatch
-    ) {
-      const rawTarget = direction === 'ru_to_lez' ? bestEntry.lez : bestEntry.ru;
-      const outText = formatSentenceCase([rawTarget], trimmed);
-      const conf = Math.min(97, Math.max(82, Math.round(best.combined * 100)));
-      const lezSide = direction === 'ru_to_lez' ? rawTarget : trimmed;
+      if (
+        (best.combined >= 0.91 && tokenDiff <= 1) ||
+        isExactNormalizedMatch
+      ) {
+        const rawTarget = direction === 'ru_to_lez' ? bestEntry.lez : bestEntry.ru;
+        const outText = formatSentenceCase([rawTarget], trimmed);
+        const conf = Math.min(97, Math.max(82, Math.round(best.combined * 100)));
+        const lezSide = direction === 'ru_to_lez' ? rawTarget : trimmed;
 
-      return {
-        direction,
-        queryText: trimmed,
-        translatedText: outText,
-        transcriptionRu: buildTranscriptionForLezTokens(
-          lezSide,
-          model.ruToLez,
-          bestEntry.transcriptionRu
-        ),
-        confidence: conf,
-        confidenceCalibration: isExactNormalizedMatch
-          ? 'verified_exact_corpus'
-          : 'compositional_heuristic',
-        mode: 'neural_retrieval',
-        unknownTokens: [],
-        alignments: [
-          {
-            sourceToken: normQuery,
-            targetToken: normalizeMlText(rawTarget),
-            confidence: conf,
-            method: 'phrase',
-          },
-        ],
-        nearestExamples,
-      };
+        return {
+          direction,
+          queryText: trimmed,
+          translatedText: outText,
+          transcriptionRu: buildTranscriptionForLezTokens(
+            lezSide,
+            model.ruToLez,
+            bestEntry.transcriptionRu
+          ),
+          confidence: conf,
+          confidenceCalibration: isExactNormalizedMatch
+            ? 'verified_exact_corpus'
+            : 'compositional_heuristic',
+          mode: 'neural_retrieval',
+          unknownTokens: [],
+          alignments: [
+            {
+              sourceToken: normQuery,
+              targetToken: normalizeMlText(rawTarget),
+              confidence: conf,
+              method: 'phrase',
+            },
+          ],
+          nearestExamples,
+        };
+      }
     }
   }
 
@@ -1236,7 +1347,7 @@ export function runDatabaseMlTranslation(
 
     // (b) Neural Subword Encoder stem matching ONLY when token has no exact dictionary match
     const tokEmb = !exactSingle && candidateMap.size === 0 ? encodeQuery(tok, srcEnc) : null;
-    if (tokEmb) {
+    if (tokEmb && tgtCorpusEmb.length >= model.corpus.length * srcEnc.dim) {
       const tokStem = tok.slice(0, Math.min(3, tok.length));
       const lexicalHits: Array<{ tgtNorm: string; sim: number }> = [];
       for (const cIdx of rt.singleLexicalIndices) {

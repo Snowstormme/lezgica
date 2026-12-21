@@ -13,7 +13,7 @@ import { isSupabaseConfigured } from '@/lib/env';
 import { getCurrentAuthUser } from '@/lib/supabase/server';
 import type { ActionResult } from '@/features/shared/types';
 import { loadLearnerTutorContext } from './learner-context';
-import { runDatabaseMlTranslation } from './ml-engine';
+import { runDatabaseMlTranslationAsync } from './ml-engine';
 import type { MlTranslationOutput } from './ml-types';
 import {
   respondAsAiTutor,
@@ -43,7 +43,7 @@ export async function translateWithMlAction(
     };
   }
 
-  const output = runDatabaseMlTranslation(parsed.data.queryText, parsed.data.direction);
+  const output = await runDatabaseMlTranslationAsync(parsed.data.queryText, parsed.data.direction);
   return { ok: true, data: output };
 }
 

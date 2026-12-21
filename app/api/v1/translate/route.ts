@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { translateUnified } from '@/features/ai/orchestrator';
+import { translateUnifiedAsync } from '@/features/ai/orchestrator';
 import {
   apiError,
   apiOk,
@@ -27,7 +27,7 @@ export async function POST(request: Request) {
     const parsed = await parseValidatedJson(request, translateSchema, rate.rl);
     if (!parsed.ok) return parsed.response;
 
-    const out = translateUnified(parsed.data);
+    const out = await translateUnifiedAsync(parsed.data);
     if (!out.supported) {
       return apiError('UNSUPPORTED_DIRECTION', out.notice ?? 'Unsupported language direction', 422, rate.rl);
     }

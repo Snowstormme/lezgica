@@ -1,7 +1,8 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import {
   getMlModelMetadata,
   runDatabaseMlTranslation,
+  runDatabaseMlTranslationAsync,
 } from '@/features/ai/ml-engine';
 import {
   respondAsAiTutor,
@@ -110,5 +111,48 @@ describe('Database-trained Lezgi ML translation model', () => {
 
     const numCtx = buildTutorGroundingContext('Как сказать 47 по-лезгински?');
     expect(numCtx.contextBlock).toContain('яхцӀурни ирид');
+  });
+
+  it('runDatabaseMlTranslationAsync uses Supabase pgvector RPC when configured and falls back cleanly on error', async () => {
+    const prevUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    const prevKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+    process.env.NEXT_PUBLIC_SUPABASE_URL = 'https://example.supabase.co';
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY = 'anon-test-key';
+
+    const fetchSpy = vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce(
+      new Response(
+        JSON.stringify([
+          {
+            id: 0,
+            ru: 'привет',
+            lez: 'салам',
+            transcription_ru: 'сала́м',
+            source_kind: 'dictionary',
+            cross_sim: 0.91,
+            self_sim: 0.99,
+            combined: 0.94,
+          },
+        ]),
+        { status: 200, headers: { 'Content-Type': 'application/json' } }
+      )
+    );
+
+    try {
+      const rpcRes = await runDatabaseMlTranslationAsync('привет', 'ru_to_lez');
+      expect(fetchSpy).toHaveBeenCalledTimes(1);
+      expect(String(fetchSpy.mock.calls[0]?.[0])).toContain('/rest/v1/rpc/match_ml_corpus');
+      expect(rpcRes.translatedText.toLowerCase()).toBe('салам');
+      expect(rpcRes.nearestExamples[0]?.lez).toBe('салам');
+
+      fetchSpy.mockRejectedValueOnce(new Error('network down'));
+      const fallbackRes = await runDatabaseMlTranslationAsync('привет', 'ru_to_lez');
+      expect(fallbackRes.translatedText.toLowerCase()).toBe('салам');
+    } finally {
+      fetchSpy.mockRestore();
+      if (prevUrl === undefined) delete process.env.NEXT_PUBLIC_SUPABASE_URL;
+      else process.env.NEXT_PUBLIC_SUPABASE_URL = prevUrl;
+      if (prevKey === undefined) delete process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+      else process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY = prevKey;
+    }
   });
 });
