@@ -1,4 +1,5 @@
 import batch01RuWiktionary from './batch-01-ruwiktionary.json';
+import batch02VerbsAdverbs from './batch-02-verbs-adverbs.json';
 import {
   AI_DICTIONARY_THEME_VALUES,
   aiDictionaryBatchFileSchema,
@@ -12,7 +13,7 @@ import {
   normalizeRussianForLookup,
 } from '@/lib/lezgi-utils';
 
-const RAW_BATCHES: unknown[] = [batch01RuWiktionary];
+const RAW_BATCHES: unknown[] = [batch01RuWiktionary, batch02VerbsAdverbs];
 
 let cachedAiEntries: AiDictionaryEntry[] | null = null;
 let cachedAiBatches: AiDictionaryBatchFile[] | null = null;

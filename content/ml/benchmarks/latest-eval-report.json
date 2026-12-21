@@ -1,7 +1,7 @@
 {
-  "evaluatedAt": "2026-12-20T14:57:57.787Z",
+  "evaluatedAt": "2026-12-21T10:51:14.022Z",
   "modelVersion": "lezgi-mt-db-1.0",
-  "modelTrainedAt": "2026-12-20",
+  "modelTrainedAt": "2026-12-21",
   "evaluationProtocol": {
     "bleu4": "Case- & punctuation-sensitive corpus BLEU-4 (`tokenizeEvalSurface`) with SacreBLEU exp-equivalent smoothing strictly over observed n-gram orders (never fabricates 1.0 precision when total[n]===0).",
     "chrfPlusPlus": "Case- & punctuation-sensitive Popovic (2017) chrF++ (char 1..6 whitespace=True + word 1..2, beta=2; SacreBLEU `--chrf-word-order 2 --chrf-whitespace` equivalent).",
@@ -10,10 +10,10 @@
   },
   "inSampleWarning": "model.stats.top1Accuracy (94.7%) in the original artifact was computed on the training index itself (in-sample memorization). Use the independent held-out metrics below for true generalization quality.",
   "inSampleArtifactStats": {
-    "top1AccuracyInSample": 88.8,
-    "top3AccuracyInSample": 97.2,
-    "totalPairs": 4564,
-    "dictionaryWords": 2406
+    "top1AccuracyInSample": 89.1,
+    "top3AccuracyInSample": 97.5,
+    "totalPairs": 4068,
+    "dictionaryWords": 2199
   },
   "leakageAudit": {
     "independentRuToLez": {
@@ -34,10 +34,10 @@
   "documentGroupedHeldOutRetrieval": {
     "splitStrategy": "Train = dictionary + examples + phrasebook; Dev & Test = unseen multi-word lesson sentences strictly disjoint on exact AND bidirectional RU/LEZ near-duplicates (Jaccard < 0.85), evaluated against full (Train + Eval) gallery with production 56-dim architecture.",
     "dev": {
-      "trainSize": 3408,
+      "trainSize": 2914,
       "evalSize": 86,
-      "gallerySize": 3494,
-      "recallAt1Pct": 79.1,
+      "gallerySize": 3000,
+      "recallAt1Pct": 81.4,
       "recallAt3Pct": 86,
       "leakage": {
         "exactSourceMatches": 0,
@@ -48,10 +48,10 @@
       }
     },
     "test": {
-      "trainSize": 3408,
+      "trainSize": 2914,
       "evalSize": 87,
-      "gallerySize": 3495,
-      "recallAt1Pct": 74.7,
+      "gallerySize": 3001,
+      "recallAt1Pct": 79.3,
       "recallAt3Pct": 89.7,
       "leakage": {
         "exactSourceMatches": 0,
@@ -70,27 +70,27 @@
         "direction": "ru_to_lez",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 75.59,
-        "chrfPlusPlus": 89.9,
+        "bleu4": 72.25,
+        "chrfPlusPlus": 89.57,
         "exactMatchPct": 81,
-        "tokenF1": 90.33,
-        "oovTokenRatePct": 2.19,
-        "meanConfidence": 81.9,
-        "meanConfidenceExact": 84.5,
-        "meanConfidenceNonExact": 70.8
+        "tokenF1": 90.6,
+        "oovTokenRatePct": 3.01,
+        "meanConfidence": 80.2,
+        "meanConfidenceExact": 84.4,
+        "meanConfidenceNonExact": 62.1
       },
       {
         "direction": "lez_to_ru",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 82.3,
-        "chrfPlusPlus": 91.27,
-        "exactMatchPct": 80,
-        "tokenF1": 90.85,
+        "bleu4": 80.99,
+        "chrfPlusPlus": 90.14,
+        "exactMatchPct": 78,
+        "tokenF1": 90.12,
         "oovTokenRatePct": 0.92,
         "meanConfidence": 75.2,
         "meanConfidenceExact": 76.4,
-        "meanConfidenceNonExact": 70.3
+        "meanConfidenceNonExact": 71.2
       },
       {
         "direction": "az_to_lez",
@@ -151,42 +151,35 @@
         "source": "Четыре голубя",
         "reference": "Кьуд лиф",
         "hypothesis": "Кьуд вили",
-        "confidence": 80
+        "confidence": 77
       },
       {
         "id": "ru-lez-016",
         "source": "Шесть груш",
         "reference": "Ругуд чуьхвер",
         "hypothesis": "Чуьхвер ругуд",
-        "confidence": 82
+        "confidence": 85
       },
       {
         "id": "ru-lez-017",
         "source": "Семь книг",
         "reference": "Ирид ктаб",
         "hypothesis": "Ирид ава",
-        "confidence": 74
+        "confidence": 73
       },
       {
         "id": "ru-lez-018",
         "source": "Восемь домов",
         "reference": "Муьжуьд кӀвал",
-        "hypothesis": "КӀвализ муьжуьд",
-        "confidence": 80
+        "hypothesis": "[домов] муьжуьд",
+        "confidence": 27
       },
       {
         "id": "ru-lez-019",
         "source": "Три зайца",
         "reference": "Пуд къуьр",
-        "hypothesis": "Пуд",
-        "confidence": 92
-      },
-      {
-        "id": "ru-lez-020",
-        "source": "Два гуся",
-        "reference": "Кьве къаз",
-        "hypothesis": "Кьвед",
-        "confidence": 93
+        "hypothesis": "Пуд [зайца]",
+        "confidence": 27
       },
       {
         "id": "ru-lez-029",
@@ -217,6 +210,13 @@
         "confidence": 86
       },
       {
+        "id": "ru-lez-041",
+        "source": "Он не видит чёрного кота",
+        "reference": "Адаз чӀулав кац аквазвач",
+        "hypothesis": "Адаз чӀулав [кота] аквазвач",
+        "confidence": 47
+      },
+      {
         "id": "ru-lez-044",
         "source": "Мы не видим старый мост",
         "reference": "Чаз куьгьне муьгъ аквазвач",
@@ -238,6 +238,13 @@
         "reference": "Старые книги",
         "hypothesis": "Ветхие книги",
         "confidence": 78
+      },
+      {
+        "id": "lez-ru-020",
+        "source": "Йигин тай",
+        "reference": "Быстрый жеребёнок",
+        "hypothesis": "Быстрый",
+        "confidence": 91
       },
       {
         "id": "lez-ru-022",
@@ -299,21 +306,14 @@
         "id": "lez-ru-049",
         "source": "Куьне куьгьне ктаб кӀелзава",
         "reference": "Вы читаете старую книгу",
-        "hypothesis": "Вы читаете ветхую книгу",
-        "confidence": 78
+        "hypothesis": "Вы читаете ветхий книгу",
+        "confidence": 75
       },
       {
         "id": "lez-ru-050",
         "source": "Чна хъсан мах кӀелзава",
         "reference": "Мы читаем хорошую сказку",
         "hypothesis": "Мы читаем хорошо сказку",
-        "confidence": 78
-      },
-      {
-        "id": "lez-ru-051",
-        "source": "На цӀийи чар кӀелзава",
-        "reference": "Ты читаешь новое письмо",
-        "hypothesis": "Ты читаешь новую бумагу",
         "confidence": 78
       }
     ]
