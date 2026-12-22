@@ -11,6 +11,7 @@ import dict10Animals from './dictionary/10-animals.json';
 import dict12Adverbs from './dictionary/12-adverbs.json';
 import dict13Nouns from './dictionary/13-nouns.json';
 import dict14Verbs from './dictionary/14-verbs.json';
+import dict15BodyOrgans from './dictionary/15-body-organs.json';
 import corePhrasesJson from './phrasebook/core-phrases.json';
 
 import unit01Json from './courses/ru-lez/unit-01-greetings/unit.json';
@@ -141,6 +142,7 @@ const RAW_DICTIONARY_FILES: unknown[] = [
   dict12Adverbs,
   dict13Nouns,
   dict14Verbs,
+  dict15BodyOrgans,
 ];
 
 const RAW_PHRASEBOOK_FILES: unknown[] = [corePhrasesJson];

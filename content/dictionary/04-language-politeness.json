@@ -810,27 +810,6 @@
     "transcription_ru": "ван"
   },
   {
-    "slug": "yab",
-    "lemma_lez": "яб",
-    "translation_ru": "ухо",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Мн. ч.: япар. Яб гун — слушать.",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "yab-ex-1",
-        "sentence_lez": "Яб атӀай.",
-        "translation_ru": "Корноухий.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "transcription_ru": "яб"
-  },
-  {
     "slug": "chirval",
     "lemma_lez": "чирвал",
     "translation_ru": "знание",

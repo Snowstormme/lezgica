@@ -42,6 +42,7 @@
     "particleFilter": "Частицы",
     "numeralFilter": "Числительные",
     "animalFilter": "Животные",
+    "bodyFilter": "Тело и органы",
     "emptyResults": "По вашему запросу слов не найдено.",
     "foundCount": "Найдено слов: {count}"
   }

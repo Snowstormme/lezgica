@@ -93,6 +93,7 @@ export const wordSeedSchema = z
         'phrase',
         'numeral',
         'animal',
+        'body',
       ])
       .nullable()
       .optional(),

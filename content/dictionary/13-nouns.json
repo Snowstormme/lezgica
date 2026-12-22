@@ -777,42 +777,6 @@
     "transcription_ru": "лагу́н"
   },
   {
-    "slug": "dict-v4-0297",
-    "lemma_lez": "мез",
-    "translation_ru": "язык (мышечный орган)",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Мн. ч.: мецер. Подвижный мышечный орган во рту, участвующий в речи и еде.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0297-ex-1",
-        "sentence_lez": "Ам яргъи мез авайди я.",
-        "translation_ru": "У него длинный язык.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0297-ex-2",
-        "sentence_lez": "Пис мез авай.",
-        "translation_ru": "Злоязычный, злоречивый.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B5%D0%B7",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "мез"
-  },
-  {
     "slug": "dict-v4-0298",
     "lemma_lez": "мезре",
     "translation_ru": "поле, пашня",
@@ -916,33 +880,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
     "transcription_ru": "мукӀра́тӀ"
-  },
-  {
-    "slug": "dict-v4-0309",
-    "lemma_lez": "мускул",
-    "translation_ru": "мускул; мышца",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Мн. ч.: мускулар. Орган тела из сократительной ткани, обеспечивающий движение.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0309-ex-1",
-        "sentence_lez": "Мускулар авай.",
-        "translation_ru": "Мускулистый.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BC%D1%83%D1%81%D0%BA%D1%83%D0%BB",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "муску́л"
   },
   {
     "slug": "dict-v4-0312",
@@ -1249,42 +1186,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
     "transcription_ru": "серг"
-  },
-  {
-    "slug": "dict-v4-0353",
-    "lemma_lez": "сив",
-    "translation_ru": "рот",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Мн. ч.: сивер. Также: устье (реки). Полость с губами и зубами для приёма пищи; также устье.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0353-ex-1",
-        "sentence_lez": "Къапуд сив.",
-        "translation_ru": "Вход в ворота.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0353-ex-2",
-        "sentence_lez": "Сив аладарун.",
-        "translation_ru": "Разинуть рот.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D1%81%D0%B8%D0%B2",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "сив"
   },
   {
     "slug": "dict-v4-0360",
@@ -4170,30 +4071,6 @@
     "transcription_ru": "галтаду́н"
   },
   {
-    "slug": "dict-v4-0094",
-    "lemma_lez": "гардан",
-    "translation_ru": "шея",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Часть тела, соединяющая голову человека или животного с туловищем.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0094-ex-1",
-        "sentence_lez": "Им гардан я.",
-        "translation_ru": "Это шея.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D0%B0%D1%80%D0%B4%D0%B0%D0%BD",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "гарда́н"
-  },
-  {
     "slug": "dict-v4-0095",
     "lemma_lez": "гатадун",
     "translation_ru": "взмах",
@@ -4752,42 +4629,6 @@
     "transcription_ru": "гьарара́т"
   },
   {
-    "slug": "dict-v4-0145",
-    "lemma_lez": "гьекь",
-    "translation_ru": "пот",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Солоноватая бесцветная жидкость, выделяемая кожными железами при жаре.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0145-ex-1",
-        "sentence_lez": "Гьекь алай жендек.",
-        "translation_ru": "Потное тело.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0145-ex-2",
-        "sentence_lez": "Гьекь акъатна.",
-        "translation_ru": "Появился пот.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D1%8C%D0%B5%D0%BA%D1%8C",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "гьекь"
-  },
-  {
     "slug": "dict-v4-0146",
     "lemma_lez": "гьерекат",
     "translation_ru": "движение",
@@ -4954,42 +4795,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "далдамчи́"
-  },
-  {
-    "slug": "dict-v4-0156",
-    "lemma_lez": "далу",
-    "translation_ru": "спина",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Задняя сторона туловища человека или верхняя часть тела животного.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0156-ex-1",
-        "sentence_lez": "Адахъ далу авач.",
-        "translation_ru": "У него нет поддержки.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0156-ex-2",
-        "sentence_lez": "Далу агалдун.",
-        "translation_ru": "Прислоняться спиной.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B0%D0%BB%D1%83",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "далу́"
   },
   {
     "slug": "dict-v4-0158",
@@ -5272,39 +5077,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "дуьа́"
-  },
-  {
-    "slug": "dict-v4-0186",
-    "lemma_lez": "жалгъа",
-    "translation_ru": "сустав",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Подвижное соединение костей скелета, обеспечивающее сгибание и движение.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0186-ex-1",
-        "sentence_lez": "Им жалгъа я.",
-        "translation_ru": "Это сустав.",
-        "status": "published"
-      },
-      {
-        "slug": "dict-v4-0186-ex-2",
-        "sentence_lez": "Жалгъада хтун.",
-        "translation_ru": "Вправить сустав.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B6%D0%B0%D0%BB%D0%B3%D1%8A%D0%B0",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "жалгъа́"
   },
   {
     "slug": "dict-v4-0187",
@@ -5836,42 +5608,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "ибне́"
-  },
-  {
-    "slug": "dict-v4-0215",
-    "lemma_lez": "иви",
-    "translation_ru": "кровь",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Красная жидкость, циркулирующая в кровеносной системе организма.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0215-ex-1",
-        "sentence_lez": "Иви сад тир.",
-        "translation_ru": "Близкий по крови.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0215-ex-2",
-        "sentence_lez": "Вилериз иви хъиткьинун.",
-        "translation_ru": "Налиться кровью - о глазах.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B2%D0%B8",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "иви́"
   },
   {
     "slug": "dict-v4-0217",
@@ -6444,42 +6180,6 @@
     "transcription_ru": "кафу́р"
   },
   {
-    "slug": "dict-v4-0242",
-    "lemma_lez": "келле",
-    "translation_ru": "голова",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Верхняя или передняя часть тела человека или животного.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0242-ex-1",
-        "sentence_lez": "Адан келледа нагъвар ава.",
-        "translation_ru": "У него голова набита глупостями, пустяками.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      },
-      {
-        "slug": "dict-v4-0242-ex-2",
-        "sentence_lez": "АлукӀна келледал бапӀах.",
-        "translation_ru": "Надел на голову папаху.",
-        "status": "published",
-        "sourceId": "talibov-gadzhiev-1966",
-        "license": "dictionary-reference",
-        "validationStatus": "supported_by_corpus"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B5%D0%BB%D0%BB%D0%B5",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "келле́"
-  },
-  {
     "slug": "dict-v4-0244",
     "lemma_lez": "кесибвал",
     "translation_ru": "бедность",
@@ -6851,30 +6551,6 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "рагъв"
-  },
-  {
-    "slug": "dict-v4-0350",
-    "lemma_lez": "свах",
-    "translation_ru": "зуб (коренной)",
-    "part_of_speech": "noun",
-    "grammar_notes_ru": "Задний зуб с широкой поверхностью для пережёвывания пищи.",
-    "audio_status": "draft",
-    "status": "published",
-    "verified": true,
-    "examples": [
-      {
-        "slug": "dict-v4-0350-ex-1",
-        "sentence_lez": "Им свах я.",
-        "translation_ru": "Это зуб.",
-        "status": "published"
-      }
-    ],
-    "sourceId": "ruwiktionary-cc-by-sa-4",
-    "sourceReference": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D0%B0%D1%85",
-    "license": "CC-BY-SA-4.0",
-    "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "свах"
   },
   {
     "slug": "dict-v4-0361",
@@ -7482,5 +7158,537 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "пару́"
+  },
+  {
+    "slug": "v7-fp-noun-037",
+    "lemma_lez": "мирес",
+    "translation_ru": "родственник, родич",
+    "transcription_ru": "мире́с",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: миресар. Родственник по отцовской линии, член одного рода.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-037-ex-1",
+        "sentence_lez": "Ам чи миресрикай я.",
+        "translation_ru": "Он из наших родственников.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-noun-037-ex-2",
+        "sentence_lez": "Хуьруьн са пай чи миресар я.",
+        "translation_ru": "Половина села — наши родственники.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-noun-037-ex-3",
+        "sentence_lez": "Азраил чандин, мирес малдин къайгъудик жеда.",
+        "translation_ru": "Ангел смерти заботится о душе покойника, а родственники — о его имуществе.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-noun-037-ex-4",
+        "sentence_lez": "Яргъал миресдилай туькӀвей къунши хъсан я.",
+        "translation_ru": "Хороший сосед лучше дальнего родственника.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-noun-037-ex-5",
+        "sentence_lez": "Иесдиз кӀан хьайила, миресдиз вуч ава.",
+        "translation_ru": "Раз хозяин хочет, родственнику что остаётся делать.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-038",
+    "lemma_lez": "хендеда",
+    "translation_ru": "вдова, вдовец",
+    "transcription_ru": "хендеда́",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: хендедаяр. Человек, оставшийся без супруга (хендеда паб — вдова, хендеда итим — вдовец).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-038-ex-1",
+        "sentence_lez": "Хендедай папар садан рикӀелни къвезвач.",
+        "translation_ru": "Вдовы никому не нужны (никто о них не вспоминает).",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-039",
+    "lemma_lez": "нехирбан",
+    "translation_ru": "пастух стада",
+    "transcription_ru": "нехирба́н",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: нехирбанар. Пастух, пасущий стадо крупного рогатого скота.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-039-ex-1",
+        "sentence_lez": "Нехирбандин чанта.",
+        "translation_ru": "Пастушья сумка.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-040",
+    "lemma_lez": "гъуьрчехъан",
+    "translation_ru": "охотник",
+    "transcription_ru": "гъуьрчехъа́н",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: гъуьрчехъанар. Человек, занимающийся охотой.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-040-ex-1",
+        "sentence_lez": "Гъуьрчехъандин билет.",
+        "translation_ru": "Охотничий билет.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-041",
+    "lemma_lez": "устӀар",
+    "translation_ru": "мастер, умелец",
+    "transcription_ru": "устӀа́р",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: устӀарар. Искусный ремесленник, специалист своего дела.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-041-ex-1",
+        "sentence_lez": "Игит кьейила, тӀвар амукьда, устӀар кьейила — кар.",
+        "translation_ru": "Герой умирает — имя остаётся, мастер умирает — остаётся дело.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-042",
+    "lemma_lez": "шаир",
+    "translation_ru": "поэт",
+    "transcription_ru": "шаи́р",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: шаирар. Автор стихотворений и поэм.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-042-ex-1",
+        "sentence_lez": "СтӀал Сулейман чӀехи шаир тир.",
+        "translation_ru": "Сулейман Стальский был великим поэтом.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-043",
+    "lemma_lez": "кьуьзуьди",
+    "translation_ru": "старик, пожилой человек",
+    "transcription_ru": "кьуьзуьди́",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: кьуьзуьбур. Человек преклонного возраста, старейшина.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-043-ex-1",
+        "sentence_lez": "БалкӀан це лугьуз жегьилди, руш це лугьуз кьуьзуьди къведа.",
+        "translation_ru": "Просить коня приходит юноша, сватать девушку — старик.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-044",
+    "lemma_lez": "аялвал",
+    "translation_ru": "детство; ребячество",
+    "transcription_ru": "аялва́л",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Пора детских лет, а также детское, наивное поведение.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-044-ex-1",
+        "sentence_lez": "Бахтлу аялвал.",
+        "translation_ru": "Счастливое детство.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-noun-044-ex-2",
+        "sentence_lez": "Аялвилин хиялар.",
+        "translation_ru": "Детские мечты.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-045",
+    "lemma_lez": "ракьун устӀар",
+    "translation_ru": "жестянщик, слесарь",
+    "transcription_ru": "ракьу́н устӀа́р",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мастер по обработке железа и жестяных изделий.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-046",
+    "lemma_lez": "чатун устӀар",
+    "translation_ru": "кузнец",
+    "transcription_ru": "чату́н устӀа́р",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мастер кузнечного горна, выковывающий изделия из металла.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-047",
+    "lemma_lez": "харат устӀар",
+    "translation_ru": "плотник, столяр",
+    "transcription_ru": "хара́т устӀа́р",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мастер по строительной и художественной обработке дерева.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-048",
+    "lemma_lez": "цлан устӀар",
+    "translation_ru": "каменщик",
+    "transcription_ru": "цлан устӀа́р",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Строительный мастер по кладке каменных стен.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-049",
+    "lemma_lez": "нехирбандин чанта",
+    "translation_ru": "пастушья сумка",
+    "transcription_ru": "нехирбанди́н чанта́",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Походная сумка пастуха, а также название лугового лекарственного растения.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-050",
+    "lemma_lez": "гъуьрчехъандин билет",
+    "translation_ru": "охотничий билет",
+    "transcription_ru": "гъуьрчехъанди́н биле́т",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Документ, удостоверяющий право на охоту.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-051",
+    "lemma_lez": "таниш туширди",
+    "translation_ru": "незнакомец",
+    "transcription_ru": "тани́ш туширди́",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: таниш туширбур. Неизвестный, незнакомый человек.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-052",
+    "lemma_lez": "кьве рекьин хев",
+    "translation_ru": "перекрёсток, распутье",
+    "transcription_ru": "кьве рекьи́н хев",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Место пересечения или разветвления двух дорог.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-052-ex-1",
+        "sentence_lez": "Кьве рекьин хивел.",
+        "translation_ru": "На стыке двух дорог.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-053",
+    "lemma_lez": "дагъдин хев",
+    "translation_ru": "горный перевал",
+    "transcription_ru": "дагъди́н хев",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Пониженное седловинное место для перехода через горный хребет.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-054",
+    "lemma_lez": "дагъдин хур",
+    "translation_ru": "склон горы, косогор",
+    "transcription_ru": "дагъди́н хур",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Покатый боковой скат горы или холма.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-055",
+    "lemma_lez": "къаткай хев",
+    "translation_ru": "отложной воротник",
+    "transcription_ru": "къатка́й хев",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мягко отогнутый вниз ворот рубашки или верхней одежды.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-056",
+    "lemma_lez": "хиве кьур кар",
+    "translation_ru": "обещание, принятое обязательство",
+    "transcription_ru": "хиве́ кьур кар",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Дело или слово, которое человек добровольно взял на себя.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-057",
+    "lemma_lez": "тупӀал",
+    "translation_ru": "кольцо, перстень",
+    "transcription_ru": "тупӀа́л",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Мн. ч.: тупӀалар. Украшение из металла, надеваемое на палец.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-noun-057-ex-1",
+        "sentence_lez": "ТупӀухъ тупӀал гала.",
+        "translation_ru": "На пальце надето кольцо.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-058",
+    "lemma_lez": "тупӀу атӀаяр",
+    "translation_ru": "галушки (кушанье из теста)",
+    "transcription_ru": "тупӀу́ атӀая́р",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Кулинарное блюдо из небольших отщипанных пальцами кусочков теста.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-059",
+    "lemma_lez": "туьтер кьун",
+    "translation_ru": "заложенность горла, охриплость",
+    "transcription_ru": "туьте́р кьун",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Простудное воспаление горла с потерей или осиплостью голоса.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-noun-060",
+    "lemma_lez": "хур кьун",
+    "translation_ru": "удушье, заложенность груди",
+    "transcription_ru": "хур кьун",
+    "part_of_speech": "noun",
+    "grammar_notes_ru": "Стеснённое дыхание или заложенность в грудной клетке.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
   }
 ]

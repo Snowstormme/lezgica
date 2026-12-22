@@ -238,6 +238,12 @@
         "sourceId": "talibov-gadzhiev-1966",
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "qunshi-ex-3",
+        "sentence_lez": "Яргъал миресдилай туькӀвей къунши хъсан я.",
+        "translation_ru": "Хороший сосед лучше дальнего родственника.",
+        "status": "published"
       }
     ],
     "verified": true

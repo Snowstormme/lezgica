@@ -3440,5 +3440,318 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "яруди́"
+  },
+  {
+    "slug": "v7-fp-adjective-061",
+    "lemma_lez": "таниш",
+    "translation_ru": "знакомый",
+    "transcription_ru": "тани́ш",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Мн. ч. (в знач. сущ.): танишар (знакомые). Известный по прежнему общению или встречам.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adjective-061-ex-1",
+        "sentence_lez": "Адаз виринра танишар ава.",
+        "translation_ru": "У него везде знакомые.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-adjective-061-ex-2",
+        "sentence_lez": "Ибур заз таниш чкаяр я.",
+        "translation_ru": "Это знакомые мне места.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-adjective-061-ex-3",
+        "sentence_lez": "Чун таниш хьайи йикъалай дустар я.",
+        "translation_ru": "Мы друзья со дня знакомства.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-adjective-061-ex-4",
+        "sentence_lez": "Таниш кас.",
+        "translation_ru": "Знакомый человек.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-adjective-061-ex-5",
+        "sentence_lez": "Таниш хуьр.",
+        "translation_ru": "Знакомое село.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-adjective-061-ex-6",
+        "sentence_lez": "Чун таниш я.",
+        "translation_ru": "Мы знакомы.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-062",
+    "lemma_lez": "таниш тир",
+    "translation_ru": "знакомый, известный",
+    "transcription_ru": "тани́ш тир",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Причастная форма со значением «являющийся знакомым».",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-063",
+    "lemma_lez": "таниш тушир",
+    "translation_ru": "незнакомый, неизвестный",
+    "transcription_ru": "тани́ш туши́р",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Ранее не встречавшийся, чужой или неисследованный.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adjective-063-ex-1",
+        "sentence_lez": "Таниш тушир кхьинар.",
+        "translation_ru": "Неизвестные письмена.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-064",
+    "lemma_lez": "нехирбандин",
+    "translation_ru": "пастуший",
+    "transcription_ru": "нехирбанди́н",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Относящийся к пастуху стада (род. п. от нехирбан).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adjective-064-ex-1",
+        "sentence_lez": "Нехирбандин чанта.",
+        "translation_ru": "Пастушья сумка.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-065",
+    "lemma_lez": "гъуьрчехъандин",
+    "translation_ru": "охотничий",
+    "transcription_ru": "гъуьрчехъанди́н",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Принадлежащий охотнику или относящийся к охоте.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adjective-065-ex-1",
+        "sentence_lez": "Гъуьрчехъандин билет.",
+        "translation_ru": "Охотничий билет.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-066",
+    "lemma_lez": "аялвилин",
+    "translation_ru": "детский",
+    "transcription_ru": "аялвили́н",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Свойственный детству, относящийся к детским годам.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adjective-066-ex-1",
+        "sentence_lez": "Аялвилин хиялар.",
+        "translation_ru": "Детские мечты.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-067",
+    "lemma_lez": "пелен",
+    "translation_ru": "лобный, лобовой",
+    "transcription_ru": "пеле́н",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Относящийся ко лбу (род. п. от пел).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adjective-067-ex-1",
+        "sentence_lez": "Пелен кӀараб.",
+        "translation_ru": "Лобная кость.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-068",
+    "lemma_lez": "пеле къан авай",
+    "translation_ru": "мрачный, угрюмый",
+    "transcription_ru": "пеле́ къан ава́й",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Устойчивое определение о нахмуренном, суровом человеке.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-069",
+    "lemma_lez": "къуьнуьн",
+    "translation_ru": "плечевой",
+    "transcription_ru": "къуьнуь́н",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Относящийся к плечу (род. п. от къуьн).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-070",
+    "lemma_lez": "кьуьнтен",
+    "translation_ru": "локтевой",
+    "transcription_ru": "кьуьнте́н",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Относящийся к локтю (род. п. от кьуьнт).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-071",
+    "lemma_lez": "хурун",
+    "translation_ru": "грудной",
+    "transcription_ru": "хуру́н",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Относящийся к груди или грудной клетке (род. п. от хур).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-072",
+    "lemma_lez": "тӀуб хьтин",
+    "translation_ru": "худой, тощий; одинокий",
+    "transcription_ru": "тӀуб хьтин",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Образное сравнение («как один палец»): очень худой либо совсем одинокий.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adjective-072-ex-1",
+        "sentence_lez": "Ам тӀуб хьтинди я.",
+        "translation_ru": "Он совсем худой (или одинокий, как перст).",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adjective-073",
+    "lemma_lez": "кикекни квачир",
+    "translation_ru": "дешёвый, грошовый",
+    "transcription_ru": "кикекни́ квачи́р",
+    "part_of_speech": "adjective",
+    "grammar_notes_ru": "Образное выражение: не стоящий даже ногтя, пустяковый.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
   }
 ]

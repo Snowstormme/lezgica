@@ -1989,5 +1989,66 @@
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v7-fp-adverb-074",
+    "lemma_lez": "таниш яз",
+    "translation_ru": "будучи знакомым",
+    "transcription_ru": "тани́ш яз",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Деепричастно-наречный оборот состояния знакомства.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adverb-075",
+    "lemma_lez": "кек кьван",
+    "translation_ru": "с ноготок, совсем крошечный",
+    "transcription_ru": "кек кьван",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Указывает на очень малую величину или количество.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-adverb-076",
+    "lemma_lez": "хуралай",
+    "translation_ru": "наизусть, на память",
+    "transcription_ru": "хурала́й",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Без чтения по тексту, воспроизводя по памяти.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-adverb-076-ex-1",
+        "sentence_lez": "Шиир хуралай чирун.",
+        "translation_ru": "Выучить стихотворение наизусть.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
   }
 ]

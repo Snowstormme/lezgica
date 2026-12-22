@@ -3931,5 +3931,41 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "экуьни́н зарбва́л"
+  },
+  {
+    "slug": "v7-fp-phrase-128",
+    "lemma_lez": "пелез кьий!",
+    "translation_ru": "молодец! вот молодец!",
+    "transcription_ru": "пеле́з кьий",
+    "part_of_speech": "phrase",
+    "grammar_notes_ru": "Живое одобрительное восклицание-похвала в разговорной лезгинской речи.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-phrase-129",
+    "lemma_lez": "капун юкьвал алайди хьиз акун",
+    "translation_ru": "видеть как на ладони",
+    "transcription_ru": "капу́н юкьва́л алайди́ хьиз аку́н",
+    "part_of_speech": "phrase",
+    "grammar_notes_ru": "Синонимы: капаллайди хьиз акун. Быть ясно и отчётливо видным со всех сторон.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
   }
 ]

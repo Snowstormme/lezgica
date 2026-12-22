@@ -26,6 +26,7 @@ const POS_LABELS: Record<string, string> = {
   particle: 'частица',
   numeral: 'числ.',
   animal: 'животн.',
+  body: 'тело/орган',
 };
 
 const POS_FULL_LABELS: Record<string, string> = {
@@ -38,6 +39,7 @@ const POS_FULL_LABELS: Record<string, string> = {
   particle: 'Частица',
   numeral: 'Числительное',
   animal: 'Существительное (животное)',
+  body: 'Существительное (тело и органы)',
 };
 
 const BARE_POS_STUB_RE =
@@ -208,6 +210,7 @@ export function DictionaryExplorer({
     { key: 'particle', label: t('particleFilter') },
     { key: 'numeral', label: t('numeralFilter') },
     { key: 'animal', label: t('animalFilter') },
+    { key: 'body', label: t('bodyFilter') },
   ];
 
   const filteredWords = useMemo(() => {

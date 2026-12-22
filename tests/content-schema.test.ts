@@ -6,10 +6,10 @@ import {
 } from '@/content/schema';
 
 describe('Content JSON bundle & Zod schema integrity (Stage 3)', () => {
-  it('loads and validates all 2323 words (1314 lexical + 1003 numerals published), 11 units, 88 lessons, and 528 exercises in Section 1 without errors', () => {
+  it('loads and validates all 2452 words (1443 lexical + 1003 numerals published), 11 units, 88 lessons, and 528 exercises in Section 1 without errors', () => {
     const bundle = loadAndValidateContentBundle();
 
-    expect(bundle.words.length).toBe(2323);
+    expect(bundle.words.length).toBe(2452);
     expect(bundle.units.length).toBe(11);
     expect(bundle.lessons.length).toBe(88);
     expect(bundle.phrases.length).toBe(119);
@@ -19,7 +19,7 @@ describe('Content JSON bundle & Zod schema integrity (Stage 3)', () => {
       (w) => w.status !== 'published'
     );
 
-    expect(publishedWords.length).toBe(2317);
+    expect(publishedWords.length).toBe(2446);
     expect(publishedWords.every((w) => w.verified === true)).toBe(true);
     expect(publishedWords.every((w) => Boolean(w.transcription_ru?.trim()))).toBe(true);
     expect(nonPublishedWords.length).toBe(6);

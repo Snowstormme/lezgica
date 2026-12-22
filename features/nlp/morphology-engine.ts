@@ -539,8 +539,18 @@ export function analyzeLezgiToken(surface: string): TokenMorphologyAnalysis {
       lemma: exact.lemma,
       translationRu: exact.translationRu,
       partOfSpeech: exact.partOfSpeech,
-      number: exact.partOfSpeech === 'noun' || exact.partOfSpeech === 'animal' ? 'singular' : undefined,
-      grammaticalCase: exact.partOfSpeech === 'noun' || exact.partOfSpeech === 'animal' ? 'absolutive' : undefined,
+      number:
+        exact.partOfSpeech === 'noun' ||
+        exact.partOfSpeech === 'animal' ||
+        exact.partOfSpeech === 'body'
+          ? 'singular'
+          : undefined,
+      grammaticalCase:
+        exact.partOfSpeech === 'noun' ||
+        exact.partOfSpeech === 'animal' ||
+        exact.partOfSpeech === 'body'
+          ? 'absolutive'
+          : undefined,
       affixes: [],
       sourceStatus: 'verified_dictionary_lemma',
     };
@@ -577,7 +587,12 @@ export function analyzeLezgiToken(surface: string): TokenMorphologyAnalysis {
     if (norm.length > plSuf.length + 1 && norm.endsWith(plSuf)) {
       const stem = norm.slice(0, -plSuf.length);
       const base = lexicon.get(stem);
-      if (base && (base.partOfSpeech === 'noun' || base.partOfSpeech === 'animal')) {
+      if (
+        base &&
+        (base.partOfSpeech === 'noun' ||
+          base.partOfSpeech === 'animal' ||
+          base.partOfSpeech === 'body')
+      ) {
         return {
           surface,
           normalized: norm,
@@ -607,7 +622,12 @@ export function analyzeLezgiToken(surface: string): TokenMorphologyAnalysis {
     if (norm.length > rule.suffix.length + 1 && norm.endsWith(rule.suffix)) {
       const stem = norm.slice(0, -rule.suffix.length);
       const base = lexicon.get(stem);
-      if (base && (base.partOfSpeech === 'noun' || base.partOfSpeech === 'animal')) {
+      if (
+        base &&
+        (base.partOfSpeech === 'noun' ||
+          base.partOfSpeech === 'animal' ||
+          base.partOfSpeech === 'body')
+      ) {
         return {
           surface,
           normalized: norm,

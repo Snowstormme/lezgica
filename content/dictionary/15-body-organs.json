@@ -1,0 +1,1562 @@
+[
+  {
+    "slug": "rik",
+    "lemma_lez": "рикӀ",
+    "translation_ru": "сердце",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: рикӀер. Входит во множество выражений о чувствах.",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "rik-ex-1",
+        "sentence_lez": "Адахъ хъсан рикӀ ава.",
+        "translation_ru": "У него доброе сердце.",
+        "status": "published"
+      },
+      {
+        "slug": "rik-ex-2",
+        "sentence_lez": "Аман, тават, зи рикӀ тӀармир!",
+        "translation_ru": "О , красавица, не терзай моё сердце!",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "transcription_ru": "рикӏ"
+  },
+  {
+    "slug": "qil",
+    "lemma_lez": "кьил",
+    "translation_ru": "голова",
+    "transcription_ru": "кьи́л",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: кьилер. Также означает «глава, начало, вершина».",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "qil-ex-1",
+        "sentence_lez": "Къужадин кьил рехи я.",
+        "translation_ru": "Голова старика седая.",
+        "status": "published"
+      },
+      {
+        "slug": "qil-ex-2",
+        "sentence_lez": "Кьил галтадун.",
+        "translation_ru": "Качать головой.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
+  },
+  {
+    "slug": "vil",
+    "lemma_lez": "вил",
+    "translation_ru": "глаз",
+    "transcription_ru": "ви́л",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: вилер.",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "vil-ex-1",
+        "sentence_lez": "ЧӀулав вилер.",
+        "translation_ru": "Чёрные глаза.",
+        "status": "published"
+      },
+      {
+        "slug": "vil-ex-2",
+        "sentence_lez": "Вил акъатун.",
+        "translation_ru": "Вытекать - о глазе.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
+  },
+  {
+    "slug": "ghil",
+    "lemma_lez": "гъил",
+    "translation_ru": "рука",
+    "transcription_ru": "гъи́л",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: гъилер. ЭрчӀи гъил — правая рука, чапла гъил — левая рука.",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "ghil-ex-1",
+        "sentence_lez": "ЭрчӀи гъил.",
+        "translation_ru": "Правая рука.",
+        "status": "published"
+      },
+      {
+        "slug": "ghil-ex-2",
+        "sentence_lez": "Гъил агакьун.",
+        "translation_ru": "Доставать рукой.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
+  },
+  {
+    "slug": "kvach",
+    "lemma_lez": "кӀвач",
+    "translation_ru": "нога",
+    "transcription_ru": "кӀва́ч",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: кӀвачер. Звук «кӀ» — абруптивный (с палочкой Ӏ).",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "kvach-ex-1",
+        "sentence_lez": "Чапла кӀвач.",
+        "translation_ru": "Левая нога.",
+        "status": "published"
+      },
+      {
+        "slug": "kvach-ex-2",
+        "sentence_lez": "КӀвачер акӀурна акъвазун.",
+        "translation_ru": "Стоять, упёршись ногами.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ]
+  },
+  {
+    "slug": "yab",
+    "lemma_lez": "яб",
+    "translation_ru": "ухо",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: япар. Яб гун — слушать.",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "yab-ex-1",
+        "sentence_lez": "Яб атӀай.",
+        "translation_ru": "Корноухий.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "transcription_ru": "яб"
+  },
+  {
+    "slug": "dict-v4-0297",
+    "lemma_lez": "мез",
+    "translation_ru": "язык (мышечный орган)",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: мецер. Подвижный мышечный орган во рту, участвующий в речи и еде.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0297-ex-1",
+        "sentence_lez": "Ам яргъи мез авайди я.",
+        "translation_ru": "У него длинный язык.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0297-ex-2",
+        "sentence_lez": "Пис мез авай.",
+        "translation_ru": "Злоязычный, злоречивый.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BC%D0%B5%D0%B7",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "мез"
+  },
+  {
+    "slug": "dict-v4-0309",
+    "lemma_lez": "мускул",
+    "translation_ru": "мускул; мышца",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: мускулар. Орган тела из сократительной ткани, обеспечивающий движение.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0309-ex-1",
+        "sentence_lez": "Мускулар авай.",
+        "translation_ru": "Мускулистый.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BC%D1%83%D1%81%D0%BA%D1%83%D0%BB",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "муску́л"
+  },
+  {
+    "slug": "dict-v4-0353",
+    "lemma_lez": "сив",
+    "translation_ru": "рот",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: сивер. Также: устье (реки). Полость с губами и зубами для приёма пищи; также устье.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0353-ex-1",
+        "sentence_lez": "Къапуд сив.",
+        "translation_ru": "Вход в ворота.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0353-ex-2",
+        "sentence_lez": "Сив аладарун.",
+        "translation_ru": "Разинуть рот.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D1%81%D0%B8%D0%B2",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-14",
+    "transcription_ru": "сив"
+  },
+  {
+    "slug": "dict-v4-0094",
+    "lemma_lez": "гардан",
+    "translation_ru": "шея",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Часть тела, соединяющая голову человека или животного с туловищем.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0094-ex-1",
+        "sentence_lez": "Им гардан я.",
+        "translation_ru": "Это шея.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D0%B0%D1%80%D0%B4%D0%B0%D0%BD",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "гарда́н"
+  },
+  {
+    "slug": "dict-v4-0145",
+    "lemma_lez": "гьекь",
+    "translation_ru": "пот",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Солоноватая бесцветная жидкость, выделяемая кожными железами при жаре.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0145-ex-1",
+        "sentence_lez": "Гьекь алай жендек.",
+        "translation_ru": "Потное тело.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0145-ex-2",
+        "sentence_lez": "Гьекь акъатна.",
+        "translation_ru": "Появился пот.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B3%D1%8C%D0%B5%D0%BA%D1%8C",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "гьекь"
+  },
+  {
+    "slug": "dict-v4-0156",
+    "lemma_lez": "далу",
+    "translation_ru": "спина",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Задняя сторона туловища человека или верхняя часть тела животного.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0156-ex-1",
+        "sentence_lez": "Адахъ далу авач.",
+        "translation_ru": "У него нет поддержки.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0156-ex-2",
+        "sentence_lez": "Далу агалдун.",
+        "translation_ru": "Прислоняться спиной.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B4%D0%B0%D0%BB%D1%83",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "далу́"
+  },
+  {
+    "slug": "dict-v4-0186",
+    "lemma_lez": "жалгъа",
+    "translation_ru": "сустав",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Подвижное соединение костей скелета, обеспечивающее сгибание и движение.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0186-ex-1",
+        "sentence_lez": "Им жалгъа я.",
+        "translation_ru": "Это сустав.",
+        "status": "published"
+      },
+      {
+        "slug": "dict-v4-0186-ex-2",
+        "sentence_lez": "Жалгъада хтун.",
+        "translation_ru": "Вправить сустав.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B6%D0%B0%D0%BB%D0%B3%D1%8A%D0%B0",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "жалгъа́"
+  },
+  {
+    "slug": "dict-v4-0215",
+    "lemma_lez": "иви",
+    "translation_ru": "кровь",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Красная жидкость, циркулирующая в кровеносной системе организма.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0215-ex-1",
+        "sentence_lez": "Иви сад тир.",
+        "translation_ru": "Близкий по крови.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0215-ex-2",
+        "sentence_lez": "Вилериз иви хъиткьинун.",
+        "translation_ru": "Налиться кровью - о глазах.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%B8%D0%B2%D0%B8",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "иви́"
+  },
+  {
+    "slug": "dict-v4-0242",
+    "lemma_lez": "келле",
+    "translation_ru": "голова",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Верхняя или передняя часть тела человека или животного.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0242-ex-1",
+        "sentence_lez": "Адан келледа нагъвар ава.",
+        "translation_ru": "У него голова набита глупостями, пустяками.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "dict-v4-0242-ex-2",
+        "sentence_lez": "АлукӀна келледал бапӀах.",
+        "translation_ru": "Надел на голову папаху.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D0%BA%D0%B5%D0%BB%D0%BB%D0%B5",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "келле́"
+  },
+  {
+    "slug": "dict-v4-0350",
+    "lemma_lez": "свах",
+    "translation_ru": "зуб (коренной)",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Задний зуб с широкой поверхностью для пережёвывания пищи.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "dict-v4-0350-ex-1",
+        "sentence_lez": "Им свах я.",
+        "translation_ru": "Это зуб.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "ruwiktionary-cc-by-sa-4",
+    "sourceReference": "https://ru.wiktionary.org/wiki/%D1%81%D0%B2%D0%B0%D1%85",
+    "license": "CC-BY-SA-4.0",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-15",
+    "transcription_ru": "свах"
+  },
+  {
+    "slug": "v7-fp-body-001",
+    "lemma_lez": "пел",
+    "translation_ru": "лоб; холм, возвышение",
+    "transcription_ru": "пел",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: пелер. Верхняя часть лица над бровями; также перен.: горка, возвышение.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-001-ex-1",
+        "sentence_lez": "Пеле акьадай гар.",
+        "translation_ru": "Встречный ветерок.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-001-ex-2",
+        "sentence_lez": "Пел квай чка.",
+        "translation_ru": "Косогор, место с возвышением.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-002",
+    "lemma_lez": "хъвехъ",
+    "translation_ru": "щека; полчурека",
+    "transcription_ru": "хъвехъ",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: хъуькъвер. Боковая часть лица; в диалектах также: половина чурека (хлеба).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-002-ex-1",
+        "sentence_lez": "Хъвехъ ягъун.",
+        "translation_ru": "Давать пощёчину.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-002-ex-2",
+        "sentence_lez": "Са хъвехъ фу къала.",
+        "translation_ru": "Дай половину чурека.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-003",
+    "lemma_lez": "пӀуз",
+    "translation_ru": "губа",
+    "transcription_ru": "пӀуз",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: пӀузарар. Подвижная складка вокруг рта (винел алай пӀуз — верхняя губа, кӀаник квай пӀуз — нижняя губа).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-003-ex-1",
+        "sentence_lez": "Винел алай пӀуз.",
+        "translation_ru": "Верхняя губа.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-003-ex-2",
+        "sentence_lez": "КӀаник квай пӀуз.",
+        "translation_ru": "Нижняя губа.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-003-ex-3",
+        "sentence_lez": "ЯцӀу пӀузарар.",
+        "translation_ru": "Толстые губы.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-003-ex-4",
+        "sentence_lez": "ПӀузаррин сесер.",
+        "translation_ru": "Губные звуки (в грамматике).",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-004",
+    "lemma_lez": "хев",
+    "translation_ru": "шея, затылок; воротник; перекрёсток",
+    "transcription_ru": "хев",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: хивер. Синонимы: гардан. Шея, затылок; также: ворот одежды, облучок арбы, перевал и перекрёсток дорог.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-004-ex-1",
+        "sentence_lez": "Яцран хев акъатнава.",
+        "translation_ru": "У быка шея натёрта (от ярма).",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-2",
+        "sentence_lez": "Аял яцран хивел акьадарна.",
+        "translation_ru": "Посадил ребёнка на шею вола.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-3",
+        "sentence_lez": "Хев галай палту.",
+        "translation_ru": "Пальто с воротником.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-4",
+        "sentence_lez": "Перемдин хев.",
+        "translation_ru": "Воротник рубашки.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-5",
+        "sentence_lez": "Арабадин хиве аваз фена.",
+        "translation_ru": "Поехал на облучке арбы.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-6",
+        "sentence_lez": "Муькъуьн хиве авай кӀвал.",
+        "translation_ru": "Дом, расположенный у моста.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-7",
+        "sentence_lez": "И кар ви хивез вегьенва.",
+        "translation_ru": "Это дело возложено на тебя.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-8",
+        "sentence_lez": "Аялар зи хиве гьатнава.",
+        "translation_ru": "Дети перешли на моё попечение.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-9",
+        "sentence_lez": "Ахмакьди вичин ахмакьвал хиве кьадач.",
+        "translation_ru": "Дурак свою глупость никогда не признаёт.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-10",
+        "sentence_lez": "И кардик зи хев ква.",
+        "translation_ru": "На это я согласен.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-004-ex-11",
+        "sentence_lez": "КӀвалах авуник адан хев квач.",
+        "translation_ru": "Он не желает работать.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-005",
+    "lemma_lez": "къуьн",
+    "translation_ru": "плечо",
+    "transcription_ru": "къуьн",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: къуьнер. Верхняя часть туловища от шеи до руки.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-005-ex-1",
+        "sentence_lez": "Къуьнерихъ кӀурт агалжун.",
+        "translation_ru": "Накинуть шубу на плечи.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-005-ex-2",
+        "sentence_lez": "Къуьнуьхъди акьун.",
+        "translation_ru": "Удариться плечом.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-005-ex-3",
+        "sentence_lez": "Къуьнер акъатай партал.",
+        "translation_ru": "Рваная на плечах одежда.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-005-ex-4",
+        "sentence_lez": "Руфуна авайди аквадач, къуьнерал алайди аквада.",
+        "translation_ru": "Что в животе — того не видно, а что на плечах — видно.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-006",
+    "lemma_lez": "кьуьнт",
+    "translation_ru": "локоть; развилка дорог",
+    "transcription_ru": "кьуьнт",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: кьуьнтер. Место сгиба руки; перен.: поворот или перекрёсток дороги.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-006-ex-1",
+        "sentence_lez": "Хилер кьуьнтехъ кьван къакъажун.",
+        "translation_ru": "Засучить рукава до локтей.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-006-ex-2",
+        "sentence_lez": "Кьве рекьин кьуьнтел акъвазна.",
+        "translation_ru": "Встал на перекрёстке двух дорог.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-007",
+    "lemma_lez": "кап",
+    "translation_ru": "кисть руки, ладонь; горсть; ломоть",
+    "transcription_ru": "кап",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: капар. Кисть руки и ладонь; также мера: горсть или ломоть хлеба.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-007-ex-1",
+        "sentence_lez": "Кьилелай кап алтадун.",
+        "translation_ru": "Гладить по головке (ребёнка).",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-007-ex-2",
+        "sentence_lez": "Далудиз кап ягъна.",
+        "translation_ru": "Хлопнул по спине.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-007-ex-3",
+        "sentence_lez": "Кап капуз ягъиз хъуьруьн.",
+        "translation_ru": "Смеяться, хлопая в ладоши.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-007-ex-4",
+        "sentence_lez": "Гурлу ва давамлу капар ягъун.",
+        "translation_ru": "Бурные и продолжительные аплодисменты.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-007-ex-5",
+        "sentence_lez": "Са капа авай кьел.",
+        "translation_ru": "Горсть соли.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-007-ex-6",
+        "sentence_lez": "Са кап фу.",
+        "translation_ru": "Ломоть хлеба.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-008",
+    "lemma_lez": "тӀуб",
+    "translation_ru": "палец; задвижка, щеколда",
+    "transcription_ru": "тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: тупӀар. Палец руки или ноги; второе значение: дверной засов, щеколда.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-008-ex-1",
+        "sentence_lez": "ТупӀухъ тупӀал гала.",
+        "translation_ru": "На пальце кольцо.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-008-ex-2",
+        "sentence_lez": "ТупӀаралди гьисабун.",
+        "translation_ru": "Считать по пальцам.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-008-ex-3",
+        "sentence_lez": "Сиве тур тӀубни кӀасдайди туш.",
+        "translation_ru": "И палец, вложенный в рот, не укусит (о безобидном человеке).",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-008-ex-4",
+        "sentence_lez": "МичӀида, виле эцягъай тӀуб аквадайвал туш.",
+        "translation_ru": "Темно, хоть глаз выколи.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-008-ex-5",
+        "sentence_lez": "Гьи тӀуб атӀайтӀани тӀал я.",
+        "translation_ru": "Какой палец ни порежь — всё равно больно.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-008-ex-6",
+        "sentence_lez": "Гадади тупӀарал кьуьл ийизва.",
+        "translation_ru": "Мальчик танцует на носках (на пальцах).",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-008-ex-7",
+        "sentence_lez": "Кар туькӀуьрун патал ада тӀуб тупӀал гьалчнач.",
+        "translation_ru": "Он палец о палец не ударил, чтобы уладить дело.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-008-ex-8",
+        "sentence_lez": "РакӀарихъ тӀуб вегь.",
+        "translation_ru": "Закрой дверь на щеколду.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-009",
+    "lemma_lez": "кек",
+    "translation_ru": "ноготь; коготь, копыто; ножка",
+    "transcription_ru": "кек",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: кикер. Ноготь человека, коготь птицы, копыто животного, а также ножка мебели или штанина.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-009-ex-1",
+        "sentence_lez": "Кикер атӀун.",
+        "translation_ru": "Стричь ногти.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-009-ex-2",
+        "sentence_lez": "Са кек авай гьайванар.",
+        "translation_ru": "Однокопытные животные.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-009-ex-3",
+        "sentence_lez": "БалкӀандин кек алатна.",
+        "translation_ru": "У лошади отвалилось копыто.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-009-ex-4",
+        "sentence_lez": "Кек ядай балкӀан.",
+        "translation_ru": "Лошадь, которая часто спотыкается.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-009-ex-5",
+        "sentence_lez": "Стулдин кек.",
+        "translation_ru": "Ножка стула.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-009-ex-6",
+        "sentence_lez": "Шалвардин кек.",
+        "translation_ru": "Штанина брюк.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-009-ex-7",
+        "sentence_lez": "Са кикел акъвазун.",
+        "translation_ru": "Стоять на одной ноге (быть готовым выполнить просьбу).",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-010",
+    "lemma_lez": "мет",
+    "translation_ru": "колено",
+    "transcription_ru": "мет",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: метӀер. Коленный сустав, соединяющий бедро и голень.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-010-ex-1",
+        "sentence_lez": "МетӀерал акъвазун.",
+        "translation_ru": "Стоять на коленях.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-010-ex-2",
+        "sentence_lez": "МетӀяй ядай жив.",
+        "translation_ru": "Снег по колено.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-010-ex-3",
+        "sentence_lez": "Бязи чкайрал яд метӀерив кьван агакьзавай.",
+        "translation_ru": "Местами вода доходила до колен.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-010-ex-4",
+        "sentence_lez": "Мет метӀез яна.",
+        "translation_ru": "Сидеть колено в колено.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-011",
+    "lemma_lez": "рцӀам",
+    "translation_ru": "бровь",
+    "transcription_ru": "рцӀам",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: рцӀамар. Дугообразная полоска волос над глазом.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-011-ex-1",
+        "sentence_lez": "Адан чӀулав рцӀамар иер я.",
+        "translation_ru": "Её чёрные брови красивы.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-012",
+    "lemma_lez": "кӀакӀам",
+    "translation_ru": "ресница",
+    "transcription_ru": "кӀакӀа́м",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: кӀакӀамар. Тонкие волоски по краям век глаза.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-012-ex-1",
+        "sentence_lez": "Яргъи кӀакӀамар.",
+        "translation_ru": "Длинные ресницы.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-013",
+    "lemma_lez": "туьд",
+    "translation_ru": "горло",
+    "transcription_ru": "туьд",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: туьтер. Передняя часть шеи, гортань и глотка.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-013-ex-1",
+        "sentence_lez": "И кар за ви туьтуьнай ракъурдач.",
+        "translation_ru": "Это дело я тебе не спущу.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-013-ex-2",
+        "sentence_lez": "Туьд чухвазвай хьиз ава.",
+        "translation_ru": "В горле першит.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-013-ex-3",
+        "sentence_lez": "Адан туьд зи гъиле ава.",
+        "translation_ru": "Он полностью у меня в руках.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-014",
+    "lemma_lez": "хур",
+    "translation_ru": "грудь; склон горы; дышло",
+    "transcription_ru": "хур",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: хурар. Грудная клетка; перен.: крутой склон горы или дышло повозки.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-014-ex-1",
+        "sentence_lez": "Хур кьунва.",
+        "translation_ru": "Заложило грудь.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-014-ex-2",
+        "sentence_lez": "Аял, дидедин хурал кьил эцигна, ксанва.",
+        "translation_ru": "Ребёнок спит, положив голову на грудь матери.",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-014-ex-3",
+        "sentence_lez": "Кьил хура тун.",
+        "translation_ru": "Повесить голову (опечалиться).",
+        "status": "published"
+      },
+      {
+        "slug": "v7-fp-body-014-ex-4",
+        "sentence_lez": "Акъваз, вун зи хурук акатда!",
+        "translation_ru": "Погоди, попадёшься ты мне в руки!",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-015",
+    "lemma_lez": "кӀараб",
+    "translation_ru": "кость",
+    "transcription_ru": "кӀара́б",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: кӀарабар. Твёрдая составная часть скелета человека и животных.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-015-ex-1",
+        "sentence_lez": "Пелен кӀараб.",
+        "translation_ru": "Лобная кость.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-016",
+    "lemma_lez": "пелен кӀараб",
+    "translation_ru": "лобная кость",
+    "transcription_ru": "пеле́н кӀара́б",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Анатомическая кость передней части черепа, образующая лоб.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-017",
+    "lemma_lez": "хъуькъвен кьил",
+    "translation_ru": "скула",
+    "transcription_ru": "хъуькъве́н кьил",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Выступающая лицевая кость под глазом в верхней части щеки.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-018",
+    "lemma_lez": "къуьнин кьил",
+    "translation_ru": "верхняя часть плечевой кости",
+    "transcription_ru": "къуьни́н кьил",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Верхний суставной выступ плеча.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-019",
+    "lemma_lez": "къуьнин кӀараб",
+    "translation_ru": "плечевая кость",
+    "transcription_ru": "къуьни́н кӀара́б",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Длинная трубчатая кость руки от плеча до локтя.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-020",
+    "lemma_lez": "къуьнин жинаб",
+    "translation_ru": "ключица",
+    "transcription_ru": "къуьни́н жина́б",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Парная кость плечевого пояса, соединяющая лопатку с грудиной.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-021",
+    "lemma_lez": "руфун",
+    "translation_ru": "живот, брюхо",
+    "transcription_ru": "руфу́н",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: руфунар. Нижняя передняя часть туловища и полость пищеварения.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-021-ex-1",
+        "sentence_lez": "Руфуна авайди аквадач, къуьнерал алайди аквада.",
+        "translation_ru": "Что в животе — не видно, а что на плечах — видно.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-022",
+    "lemma_lez": "капан юкь",
+    "translation_ru": "ладонь",
+    "transcription_ru": "капа́н юкь",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Центральная внутренняя сторона кисти руки.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-022-ex-1",
+        "sentence_lez": "Капун юкьвал хуьн.",
+        "translation_ru": "Лелеять, бережно хранить как на ладони.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-023",
+    "lemma_lez": "кӀанчӀал тӀуб",
+    "translation_ru": "большой палец",
+    "transcription_ru": "кӀанчӀа́л тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Первый, самый крупный палец кисти руки.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-024",
+    "lemma_lez": "къени тӀуб",
+    "translation_ru": "указательный палец",
+    "transcription_ru": "къени́ тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Второй палец кисти руки между большим и средним.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-025",
+    "lemma_lez": "кьулан тӀуб",
+    "translation_ru": "средний палец",
+    "transcription_ru": "кьула́н тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Третий, центральный палец кисти руки.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-026",
+    "lemma_lez": "закӀал тӀуб",
+    "translation_ru": "безымянный палец",
+    "transcription_ru": "закӀа́л тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Четвёртый палец кисти руки между средним и мизинцем.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-027",
+    "lemma_lez": "гъвечӀи тӀуб",
+    "translation_ru": "мизинец",
+    "transcription_ru": "гъвечӀи́ тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Пятый, самый маленький палец руки или ноги.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-028",
+    "lemma_lez": "гъилин тӀуб",
+    "translation_ru": "палец руки",
+    "transcription_ru": "гъили́н тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: гъилин тупӀар. Один из пяти пальцев кисти.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-029",
+    "lemma_lez": "кӀвачин тӀуб",
+    "translation_ru": "палец ноги",
+    "transcription_ru": "кӀвачи́н тӀуб",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: кӀвачин тупӀар. Один из пальцев стопы.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-030",
+    "lemma_lez": "тупӀун кӀаламар",
+    "translation_ru": "фаланги пальцев",
+    "transcription_ru": "тупӀу́н кӀалама́р",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Суставные костные членики пальцев руки или ноги.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-031",
+    "lemma_lez": "тупӀун рикӀ",
+    "translation_ru": "подушечка пальца",
+    "transcription_ru": "тупӀу́н рикӀ",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мягкая чувствительная внутренняя часть кончика пальца.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-032",
+    "lemma_lez": "лекьрен кек",
+    "translation_ru": "коготь орла",
+    "transcription_ru": "лекьре́н кек",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Загнутый острый хищный коготь на лапе орла.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-033",
+    "lemma_lez": "метӀин кӀвалакӀ",
+    "translation_ru": "надколенник, коленная чашечка",
+    "transcription_ru": "метӀи́н кӀвала́кӀ",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Синонимы: метӀен кӀвалакӀ. Костная чашечка и область коленного сгиба.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-034",
+    "lemma_lez": "метӀен жалгъа",
+    "translation_ru": "коленный сустав",
+    "transcription_ru": "метӀе́н жалгъа́",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Подвижное суставное соединение бедренной и берцовой костей.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-035",
+    "lemma_lez": "туьтуьн",
+    "translation_ru": "кадык; гортанный",
+    "transcription_ru": "туьтуь́н",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Выступ гортани на передней части шеи (также туьтуьн хат), либо прил. от туьд.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "v7-fp-body-036",
+    "lemma_lez": "гъуд",
+    "translation_ru": "кулак",
+    "transcription_ru": "гъуд",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: гъутар. Кисть руки со сжатыми вместе пальцами.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v7-fp-body-036-ex-1",
+        "sentence_lez": "Хуруз гъуд ягъун.",
+        "translation_ru": "Ударить себя кулаком в грудь (дать твёрдое обещание).",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-professionals-review-2026-12-23"
+  },
+  {
+    "slug": "tal",
+    "lemma_lez": "тӀал",
+    "translation_ru": "боль / недуг",
+    "part_of_speech": "body",
+    "grammar_notes_ru": "Мн. ч.: тӀалар.",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "tal-ex-1",
+        "sentence_lez": "Вахъ вуч тӀал аватӀа, заз лагь.",
+        "translation_ru": "Какая твоя цель, каково твоё желание, скажи мне.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "tal-ex-2",
+        "sentence_lez": "И тӀалди зун акӀажарзава.",
+        "translation_ru": "Меня от боли корчит.",
+        "status": "published",
+        "sourceId": "talibov-gadzhiev-1966",
+        "license": "dictionary-reference",
+        "validationStatus": "supported_by_corpus"
+      },
+      {
+        "slug": "tal-ex-3",
+        "sentence_lez": "Гьи тӀуб атӀайтӀани тӀал я.",
+        "translation_ru": "Какой палец ни порежь — боль одна.",
+        "status": "published"
+      }
+    ],
+    "transcription_ru": "тӏал"
+  }
+]

@@ -130,6 +130,24 @@
         "sentence_lez": "Ша чун таниш жен!",
         "translation_ru": "Давай познакомимся!",
         "status": "published"
+      },
+      {
+        "slug": "tanish-xhun-ex-2",
+        "sentence_lez": "Чун гьеле кӀелдай йисара таниш хьанай.",
+        "translation_ru": "Мы познакомились ещё в годы учёбы.",
+        "status": "published"
+      },
+      {
+        "slug": "tanish-xhun-ex-3",
+        "sentence_lez": "Зун адан чарчихъ таниш хьана.",
+        "translation_ru": "Я ознакомился с его письмом.",
+        "status": "published"
+      },
+      {
+        "slug": "tanish-xhun-ex-4",
+        "sentence_lez": "Ам чахъ галаз таниш хьана.",
+        "translation_ru": "Он познакомился с нами.",
+        "status": "published"
       }
     ],
     "verified": true

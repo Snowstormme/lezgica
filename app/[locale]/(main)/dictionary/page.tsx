@@ -6,9 +6,9 @@ import { DictionaryExplorer } from '@/features/dictionary/components/dictionary-
 import { buildPageMetadata, getAbsoluteUrl } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Лезгинско-русский словарь и алфавит — 2 317 слов',
+  title: 'Лезгинско-русский словарь и алфавит — 2 446 слов',
   description:
-    'Лезгинско-русский и русско-лезгинский словарь Lezgica на 2 317 проверенных слов, 45-буквенный алфавит, транскрипция, грамматика и примеры предложений.',
+    'Лезгинско-русский и русско-лезгинский словарь Lezgica на 2 446 проверенных слов, 45-буквенный алфавит, транскрипция, грамматика и примеры предложений.',
   path: '/dictionary',
   keywords: [
     'лезгинско-русский словарь',
