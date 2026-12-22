@@ -33,7 +33,7 @@ describe('P4.0: AI Dictionary Expansion ("AI — Новые слова")', () =>
     }
 
     const entries = loadAiDictionaryEntries();
-    expect(entries.length).toBe(155);
+    expect(entries.length).toBe(293);
 
     for (const entry of entries) {
       expect(entry.review_status).toBe('awaiting_review');
@@ -197,7 +197,7 @@ describe('P4.0: AI Dictionary Expansion ("AI — Новые слова")', () =>
     ]);
 
     expect(mainWords.length).toBeGreaterThan(2180);
-    expect(aiEntries.length).toBe(155);
+    expect(aiEntries.length).toBe(293);
 
     // None of the AI entry IDs appear in the main dictionary slugs
     const mainSlugs = new Set(mainWords.map((w) => w.slug));

@@ -1,0 +1,3734 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "batch-03-thematic-mix",
+  "description": "138 новых частотных слов по 6 темам (по 23 слова: семья и люди, дом и быт, еда и напитки, природа, качества и признаки, наречия и служебные слова) из словаря Б. Б. Талибова и М. М. Гаджиева (1966) — ожидают проверки носителями.",
+  "generated_at": "2026-12-22",
+  "entries": [
+    {
+      "id": "v6-mix-001",
+      "lemma_lez": "мирес",
+      "translation_ru": "родственник, родич",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: миресар. Родственник со стороны отца или член одного рода.",
+      "examples": [
+        {
+          "sentence_lez": "Ам чи миресрикай я.",
+          "translation_ru": "Он из наших родственников."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "мирес",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [мире́с]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-002",
+      "lemma_lez": "хендеда",
+      "translation_ru": "вдова, вдовец",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: хендедаяр. Человек, потерявший супруга или супругу.",
+      "examples": [
+        {
+          "sentence_lez": "Хендеда паб хуьре яшамиш жезва.",
+          "translation_ru": "Вдова живёт в селе."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хендеда",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хендеда́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-003",
+      "lemma_lez": "нехирбан",
+      "translation_ru": "пастух стада",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: нехирбанар. Пастух, пасущий сельское стадо крупного рогатого скота.",
+      "examples": [
+        {
+          "sentence_lez": "Нехирбанди малар чӀуруз тухвана.",
+          "translation_ru": "Пастух выгнал скот на пастбище."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "нехирбан",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [нехирба́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-004",
+      "lemma_lez": "гъуьрчехъан",
+      "translation_ru": "охотник",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: гъуьрчехъанар. Человек, занимающийся охотой в горах или лесу.",
+      "examples": [
+        {
+          "sentence_lez": "Гъуьрчехъан тама къекъвезва.",
+          "translation_ru": "Охотник ходит по лесу."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "гъуьрчехъан",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [гъуьрчехъа́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-005",
+      "lemma_lez": "устӀар",
+      "translation_ru": "мастер, умелец",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: устӀарар. Искусный ремесленник или знаток своего дела.",
+      "examples": [
+        {
+          "sentence_lez": "УстӀар кьейила — кар амукьда.",
+          "translation_ru": "Когда умирает мастер — остаётся его труд."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "устӀар",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [устӀа́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-006",
+      "lemma_lez": "шаир",
+      "translation_ru": "поэт",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: шаирар. Автор стихов и поэтических произведений.",
+      "examples": [
+        {
+          "sentence_lez": "СтӀал Сулейман чӀехи шаир тир.",
+          "translation_ru": "Сулейман Стальский был великим поэтом."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "шаир",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [шаи́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-007",
+      "lemma_lez": "таниш",
+      "translation_ru": "знакомый",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "family_people",
+      "definition_ru": "Известный человеку по прежним встречам или общению.",
+      "examples": [
+        {
+          "sentence_lez": "Ам зи таниш кас я.",
+          "translation_ru": "Это мой знакомый человек."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "таниш",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тани́ш]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-008",
+      "lemma_lez": "кьуьзуьди",
+      "translation_ru": "старик, пожилой человек",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: кьуьзуьбур. Уважаемый человек преклонного возраста.",
+      "examples": [
+        {
+          "sentence_lez": "Кьуьзуьда камаллу гаф лагьана.",
+          "translation_ru": "Старик сказал мудрое слово."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьуьзуьди",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьуьзуьди́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-009",
+      "lemma_lez": "аялвал",
+      "translation_ru": "детство",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Ранний возраст человека, пора детских лет.",
+      "examples": [
+        {
+          "sentence_lez": "Зи аялвал хуьре фена.",
+          "translation_ru": "Моё детство прошло в селе."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "аялвал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [аялва́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-010",
+      "lemma_lez": "пел",
+      "translation_ru": "лоб",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: пелер. Верхняя часть лица человека над бровями.",
+      "examples": [
+        {
+          "sentence_lez": "Адан пел гьяркьуь я.",
+          "translation_ru": "У него широкий лоб."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "пел",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пел]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-011",
+      "lemma_lez": "хъвехъ",
+      "translation_ru": "щека",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: хъуькъвер. Боковая часть лица от скулы до челюсти.",
+      "examples": [
+        {
+          "sentence_lez": "Аялдин хъуькъвер яру хьанва.",
+          "translation_ru": "Щёки ребёнка раскраснелись."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хъвехъ",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хъвехъ]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-012",
+      "lemma_lez": "пӀуз",
+      "translation_ru": "губа",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: пӀузарар. Подвижная кожно-мышечная складка вокруг рта.",
+      "examples": [
+        {
+          "sentence_lez": "Ада пӀузарар чуькьвена.",
+          "translation_ru": "Он сжал губы."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "пӀуз",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пӀуз]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-013",
+      "lemma_lez": "хев",
+      "translation_ru": "шея, ворот",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: хивер. Часть тела, соединяющая голову с туловищем, а также ворот одежды.",
+      "examples": [
+        {
+          "sentence_lez": "Перемдин хев гуьтӀуь я.",
+          "translation_ru": "Ворот рубашки узкий."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хев",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хев]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-014",
+      "lemma_lez": "къуьн",
+      "translation_ru": "плечо",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: къуьнер. Верхняя часть туловища от шеи до руки.",
+      "examples": [
+        {
+          "sentence_lez": "Ада къуьнерихъ кӀурт агалжна.",
+          "translation_ru": "Он накинул шубу на плечи."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къуьн",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къуьн]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-015",
+      "lemma_lez": "кьуьнт",
+      "translation_ru": "локоть",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: кьуьнтер. Место сгиба руки между плечом и предплечьем.",
+      "examples": [
+        {
+          "sentence_lez": "Хилер кьуьнтехъ кьван къакъажна.",
+          "translation_ru": "Засучил рукава до локтей."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьуьнт",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьуьнт]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-016",
+      "lemma_lez": "кап",
+      "translation_ru": "ладонь, кисть руки",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: капар. Внутренняя сторона кисти руки.",
+      "examples": [
+        {
+          "sentence_lez": "Ада аялдилай кап алтадна.",
+          "translation_ru": "Он погладил ребёнка ладонью."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кап",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кап]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-017",
+      "lemma_lez": "тӀуб",
+      "translation_ru": "палец",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: тупӀар. Подвижная конечная часть кисти руки или стопы.",
+      "examples": [
+        {
+          "sentence_lez": "ТупӀухъ гимишдин тупӀал гала.",
+          "translation_ru": "На пальце серебряное кольцо."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "тӀуб",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тӀуб]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-018",
+      "lemma_lez": "кек",
+      "translation_ru": "ноготь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: кикер. Роговая пластинка на конце пальца.",
+      "examples": [
+        {
+          "sentence_lez": "Кикер михьиз хуьх.",
+          "translation_ru": "Держи ногти в чистоте."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кек",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кек]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-019",
+      "lemma_lez": "мет",
+      "translation_ru": "колено",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: метӀер. Сустав, соединяющий бедро и голень.",
+      "examples": [
+        {
+          "sentence_lez": "Дагъда метӀяй ядай жив къвана.",
+          "translation_ru": "В горах выпал снег по колено."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "мет",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [мет]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-020",
+      "lemma_lez": "рцӀам",
+      "translation_ru": "бровь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: рцӀамар. Дугообразная полоска волос над глазом.",
+      "examples": [
+        {
+          "sentence_lez": "Адан чӀулав рцӀамар иер я.",
+          "translation_ru": "Её чёрные брови красивы."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "рцӀам",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [рцӀам]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-021",
+      "lemma_lez": "кӀакӀам",
+      "translation_ru": "ресница",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: кӀакӀамар. Волоски по краям век глаза.",
+      "examples": [
+        {
+          "sentence_lez": "Яргъи кӀакӀамар.",
+          "translation_ru": "Длинные ресницы."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кӀакӀам",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кӀакӀа́м]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-022",
+      "lemma_lez": "туьд",
+      "translation_ru": "горло",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: туьтер. Передняя часть шеи и дыхательно-глоточный проход.",
+      "examples": [
+        {
+          "sentence_lez": "Къе зи туьд тӀазва.",
+          "translation_ru": "Сегодня у меня болит горло."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "туьд",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [туьд]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-023",
+      "lemma_lez": "хур",
+      "translation_ru": "грудь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "family_people",
+      "definition_ru": "Мн. ч.: хурар. Верхняя передняя часть туловища (также основа наречия хуралай — «наизусть»).",
+      "examples": [
+        {
+          "sentence_lez": "Аялди шиир хуралай чирна.",
+          "translation_ru": "Ребёнок выучил стихотворение наизусть."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хур",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хур]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-024",
+      "lemma_lez": "гуьрцел",
+      "translation_ru": "порог, дверной косяк",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: гуьрцелар. Нижний брус или косяк дверного проёма.",
+      "examples": [
+        {
+          "sentence_lez": "Мугьман гуьрцелдив акъвазна.",
+          "translation_ru": "Гость остановился у порога."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "гуьрцел",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [гуьрце́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-025",
+      "lemma_lez": "хъуьцуьган",
+      "translation_ru": "подушка",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: хъуьцуьганар. Мягкая набивная принадлежность под голову для сна.",
+      "examples": [
+        {
+          "sentence_lez": "Хъуьтуьл хъуьцуьган месе эцигна.",
+          "translation_ru": "Мягкую подушку положили на постель."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хъуьцуьган",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хъуьцуьга́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-026",
+      "lemma_lez": "яргъан",
+      "translation_ru": "одеяло",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: яргъанар. Тёплое покрывало для укрывания в постели.",
+      "examples": [
+        {
+          "sentence_lez": "Сун яргъан чими я.",
+          "translation_ru": "Шерстяное одеяло тёплое."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "яргъан",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [яргъа́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-027",
+      "lemma_lez": "куьсри",
+      "translation_ru": "резной табурет, стульчик",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: куьсрияр. Низкий традиционный деревянный стульчик.",
+      "examples": [
+        {
+          "sentence_lez": "Буба куьсридал ацукьна.",
+          "translation_ru": "Дедушка сел на низкий стульчик."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "куьсри",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [куьсри́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-028",
+      "lemma_lez": "къажгъан",
+      "translation_ru": "казан, медный котёл",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: къажгъанар. Большой котёл для приготовления пищи на огне.",
+      "examples": [
+        {
+          "sentence_lez": "ЧӀехи къажгъанда як ругузва.",
+          "translation_ru": "В большом казане варится мясо."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къажгъан",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къажгъа́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-029",
+      "lemma_lez": "квар",
+      "translation_ru": "кувшин для воды",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: кварар. Традиционный медный или глиняный водоносный кувшин с узким горлом.",
+      "examples": [
+        {
+          "sentence_lez": "Руша булахдилай квар яцӀу яд гъана.",
+          "translation_ru": "Девушка принесла с родника полный кувшин воды."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "квар",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [квар]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-030",
+      "lemma_lez": "шал",
+      "translation_ru": "платок, шаль",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: шалар. Большой головной или наплечный платок из шерсти либо шёлка.",
+      "examples": [
+        {
+          "sentence_lez": "Дидеди кьилел лацу шал вегьена.",
+          "translation_ru": "Мама накинула на голову белый платок."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "шал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [шал]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-031",
+      "lemma_lez": "бармак",
+      "translation_ru": "папаха, шапка",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: бармакар. Традиционный кавказский меховой головной убор.",
+      "examples": [
+        {
+          "sentence_lez": "Бубадал чӀулав бармак ала.",
+          "translation_ru": "На дедушке чёрная папаха."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "бармак",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [барма́к]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-032",
+      "lemma_lez": "чӀул",
+      "translation_ru": "пояс, ремень",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: чӀулар. Кожаный или тканый ремень для опоясывания одежды.",
+      "examples": [
+        {
+          "sentence_lez": "Кьула гимишдин чӀул ава.",
+          "translation_ru": "На поясе серебряный ремень."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "чӀул",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [чӀул]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-033",
+      "lemma_lez": "чекме",
+      "translation_ru": "сапог",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: чекмеяр. Высокая кожаная или рабочая обувь.",
+      "examples": [
+        {
+          "sentence_lez": "Ада цӀийи чекмеяр алукӀна.",
+          "translation_ru": "Он надел новые сапоги."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "чекме",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [чекме́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-034",
+      "lemma_lez": "жибин",
+      "translation_ru": "карман",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: жибинар. Вшитый в одежду мешочек для мелких вещей.",
+      "examples": [
+        {
+          "sentence_lez": "Куьлег жибинда ава.",
+          "translation_ru": "Ключ лежит в кармане."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "жибин",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [жиби́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-035",
+      "lemma_lez": "дуьгме",
+      "translation_ru": "пуговица",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: дуьгмеяр. Застёжка на одежде или серебряное поясное украшение.",
+      "examples": [
+        {
+          "sentence_lez": "Перемдин дуьгме хкатна.",
+          "translation_ru": "У рубашки оторвалась пуговица."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "дуьгме",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [дуьгме́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-036",
+      "lemma_lez": "шем",
+      "translation_ru": "свеча",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: шемер. Восковая или стеариновая палочка с фитилём для освещения.",
+      "examples": [
+        {
+          "sentence_lez": "МичӀи кӀвале шем кузва.",
+          "translation_ru": "В тёмной комнате горит свеча."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "шем",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [шем]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-037",
+      "lemma_lez": "дасмал",
+      "translation_ru": "полотенце",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: дасмалар. Тканевое изделие для вытирания рук и лица.",
+      "examples": [
+        {
+          "sentence_lez": "Гъилер михьи дасмалдал чуьхуьх.",
+          "translation_ru": "Вытри руки чистым полотенцем."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "дасмал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [дасма́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-038",
+      "lemma_lez": "регъ",
+      "translation_ru": "гребень, расчёска",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: рекъер. Гребень для расчёсывания волос или уплотнения нитей ковра.",
+      "examples": [
+        {
+          "sentence_lez": "Гамунин регъ кӀарасдикай раснава.",
+          "translation_ru": "Ковровый гребень сделан из дерева."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "регъ",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [регъ]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-039",
+      "lemma_lez": "кьеб",
+      "translation_ru": "колыбель, люлька",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: кьепӀер. Деревянная детская качающаяся кроватка.",
+      "examples": [
+        {
+          "sentence_lez": "Дидеди аял кьепӀина туна.",
+          "translation_ru": "Мама уложила ребёнка в колыбель."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьеб",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьеб]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-040",
+      "lemma_lez": "хьар",
+      "translation_ru": "печь для выпечки хлеба",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: хьрар. Традиционная глиняно-каменная лезгинская печь для чурека.",
+      "examples": [
+        {
+          "sentence_lez": "Хьра чими фу чразва.",
+          "translation_ru": "В печи печётся горячий хлеб."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хьар",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хьар]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-041",
+      "lemma_lez": "чувал",
+      "translation_ru": "мешок",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: чувалар. Большой тканевый или джутовый мешок для зерна и муки.",
+      "examples": [
+        {
+          "sentence_lez": "Чувалда къуьлуьн гъуьр ава.",
+          "translation_ru": "В мешке пшеничная мука."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "чувал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [чува́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-042",
+      "lemma_lez": "пурар",
+      "translation_ru": "седло",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Снаряжение для верховой езды, закрепляемое на спине лошади.",
+      "examples": [
+        {
+          "sentence_lez": "Пурар алай балкӀан гьаятда акъвазнава.",
+          "translation_ru": "Осёдланная лошадь стоит во дворе."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "пурар",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пура́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-043",
+      "lemma_lez": "кӀватӀ",
+      "translation_ru": "клубок, комок",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: кӀватӀар. Смотанный в шар клубок ниток или плотный ком.",
+      "examples": [
+        {
+          "sentence_lez": "Сун гъаларин кӀватӀ.",
+          "translation_ru": "Клубок шерстяных ниток."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кӀватӀ",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кӀватӀ]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-044",
+      "lemma_lez": "кьул",
+      "translation_ru": "доска",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: кьулар. Плоский распиленный кусок древесины для строительства и быта.",
+      "examples": [
+        {
+          "sentence_lez": "Кьуларин муьгъ вацӀалай эцигнава.",
+          "translation_ru": "Через реку перекинут деревянный дощатый мост."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьул",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьул]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-045",
+      "lemma_lez": "кӀурт",
+      "translation_ru": "шуба",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: кӀуртар. Зимняя верхняя одежда из овчины или меха.",
+      "examples": [
+        {
+          "sentence_lez": "ХъуьтӀуьз чими кӀурт герек я.",
+          "translation_ru": "Зимой нужна тёплая шуба."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кӀурт",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кӀурт]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-046",
+      "lemma_lez": "кавал",
+      "translation_ru": "тулуп, бурка чабана",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "household_everyday",
+      "definition_ru": "Мн. ч.: кавалар. Длинная тёплая пастушья верхняя одежда из овчины.",
+      "examples": [
+        {
+          "sentence_lez": "Чубанди къуьнерихъ кавал вегьена.",
+          "translation_ru": "Чабан накинул на плечи тулуп."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кавал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кава́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-047",
+      "lemma_lez": "тини",
+      "translation_ru": "тесто",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Замешанная на воде или молоке мука для выпечки хлеба и пирогов.",
+      "examples": [
+        {
+          "sentence_lez": "Дидеди афарриз тини ишинзава.",
+          "translation_ru": "Мама замешивает тесто для афаров."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "тини",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тини́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-048",
+      "lemma_lez": "афар",
+      "translation_ru": "афар (лезгинский тонкий пирог)",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: афарар. Традиционный тонкий лезгинский пирог с зеленью, творогом, тыквой или мясом.",
+      "examples": [
+        {
+          "sentence_lez": "Чими хъчарин афар столдал эцигна.",
+          "translation_ru": "Горячий афар с зеленью подали на стол."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "афар",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [афа́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-049",
+      "lemma_lez": "хинкӀар",
+      "translation_ru": "хинкал",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Традиционное блюдо из отваренных в бульоне тонких кусочков теста с мясом и чесночным соусом.",
+      "examples": [
+        {
+          "sentence_lez": "Мугьманриз лезги хинкӀар гьазурна.",
+          "translation_ru": "Для гостей приготовили лезгинский хинкал."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хинкӀар",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хинкӀа́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-050",
+      "lemma_lez": "гуьрзе",
+      "translation_ru": "гюрзе (пельмени с узорным швом)",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: гуьрзеяр. Варёные изделия из теста с мясной, творожной или травяной начинкой.",
+      "examples": [
+        {
+          "sentence_lez": "Сувариз тӀеамлу гуьрзеяр чрана.",
+          "translation_ru": "К празднику сварили вкусные гюрзе."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "гуьрзе",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [гуьрзе́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-051",
+      "lemma_lez": "аш",
+      "translation_ru": "плов",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Блюдо из рассыпчатого риса или крупы с маслом, мясом или сухофруктами.",
+      "examples": [
+        {
+          "sentence_lez": "Кишмишар алай дуьгуьдин аш.",
+          "translation_ru": "Рисовый плов с изюмом."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "аш",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [аш]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-052",
+      "lemma_lez": "гъери",
+      "translation_ru": "сливочное масло, топлёное масло",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Пищевое коровье масло или животный жир.",
+      "examples": [
+        {
+          "sentence_lez": "Чими фал калин гъери яна.",
+          "translation_ru": "Горячий хлеб намазали коровьим маслом."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "гъери",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [гъери́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-053",
+      "lemma_lez": "къаймах",
+      "translation_ru": "сливки",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Густой верхний жирный слой свежего молока.",
+      "examples": [
+        {
+          "sentence_lez": "НекӀедилай таза къаймах къачуна.",
+          "translation_ru": "С молока сняли свежие сливки."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къаймах",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къайма́х]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-054",
+      "lemma_lez": "маст",
+      "translation_ru": "простокваша, мацони",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Густой кисломолочный продукт из сквашенного молока.",
+      "examples": [
+        {
+          "sentence_lez": "Къайи маст нисихъ галаз тӀеамлу я.",
+          "translation_ru": "Холодная простокваша с сыром очень вкусна."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "маст",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [маст]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-055",
+      "lemma_lez": "кӀерец",
+      "translation_ru": "грецкий орех",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: кӀерецар. Плод орехового дерева в твёрдой скорлупе.",
+      "examples": [
+        {
+          "sentence_lez": "Бахчада чӀехи кӀерецдин тар ава.",
+          "translation_ru": "В саду растёт большое ореховое дерево."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кӀерец",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кӀере́ц]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-056",
+      "lemma_lez": "бадам",
+      "translation_ru": "миндаль",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: бадамар. Орехоплодное дерево и его продолговатые косточковые ядра.",
+      "examples": [
+        {
+          "sentence_lez": "Гатфариз бадамдин тар цуькведа акьалтна.",
+          "translation_ru": "Весной миндальное дерево зацвело."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "бадам",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [бада́м]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-057",
+      "lemma_lez": "пӀини",
+      "translation_ru": "черешня, вишня",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: пӀинияр. Сочная сладкая или кисло-сладкая косточковая ягода.",
+      "examples": [
+        {
+          "sentence_lez": "Гатуз бахчада яру пӀинияр дигмиш хьана.",
+          "translation_ru": "Летом в саду поспела красная черешня."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "пӀини",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пӀини́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-058",
+      "lemma_lez": "анар",
+      "translation_ru": "гранат",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: анарар. Южный плод с плотной кожурой и рубиновыми сочными зёрнами.",
+      "examples": [
+        {
+          "sentence_lez": "Ширин анардин меже.",
+          "translation_ru": "Сок сладкого граната."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "анар",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [ана́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-059",
+      "lemma_lez": "хали",
+      "translation_ru": "дыня, арбуз (бахчевой плод)",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: халияр. Крупный сладкий бахчевой плод (гатун хали — дыня, хъуьтӀуьн хали — арбуз).",
+      "examples": [
+        {
+          "sentence_lez": "Гатун хали пара ширин я.",
+          "translation_ru": "Летняя дыня очень сладкая."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хали",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хали́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-060",
+      "lemma_lez": "буран",
+      "translation_ru": "тыква",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: буранар. Крупный огородный плод с оранжевой мякотью, популярный для начинки афаров.",
+      "examples": [
+        {
+          "sentence_lez": "Бурандин афарар гзаф тӀеамлу жеда.",
+          "translation_ru": "Афары с тыквой бывают очень вкусными."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "буран",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [бура́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-061",
+      "lemma_lez": "афни",
+      "translation_ru": "огурец",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: афнияр. Огородный зелёный овощ, употребляемый свежим и солёным.",
+      "examples": [
+        {
+          "sentence_lez": "Сала таза афнияр экъечӀнава.",
+          "translation_ru": "На огороде выросли свежие огурцы."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "афни",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [афни́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-062",
+      "lemma_lez": "истивут",
+      "translation_ru": "перец",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Острая пряность или овощная культура.",
+      "examples": [
+        {
+          "sentence_lez": "Хурагдиз са тӀимил истивут вегьена.",
+          "translation_ru": "В блюдо добавили немного перца."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "истивут",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [истиву́т]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-063",
+      "lemma_lez": "келем",
+      "translation_ru": "капуста",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: келемар. Огородный овощ с плотным кочаном из листьев.",
+      "examples": [
+        {
+          "sentence_lez": "Сала чӀехи келемдин кьилер ава.",
+          "translation_ru": "В огороде растут крупные кочаны капусты."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "келем",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [келе́м]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-064",
+      "lemma_lez": "нахутӀ",
+      "translation_ru": "горох, нут",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Зернобобовая культура с круглыми питательными семенами.",
+      "examples": [
+        {
+          "sentence_lez": "Шурпада нахутӀ ва як ава.",
+          "translation_ru": "В супе есть нут и мясо."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "нахутӀ",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [наху́тӀ]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-065",
+      "lemma_lez": "къуьл",
+      "translation_ru": "пшеница",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: къуьлер. Основная хлебная злаковая культура.",
+      "examples": [
+        {
+          "sentence_lez": "Къуьлуьн фу хъуьтуьл ва чими я.",
+          "translation_ru": "Пшеничный хлеб мягкий и тёплый."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къуьл",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къуьл]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-066",
+      "lemma_lez": "мух",
+      "translation_ru": "ячмень",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: мухар. Злаковое растение, зерно которого идёт на крупу, солод и корм.",
+      "examples": [
+        {
+          "sentence_lez": "Талада мух дигмиш хьанва.",
+          "translation_ru": "В поле поспел ячмень."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "мух",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [мух]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-067",
+      "lemma_lez": "дуьгуь",
+      "translation_ru": "рис",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Очищенные зёрна риса для плова, каш и начинок.",
+      "examples": [
+        {
+          "sentence_lez": "Дуьгуьдин аш гьазур хьана.",
+          "translation_ru": "Рисовый плов готов."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "дуьгуь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [дуьгуь́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-068",
+      "lemma_lez": "кишмиш",
+      "translation_ru": "изюм, кишмиш",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Мн. ч.: кишмишар. Сушёные сладкие ягоды винограда без косточек.",
+      "examples": [
+        {
+          "sentence_lez": "Кишмиш хьтин ширин ципицӀар.",
+          "translation_ru": "Виноград сладкий, как кишмиш."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кишмиш",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кишми́ш]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-069",
+      "lemma_lez": "пурни",
+      "translation_ru": "мята",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "food_drink",
+      "definition_ru": "Душистая трава, используемая для чая и приправ.",
+      "examples": [
+        {
+          "sentence_lez": "Пурнидин чайди иер ни гузва.",
+          "translation_ru": "Мятный чай издаёт приятный аромат."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "пурни",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пурни́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-070",
+      "lemma_lez": "цӀайлапан",
+      "translation_ru": "молния",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: цӀайлапанар. Яркий электрический разряд в грозовом небе.",
+      "examples": [
+        {
+          "sentence_lez": "Цава цӀайлапанар язва.",
+          "translation_ru": "В небе сверкают молнии."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "цӀайлапан",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [цӀайлапа́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-071",
+      "lemma_lez": "къукърум",
+      "translation_ru": "гром",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: къукърумар. Гулкие раскаты в небе во время грозы.",
+      "examples": [
+        {
+          "sentence_lez": "Яргъай къукърумдин ван къвезва.",
+          "translation_ru": "Издалека доносится раскат грома."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къукърум",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къукъру́м]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-072",
+      "lemma_lez": "мурк",
+      "translation_ru": "лёд",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: муркӀар. Замёрзшая твёрдая вода.",
+      "examples": [
+        {
+          "sentence_lez": "ХъуьтӀуьз вацӀал мурк акьалтна.",
+          "translation_ru": "Зимой река покрылась льдом."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "мурк",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [мурк]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-073",
+      "lemma_lez": "тӀурфан",
+      "translation_ru": "буря, ураган",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: тӀурфанар. Очень сильный разрушительный ветер или шторм.",
+      "examples": [
+        {
+          "sentence_lez": "Йифиз гьуьлел чӀехи тӀурфан акъатна.",
+          "translation_ru": "Ночью на море поднялась сильная буря."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "тӀурфан",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тӀурфа́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-074",
+      "lemma_lez": "лепе",
+      "translation_ru": "волна",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: лепеяр. Водяной вал на поверхности моря, озера или реки.",
+      "examples": [
+        {
+          "sentence_lez": "Гьуьлуьн лепеяр къерехдихъ галукьзава.",
+          "translation_ru": "Морские волны бьются о берег."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "лепе",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [лепе́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-075",
+      "lemma_lez": "къерех",
+      "translation_ru": "берег, край",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: къерехар. Полоса суши вдоль воды или крайняя кромка чего-либо.",
+      "examples": [
+        {
+          "sentence_lez": "Чун вацӀун къерехдилай фена.",
+          "translation_ru": "Мы шли вдоль берега реки."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къерех",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къере́х]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-076",
+      "lemma_lez": "кӀам",
+      "translation_ru": "ущелье, овраг",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: кӀамар. Глубокая горная ложбина или речное ущелье.",
+      "examples": [
+        {
+          "sentence_lez": "Дерин кӀама къайи булах ава.",
+          "translation_ru": "В глубоком ущелье есть холодный родник."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кӀам",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кӀам]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-077",
+      "lemma_lez": "уьлен",
+      "translation_ru": "болото, топь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: уьленар. Избыточно увлажнённый участок земли со стоячей водой.",
+      "examples": [
+        {
+          "sentence_lez": "Уьлендин патав нацӀар экъечӀнава.",
+          "translation_ru": "Возле болота вырос камыш."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "уьлен",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [уьле́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-078",
+      "lemma_lez": "кьветӀ",
+      "translation_ru": "пещера, грот",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: кьветӀер. Естественное углубление или полость в горной скале.",
+      "examples": [
+        {
+          "sentence_lez": "Дагъдин кьветӀе серин я.",
+          "translation_ru": "В горной пещере прохладно."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьветӀ",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьветӀ]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-079",
+      "lemma_lez": "гуьне",
+      "translation_ru": "солнечный склон горы",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: гуьнеяр. Южный, освещаемый солнцем склон горы или подъём.",
+      "examples": [
+        {
+          "sentence_lez": "Гуьнедал фад къацу векь акъатда.",
+          "translation_ru": "На солнечном склоне рано появляется зелёная трава."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "гуьне",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [гуьне́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-080",
+      "lemma_lez": "тала",
+      "translation_ru": "поляна, нива",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: талаяр. Открытый участок поля или лесная поляна.",
+      "examples": [
+        {
+          "sentence_lez": "Къуьлуьн талаяр къизил хьиз хъипи хьанва.",
+          "translation_ru": "Пшеничные поля пожелтели, словно золото."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "тала",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тала́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-081",
+      "lemma_lez": "пун",
+      "translation_ru": "корень, пень",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: пунар. Подземная часть дерева или оставшийся в земле пень.",
+      "examples": [
+        {
+          "sentence_lez": "Кьуьзуь тарцин пунар деринда ава.",
+          "translation_ru": "Корни старого дерева уходят глубоко."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "пун",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пун]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-082",
+      "lemma_lez": "тум",
+      "translation_ru": "семя, семена",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: тумар. Зёрна растений, предназначенные для посева.",
+      "examples": [
+        {
+          "sentence_lez": "Гатфариз лежберри чиле тумар цана.",
+          "translation_ru": "Весной земледельцы посеяли семена в землю."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "тум",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тум]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-083",
+      "lemma_lez": "цӀир",
+      "translation_ru": "росток",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: цӀирер. Молодой зелёный побег, пробившийся из семени.",
+      "examples": [
+        {
+          "sentence_lez": "Цайи тумари къацу цӀир ахъайна.",
+          "translation_ru": "Посеянные семена пустили зелёные ростки."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "цӀир",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [цӀир]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-084",
+      "lemma_lez": "хъач",
+      "translation_ru": "трава, зелень",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: хъчар. Дикорастущие или съедобные луговые травы.",
+      "examples": [
+        {
+          "sentence_lez": "Гатфариз дагълара таза хъчар экъечӀзава.",
+          "translation_ru": "Весной в горах вырастают свежие травы."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хъач",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хъач]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-085",
+      "lemma_lez": "верг",
+      "translation_ru": "крапива",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: вергер. Травянистое растение со жгучими листьями, весной используемое в афарах.",
+      "examples": [
+        {
+          "sentence_lez": "Гатфарин таза вергерикай афарар ийида.",
+          "translation_ru": "Из молодой весенней крапивы готовят афары."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "верг",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [верг]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-086",
+      "lemma_lez": "цӀивин",
+      "translation_ru": "уголь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: цӀивинар. Древесный или каменный уголь для очага и кузницы.",
+      "examples": [
+        {
+          "sentence_lez": "Самоварда кӀарасдин цӀивинар кузва.",
+          "translation_ru": "В самоваре горят древесные угли."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "цӀивин",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [цӀиви́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-087",
+      "lemma_lez": "руьхъ",
+      "translation_ru": "зола, пепел",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: руьхъвер. Серый остаток после полного сгорания дров.",
+      "examples": [
+        {
+          "sentence_lez": "КӀарасар кана руьхъ хьана.",
+          "translation_ru": "Дрова догорели и превратились в золу."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "руьхъ",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [руьхъ]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-088",
+      "lemma_lez": "къум",
+      "translation_ru": "песок",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: къумар. Рыхлая порода из мелких крупинок кварца у моря или реки.",
+      "examples": [
+        {
+          "sentence_lez": "Гьуьлуьн къерехда чими къум ава.",
+          "translation_ru": "На берегу моря тёплый песок."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къум",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къум]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-089",
+      "lemma_lez": "чӀур",
+      "translation_ru": "луг, пастбище",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: чӀурар. Покрытое травой открытое угодье для выпаса скота.",
+      "examples": [
+        {
+          "sentence_lez": "Хпер къацу чӀурал чӀугурзава.",
+          "translation_ru": "Овцы пасутся на зелёном пастбище."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "чӀур",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [чӀур]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-090",
+      "lemma_lez": "бахча",
+      "translation_ru": "сад",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: бахчаяр. Участок земли с плодовыми деревьями и цветами.",
+      "examples": [
+        {
+          "sentence_lez": "Чи бахчада ичин ва чуьхверин тарар ава.",
+          "translation_ru": "В нашем саду растут яблони и груши."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "бахча",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [бахча́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-091",
+      "lemma_lez": "сал",
+      "translation_ru": "огород",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: салар. Возделанный участок возле дома для выращивания овощей и зелени.",
+      "examples": [
+        {
+          "sentence_lez": "Дидеди сала хъчар цана.",
+          "translation_ru": "Мама посадила зелень в огороде."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "сал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [сал]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-092",
+      "lemma_lez": "цуьк",
+      "translation_ru": "цветок",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Мн. ч.: цуьквер. Цветущая часть растения с яркими лепестками.",
+      "examples": [
+        {
+          "sentence_lez": "Са цуьк экъечӀналди гатфар жедач.",
+          "translation_ru": "От одного распустившегося цветка весна ещё не наступает."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "цуьк",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [цуьк]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-093",
+      "lemma_lez": "элкъвей",
+      "translation_ru": "круглый",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Имеющий форму круга, кольца или шара.",
+      "examples": [
+        {
+          "sentence_lez": "Элкъвей столдихъ вири ацукьна.",
+          "translation_ru": "Все сели за круглый стол."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "элкъвей",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [элкъве́й]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-094",
+      "lemma_lez": "дуьз",
+      "translation_ru": "прямой, верный, правильный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Ровный без изгибов, а также справедливый и точный.",
+      "examples": [
+        {
+          "sentence_lez": "Вуна лап дуьз гаф лагьана.",
+          "translation_ru": "Ты сказал совершенно правильное слово."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "дуьз",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [дуьз]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-095",
+      "lemma_lez": "какур",
+      "translation_ru": "кривой, изогнутый",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Имеющий изгиб, непрямой или покосившийся.",
+      "examples": [
+        {
+          "sentence_lez": "Тама какур кьуьзуь тар ава.",
+          "translation_ru": "В лесу стоит кривое старое дерево."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "какур",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [каку́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-096",
+      "lemma_lez": "цӀалцӀам",
+      "translation_ru": "гладкий, ровный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "С ровной скользящей поверхностью без шероховатостей.",
+      "examples": [
+        {
+          "sentence_lez": "ВацӀун къерехда цӀалцӀам къванер ава.",
+          "translation_ru": "На берегу реки лежат гладкие камни."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "цӀалцӀам",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [цӀалцӀа́м]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-097",
+      "lemma_lez": "кьуру",
+      "translation_ru": "сухой",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Лишённый влаги, высохший.",
+      "examples": [
+        {
+          "sentence_lez": "ЦӀуз кьуру кӀарасар вегьена.",
+          "translation_ru": "В огонь подбросили сухие дрова."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьуру",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьуру́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-098",
+      "lemma_lez": "ламу",
+      "translation_ru": "влажный, сырой",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Пропитанный влагой, слегка мокрый.",
+      "examples": [
+        {
+          "sentence_lez": "Марфадилай кьулухъ чил ламу я.",
+          "translation_ru": "После дождя земля влажная."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "ламу",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [ламу́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-099",
+      "lemma_lez": "мичӀи",
+      "translation_ru": "тёмный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Лишённый света, неосвещённый.",
+      "examples": [
+        {
+          "sentence_lez": "МичӀи йифиз цава гъетер кузва.",
+          "translation_ru": "Тёмной ночью в небе светят звёзды."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "мичӀи",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [мичӀи́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-100",
+      "lemma_lez": "экуь",
+      "translation_ru": "светлый, ясный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Хорошо освещённый, наполненный светом.",
+      "examples": [
+        {
+          "sentence_lez": "Къе экуь ва чими югъ я.",
+          "translation_ru": "Сегодня светлый и тёплый день."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "экуь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [экуь́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-101",
+      "lemma_lez": "хъуьтуьл",
+      "translation_ru": "мягкий",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Легко поддающийся нажатию, нежный на ощупь.",
+      "examples": [
+        {
+          "sentence_lez": "Хьра чрай таза фу хъуьтуьл я.",
+          "translation_ru": "Свежий хлеб из печи мягкий."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "хъуьтуьл",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [хъуьтуь́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-102",
+      "lemma_lez": "уьцӀуь",
+      "translation_ru": "солёный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Содержащий много соли, имеющий вкус соли.",
+      "examples": [
+        {
+          "sentence_lez": "Гьуьлуьн яд уьцӀуь я.",
+          "translation_ru": "Морская вода солёная."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "уьцӀуь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [уьцӀуь́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-103",
+      "lemma_lez": "дирибаш",
+      "translation_ru": "смелый, бодрый, расторопный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Отличающийся храбростью, энергией и ловкостью в деле.",
+      "examples": [
+        {
+          "sentence_lez": "Дирибаш жегьилди кӀвалах фад куьтягьна.",
+          "translation_ru": "Расторопный юноша быстро закончил работу."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "дирибаш",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [дириба́ш]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-104",
+      "lemma_lez": "жумарт",
+      "translation_ru": "щедрый, великодушный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Охотно делящийся с другими, гостеприимный и бескорыстный.",
+      "examples": [
+        {
+          "sentence_lez": "Жумарт инсандиз вирида гьуьрмет ийида.",
+          "translation_ru": "Щедрого человека все уважают."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "жумарт",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [жума́рт]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-105",
+      "lemma_lez": "камаллу",
+      "translation_ru": "мудрый, рассудительный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Обладающий глубоким умом и жизненным опытом.",
+      "examples": [
+        {
+          "sentence_lez": "Камаллу касдин меслятдиз яб це.",
+          "translation_ru": "Прислушайся к совету мудрого человека."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "камаллу",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [камаллу́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-106",
+      "lemma_lez": "начагъ",
+      "translation_ru": "больной, нездоровый",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Испытывающий недомогание, страдающий болезнью.",
+      "examples": [
+        {
+          "sentence_lez": "Начагъ инсандиз духтурди куьмек гана.",
+          "translation_ru": "Больному человеку помог врач."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "начагъ",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [нача́гъ]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-107",
+      "lemma_lez": "тух",
+      "translation_ru": "сытый",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Вполне утоливший голод.",
+      "examples": [
+        {
+          "sentence_lez": "Гишиндаз фу це, тух хьурай.",
+          "translation_ru": "Накорми голодного хлебом, пусть будет сыт."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "тух",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тух]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-108",
+      "lemma_lez": "кьацӀай",
+      "translation_ru": "грязный, испачканный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Покрытый грязью или пятнами, нечистый.",
+      "examples": [
+        {
+          "sentence_lez": "КьацӀай гъилер запундалди чуьхуьх.",
+          "translation_ru": "Вымой грязные руки с мылом."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьацӀай",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьацӀа́й]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-109",
+      "lemma_lez": "аскӀан",
+      "translation_ru": "низкий, невысокий",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Небольшой по высоте от земли.",
+      "examples": [
+        {
+          "sentence_lez": "Бахчадин элкъвена аскӀан цл ава.",
+          "translation_ru": "Вокруг сада идёт невысокая стена."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "аскӀан",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [аскӀа́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-110",
+      "lemma_lez": "къалин",
+      "translation_ru": "густой, плотный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Часто растущий или имеющий большую плотность.",
+      "examples": [
+        {
+          "sentence_lez": "Дагъдин гуьнедал къалин там ава.",
+          "translation_ru": "На горном склоне растёт густой лес."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къалин",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къали́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-111",
+      "lemma_lez": "кьери",
+      "translation_ru": "редкий, неглубокий",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Расположенный на расстоянии друг от друга либо мелкий (о воде).",
+      "examples": [
+        {
+          "sentence_lez": "И чкада вацӀ кьери я.",
+          "translation_ru": "В этом месте река мелкая."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьери",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьери́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-112",
+      "lemma_lez": "къулай",
+      "translation_ru": "удобный, уютный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Хорошо приспособленный для жизни или работы, комфортный.",
+      "examples": [
+        {
+          "sentence_lez": "Чи цӀийи кӀвал пара къулай я.",
+          "translation_ru": "Наш новый дом очень уютный."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къулай",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къула́й]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-113",
+      "lemma_lez": "четин",
+      "translation_ru": "трудный, сложный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Требующий больших усилий, труда или терпения.",
+      "examples": [
+        {
+          "sentence_lez": "Четин суалдиз дуьз жаваб жагъана.",
+          "translation_ru": "На сложный вопрос нашёлся верный ответ."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "четин",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [чети́н]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-114",
+      "lemma_lez": "регьят",
+      "translation_ru": "лёгкий, нетрудный, спокойный",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Легко выполнимый, не доставляющий затруднений.",
+      "examples": [
+        {
+          "sentence_lez": "Им аялризни регьят тарс я.",
+          "translation_ru": "Это лёгкий урок даже для детей."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "регьят",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [регья́т]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-115",
+      "lemma_lez": "намуслу",
+      "translation_ru": "честный, совестливый",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adjective",
+      "theme": "qualities_adjectives",
+      "definition_ru": "Поступающий по совести и дорожащий своей честью.",
+      "examples": [
+        {
+          "sentence_lez": "Намуслу зегьметди берекат гъида.",
+          "translation_ru": "Честный труд приносит достаток."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "намуслу",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [намуслу́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-116",
+      "lemma_lez": "чинеба",
+      "translation_ru": "тайно, скрытно",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Втайне от других, незаметно.",
+      "examples": [
+        {
+          "sentence_lez": "Ада и гаф чинеба лагьана.",
+          "translation_ru": "Он сказал это слово тайком."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "чинеба",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [чинеба́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-117",
+      "lemma_lez": "бада",
+      "translation_ru": "напрасно, зря",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Без пользы, попусту, впустую.",
+      "examples": [
+        {
+          "sentence_lez": "Вахт бада ракъурмир.",
+          "translation_ru": "Не трать время понапрасну."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "бада",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [бада́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-118",
+      "lemma_lez": "иллаки",
+      "translation_ru": "особенно, в особенности",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Выделяет предмет или обстоятельство среди остальных.",
+      "examples": [
+        {
+          "sentence_lez": "Дагълара гатфариз, иллаки майдиз, гзаф иер я.",
+          "translation_ru": "В горах весной, особенно в мае, очень красиво."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "иллаки",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [иллаки́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-119",
+      "lemma_lez": "масакӀа",
+      "translation_ru": "иначе, по-другому",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Иным способом, не так, как прежде.",
+      "examples": [
+        {
+          "sentence_lez": "И кӀвалах масакӀа авуна кӀанда.",
+          "translation_ru": "Эту работу нужно сделать иначе."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "масакӀа",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [масакӀа́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-120",
+      "lemma_lez": "винел",
+      "translation_ru": "наверху, сверху, на",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Указывает на расположение на верхней поверхности чего-либо.",
+      "examples": [
+        {
+          "sentence_lez": "Ктаб столдин винел ала.",
+          "translation_ru": "Книга лежит на столе."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "винел",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [вине́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-121",
+      "lemma_lez": "къене",
+      "translation_ru": "внутри, в течение",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Указывает на нахождение внутри предмета или промежутка времени.",
+      "examples": [
+        {
+          "sentence_lez": "КӀвалин къене чими ва секин я.",
+          "translation_ru": "Внутри дома тепло и тихо."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къене",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [къене́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-122",
+      "lemma_lez": "винелай",
+      "translation_ru": "сверху, снаружи",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "С верхней или наружной стороны.",
+      "examples": [
+        {
+          "sentence_lez": "Винелай агъуз къайи яд авахьзава.",
+          "translation_ru": "Сверху вниз течёт холодная вода."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "винелай",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [винела́й]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-123",
+      "lemma_lez": "паталай",
+      "translation_ru": "вместо, за",
+      "alternative_translations_ru": [],
+      "part_of_speech": "other",
+      "theme": "grammar_function",
+      "definition_ru": "Послелог замещения или выступления от чьего-либо имени.",
+      "examples": [
+        {
+          "sentence_lez": "Зи паталай ам фена.",
+          "translation_ru": "Вместо меня пошёл он."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "паталай",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [патала́й]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-124",
+      "lemma_lez": "патал",
+      "translation_ru": "для, ради",
+      "alternative_translations_ru": [],
+      "part_of_speech": "other",
+      "theme": "grammar_function",
+      "definition_ru": "Послелог цели и предназначения действия.",
+      "examples": [
+        {
+          "sentence_lez": "И совгъат ваз патал я.",
+          "translation_ru": "Этот подарок предназначен для тебя."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "патал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пата́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-125",
+      "lemma_lez": "бажагьат",
+      "translation_ru": "вряд ли, едва ли",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Выражает сомнение в возможности осуществления действия.",
+      "examples": [
+        {
+          "sentence_lez": "Къе марф къвада лагьана бажагьат я.",
+          "translation_ru": "Вряд ли сегодня пойдёт дождь."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "бажагьат",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [бажагьа́т]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-126",
+      "lemma_lez": "бажит",
+      "translation_ru": "неужели",
+      "alternative_translations_ru": [],
+      "part_of_speech": "particle",
+      "theme": "grammar_function",
+      "definition_ru": "Вопросительное слово, выражающее удивление или недоверие.",
+      "examples": [
+        {
+          "sentence_lez": "Бажит ам гьеле хтанвачни?",
+          "translation_ru": "Неужели он ещё не вернулся?"
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "бажит",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [бажи́т]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-127",
+      "lemma_lez": "артух",
+      "translation_ru": "больше, слишком, излишне",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Указывает на превышение меры или сравнительное превосходство.",
+      "examples": [
+        {
+          "sentence_lez": "Вун артух рахамир, кӀвалах ая.",
+          "translation_ru": "Не говори лишнего — делай дело."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "артух",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [арту́х]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-128",
+      "lemma_lez": "кӀаник",
+      "translation_ru": "под, снизу",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Указывает на расположение под предметом (с местными падежами).",
+      "examples": [
+        {
+          "sentence_lez": "Тарцин кӀаник серин хъен ава.",
+          "translation_ru": "Под деревом прохладная тень."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кӀаник",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кӀани́к]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-129",
+      "lemma_lez": "гуьгъуьна",
+      "translation_ru": "позади, следом",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Указывает на следование или нахождение сзади кого-либо.",
+      "examples": [
+        {
+          "sentence_lez": "КицӀ иесидин гуьгъуьна аваз физва.",
+          "translation_ru": "Собака идёт следом за хозяином."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "гуьгъуьна",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [гуьгъуьна́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-130",
+      "lemma_lez": "амма",
+      "translation_ru": "но, однако",
+      "alternative_translations_ru": [],
+      "part_of_speech": "conjunction",
+      "theme": "grammar_function",
+      "definition_ru": "Противительный союз, соединяющий сопоставляемые предложения.",
+      "examples": [
+        {
+          "sentence_lez": "Йиф къайи тир, амма югъ чими хьана.",
+          "translation_ru": "Ночь была холодной, но день выдался тёплым."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "амма",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [амма́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-131",
+      "lemma_lez": "эгер",
+      "translation_ru": "если",
+      "alternative_translations_ru": [],
+      "part_of_speech": "conjunction",
+      "theme": "grammar_function",
+      "definition_ru": "Условный союз в сложноподчинённом предложении.",
+      "examples": [
+        {
+          "sentence_lez": "Эгер вахт хьайитӀа, чун пака хуьруьз фида.",
+          "translation_ru": "Если будет время, завтра мы поедем в село."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "эгер",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [эге́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-132",
+      "lemma_lez": "яни",
+      "translation_ru": "то есть, а именно",
+      "alternative_translations_ru": [],
+      "part_of_speech": "conjunction",
+      "theme": "grammar_function",
+      "definition_ru": "Пояснительный союз, раскрывающий смысл сказанного.",
+      "examples": [
+        {
+          "sentence_lez": "Шаз, яни алатай йисуз, жив пара къвана.",
+          "translation_ru": "В прошлом году, то есть в минувшем году, выпало много снега."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "яни",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [яни́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-133",
+      "lemma_lez": "бес",
+      "translation_ru": "разве, а как же",
+      "alternative_translations_ru": [],
+      "part_of_speech": "particle",
+      "theme": "grammar_function",
+      "definition_ru": "Вопросительно-усилительная частица в живой речи.",
+      "examples": [
+        {
+          "sentence_lez": "Бес вуна и ктаб кӀелначни?",
+          "translation_ru": "Разве ты не читал эту книгу?"
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "бес",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [бес]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-134",
+      "lemma_lez": "кьван",
+      "translation_ru": "столько, до, оказывается",
+      "alternative_translations_ru": [],
+      "part_of_speech": "particle",
+      "theme": "grammar_function",
+      "definition_ru": "Послелог меры и предела, а также модальная частица («оказывается»).",
+      "examples": [
+        {
+          "sentence_lez": "Ам накь кӀвале авай кьван.",
+          "translation_ru": "Оказывается, он вчера был дома."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьван",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьван]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-135",
+      "lemma_lez": "кьведра",
+      "translation_ru": "дважды, два раза",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Наречие кратности: в два приёма или два раза.",
+      "examples": [
+        {
+          "sentence_lez": "Зун аниз кьведра фена.",
+          "translation_ru": "Я ходил туда дважды."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьведра",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [кьведра́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-136",
+      "lemma_lez": "пудра",
+      "translation_ru": "трижды, три раза",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "Наречие кратности: три раза подряд или в три приёма.",
+      "examples": [
+        {
+          "sentence_lez": "Пудра пуд — кӀуьд жеда.",
+          "translation_ru": "Трижды три — будет девять."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "пудра",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [пудра́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-137",
+      "lemma_lez": "мукьвал",
+      "translation_ru": "близко, поблизости",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "На небольшом расстоянии или в скором времени.",
+      "examples": [
+        {
+          "sentence_lez": "ВацӀ чи хуьруьв мукьвал гва.",
+          "translation_ru": "Река находится близко к нашему селу."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "мукьвал",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [мукьва́л]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v6-mix-138",
+      "lemma_lez": "тӀимил",
+      "translation_ru": "мало, немного",
+      "alternative_translations_ru": [],
+      "part_of_speech": "adverb",
+      "theme": "grammar_function",
+      "definition_ru": "В небольшом количестве или в малой степени.",
+      "examples": [
+        {
+          "sentence_lez": "Са тӀимил ял ягъин.",
+          "translation_ru": "Давай немного отдохнём."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "тӀимил",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-22",
+        "notes": "Транскрипция: [тӀими́л]"
+      },
+      "review_status": "awaiting_review"
+    }
+  ]
+}
