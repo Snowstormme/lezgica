@@ -68,7 +68,35 @@ export type LandmarkKind =
   | 'lezginka_drum'
   | 'mountain_horse'
   | 'shepherd_flock'
-  | 'lantern_gazebo';
+  | 'lantern_gazebo'
+  | 'stone_saklya_house'
+  | 'pottery_wheel'
+  | 'watermill'
+  | 'abacus_scroll_desk'
+  | 'four_seasons_tree'
+  | 'wool_dye_cauldrons'
+  | 'spice_fruit_bazaar'
+  | 'crystal_geode_rock'
+  | 'village_gate'
+  | 'mountain_spring_fountain'
+  | 'ancient_fortress_wall'
+  | 'alpine_waterfall_lake'
+  | 'afar_feast_table'
+  | 'copper_ewers_hearth'
+  | 'zurna_kamancheh_stage'
+  | 'ancient_manuscript_lectern'
+  | 'carved_stone_petroglyphs'
+  | 'caravan_pack_mule'
+  | 'wooden_ferry_boat'
+  | 'snowy_pass_cairn'
+  | 'blacksmith_anvil_forge'
+  | 'silversmith_kubachi_bench'
+  | 'woodcarver_workshop'
+  | 'haystack_scythe_meadow'
+  | 'herbal_apothecary_garden'
+  | 'honey_tea_veranda'
+  | 'mineral_salt_cave'
+  | 'dagestan_tur_cliff';
 
 export interface MountainDecor {
   key: string;
@@ -217,16 +245,16 @@ export const UNIT_LANDMARK_SETS: Record<
   readonly [LandmarkKind, LandmarkKind, LandmarkKind, LandmarkKind]
 > = {
   1: ['campfire', 'watchtower', 'bridge', 'samovar'],
-  2: ['carpet_loom', 'cradle_hearth', 'lantern_gazebo', 'samovar'],
-  3: ['sundial_clock', 'watchtower', 'lantern_gazebo', 'campfire'],
-  4: ['carpet_loom', 'pomegranate_tree', 'hot_spring', 'beehive_apiary'],
-  5: ['watchtower', 'bridge', 'shepherd_flock', 'eagle_nest'],
-  6: ['tandoor_bread', 'samovar', 'pomegranate_tree', 'beehive_apiary'],
-  7: ['lezginka_drum', 'carpet_loom', 'lantern_gazebo', 'sundial_clock'],
-  8: ['mountain_horse', 'bridge', 'lantern_gazebo', 'campfire'],
-  9: ['tandoor_bread', 'carpet_loom', 'cradle_hearth', 'mountain_horse'],
-  10: ['hot_spring', 'pomegranate_tree', 'lezginka_drum', 'cradle_hearth'],
-  11: ['eagle_nest', 'beehive_apiary', 'shepherd_flock', 'mountain_horse'],
+  2: ['cradle_hearth', 'carpet_loom', 'stone_saklya_house', 'pottery_wheel'],
+  3: ['sundial_clock', 'watermill', 'abacus_scroll_desk', 'four_seasons_tree'],
+  4: ['pomegranate_tree', 'wool_dye_cauldrons', 'spice_fruit_bazaar', 'crystal_geode_rock'],
+  5: ['village_gate', 'mountain_spring_fountain', 'ancient_fortress_wall', 'alpine_waterfall_lake'],
+  6: ['tandoor_bread', 'afar_feast_table', 'copper_ewers_hearth', 'lantern_gazebo'],
+  7: ['lezginka_drum', 'zurna_kamancheh_stage', 'ancient_manuscript_lectern', 'carved_stone_petroglyphs'],
+  8: ['mountain_horse', 'caravan_pack_mule', 'wooden_ferry_boat', 'snowy_pass_cairn'],
+  9: ['blacksmith_anvil_forge', 'silversmith_kubachi_bench', 'woodcarver_workshop', 'haystack_scythe_meadow'],
+  10: ['hot_spring', 'herbal_apothecary_garden', 'honey_tea_veranda', 'mineral_salt_cave'],
+  11: ['eagle_nest', 'beehive_apiary', 'shepherd_flock', 'dagestan_tur_cliff'],
 };
 
 /**

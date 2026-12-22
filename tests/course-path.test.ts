@@ -129,7 +129,7 @@ describe('course path layout geometry and milestones', () => {
     }
   });
 
-  it('assigns 4 thematic 3D dioramas to each of Units 1..11 using all 16 verified WebP diorama assets', () => {
+  it('assigns 4 unique thematic 3D dioramas to each of Units 1..11 with zero repetition across all 44 WebP diorama assets', () => {
     const eightLessonItems = buildCoursePathItems([
       ...makeLessons(7, 2),
       { slug: 'u1-l8-unit-exam', is_completed: false },
@@ -162,6 +162,6 @@ describe('course path layout geometry and milestones', () => {
       }
     }
 
-    expect(seenKinds.size).toBe(16);
+    expect(seenKinds.size).toBe(44);
   });
 });
