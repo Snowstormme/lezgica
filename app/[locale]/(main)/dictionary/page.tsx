@@ -6,11 +6,17 @@ import { DictionaryExplorer } from '@/features/dictionary/components/dictionary-
 import { buildPageMetadata, getAbsoluteUrl } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
-  title: 'Лезгинско-русский словарь',
+  title: 'Лезгинско-русский словарь и алфавит — 2 317 слов',
   description:
-    'Лезгинско-русский и русско-лезгинский словарь с поиском, транскрипцией, грамматическими пометами и примерами предложений.',
+    'Лезгинско-русский и русско-лезгинский словарь Lezgica на 2 317 проверенных слов, 45-буквенный алфавит, транскрипция, грамматика и примеры предложений.',
   path: '/dictionary',
-  noIndex: true,
+  keywords: [
+    'лезгинско-русский словарь',
+    'лезгинский словарь онлайн',
+    'лезгинский алфавит',
+    'перевод лезгинских слов',
+    'Lezgica',
+  ],
 });
 
 export default async function DictionaryScreenPage() {

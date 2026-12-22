@@ -10,23 +10,23 @@ describe('Google indexing & SEO configuration', () => {
 
     expect(result.sitemap).toBe(`${getSiteUrl()}/sitemap.xml`);
     expect(rules?.allow).toEqual(
-      expect.arrayContaining(['/', '/learn', '/translate'])
+      expect.arrayContaining(['/', '/learn', '/dictionary', '/translate'])
     );
     expect(rules?.disallow).toEqual(
-      expect.arrayContaining(['/api/', '/dictionary', '/review', '/lesson/', '/profile', '/login'])
+      expect.arrayContaining(['/api/', '/review', '/lesson/', '/profile', '/login'])
     );
   });
 
-  it('includes only the 3 public indexable pages in sitemap.xml with valid priorities', () => {
+  it('includes the 4 public indexable pages in sitemap.xml with valid priorities', () => {
     const entries = sitemap();
     const urls = entries.map((entry) => entry.url);
 
     expect(urls).toEqual([
       getAbsoluteUrl('/'),
       getAbsoluteUrl('/learn'),
+      getAbsoluteUrl('/dictionary'),
       getAbsoluteUrl('/translate'),
     ]);
-    expect(urls).not.toContain(getAbsoluteUrl('/dictionary'));
     expect(urls).not.toContain(getAbsoluteUrl('/review'));
     expect(urls).not.toContain(getAbsoluteUrl('/profile'));
     expect(urls).not.toContain(getAbsoluteUrl('/login'));

@@ -1,6 +1,6 @@
 import { Link } from '@/lib/i18n/routing';
 import { ThemeToggleButton } from '@/components/theme/theme-provider';
-import { buildPageMetadata, getSiteUrl } from '@/lib/seo';
+import { buildPageMetadata, getAbsoluteUrl, getSiteUrl } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
   title: 'Lezgica — Экосистема лезгинского языка',
@@ -23,10 +23,20 @@ export default function StartScreenPage() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Lezgica',
+    alternateName: ['Лезгика', 'Lezgi Learn'],
     url: siteUrl,
     inLanguage: 'ru',
     description:
       'Единая платформа лезгинского языка: курс, словарь на 2 317 слов, алфавит, повторение слов, переводчик и репетитор.',
+    publisher: {
+      '@type': 'Organization',
+      name: 'Lezgica',
+      url: siteUrl,
+      logo: {
+        '@type': 'ImageObject',
+        url: getAbsoluteUrl('/icon-512.png?v=3'),
+      },
+    },
   };
 
   return (

@@ -7,6 +7,7 @@ const KEY = '9c4e7f2a8b1d4e6093a5c7d2f1e8b406';
 const URL_LIST = [
   `${SITE_URL}/`,
   `${SITE_URL}/learn`,
+  `${SITE_URL}/dictionary`,
   `${SITE_URL}/translate`,
 ];
 
