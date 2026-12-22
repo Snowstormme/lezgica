@@ -1,7 +1,7 @@
 {
-  "evaluatedAt": "2026-12-21T20:57:11.699Z",
+  "evaluatedAt": "2026-12-22T12:59:15.226Z",
   "modelVersion": "lezgi-mt-db-1.0",
-  "modelTrainedAt": "2026-12-21",
+  "modelTrainedAt": "2026-12-22",
   "evaluationProtocol": {
     "bleu4": "Case- & punctuation-sensitive corpus BLEU-4 (`tokenizeEvalSurface`) with SacreBLEU exp-equivalent smoothing strictly over observed n-gram orders (never fabricates 1.0 precision when total[n]===0).",
     "chrfPlusPlus": "Case- & punctuation-sensitive Popovic (2017) chrF++ (char 1..6 whitespace=True + word 1..2, beta=2; SacreBLEU `--chrf-word-order 2 --chrf-whitespace` equivalent).",
@@ -10,10 +10,10 @@
   },
   "inSampleWarning": "model.stats.top1Accuracy (94.7%) in the original artifact was computed on the training index itself (in-sample memorization). Use the independent held-out metrics below for true generalization quality.",
   "inSampleArtifactStats": {
-    "top1AccuracyInSample": 84.7,
-    "top3AccuracyInSample": 93.3,
-    "totalPairs": 7002,
-    "dictionaryWords": 2286
+    "top1AccuracyInSample": 83.7,
+    "top3AccuracyInSample": 93,
+    "totalPairs": 7135,
+    "dictionaryWords": 2317
   },
   "leakageAudit": {
     "independentRuToLez": {
@@ -34,11 +34,11 @@
   "documentGroupedHeldOutRetrieval": {
     "splitStrategy": "Train = dictionary + examples + phrasebook; Dev & Test = unseen multi-word lesson sentences strictly disjoint on exact AND bidirectional RU/LEZ near-duplicates (Jaccard < 0.85), evaluated against full (Train + Eval) gallery with production 56-dim architecture.",
     "dev": {
-      "trainSize": 3515,
+      "trainSize": 3608,
       "evalSize": 85,
-      "gallerySize": 3600,
-      "recallAt1Pct": 77.6,
-      "recallAt3Pct": 88.2,
+      "gallerySize": 3693,
+      "recallAt1Pct": 81.2,
+      "recallAt3Pct": 87.1,
       "leakage": {
         "exactSourceMatches": 0,
         "exactTargetMatches": 0,
@@ -48,10 +48,10 @@
       }
     },
     "test": {
-      "trainSize": 3515,
+      "trainSize": 3608,
       "evalSize": 86,
-      "gallerySize": 3601,
-      "recallAt1Pct": 80.2,
+      "gallerySize": 3694,
+      "recallAt1Pct": 79.1,
       "recallAt3Pct": 90.7,
       "leakage": {
         "exactSourceMatches": 0,
@@ -70,14 +70,14 @@
         "direction": "ru_to_lez",
         "sampleCount": 100,
         "supportedByModel": true,
-        "bleu4": 77.24,
-        "chrfPlusPlus": 91.22,
-        "exactMatchPct": 83,
-        "tokenF1": 91.83,
-        "oovTokenRatePct": 2.47,
-        "meanConfidence": 80.7,
+        "bleu4": 78.16,
+        "chrfPlusPlus": 91.66,
+        "exactMatchPct": 84,
+        "tokenF1": 92.5,
+        "oovTokenRatePct": 2.19,
+        "meanConfidence": 81.3,
         "meanConfidenceExact": 84.5,
-        "meanConfidenceNonExact": 62.4
+        "meanConfidenceNonExact": 64.6
       },
       {
         "direction": "lez_to_ru",
@@ -182,13 +182,6 @@
         "confidence": 27
       },
       {
-        "id": "ru-lez-021",
-        "source": "Пять волков",
-        "reference": "Вад жанавур",
-        "hypothesis": "Вад [волков]",
-        "confidence": 27
-      },
-      {
         "id": "ru-lez-029",
         "source": "Они хотят сладкий мёд",
         "reference": "Абуруз ширин вирт кӀанзава",
@@ -229,6 +222,13 @@
         "reference": "За цуру нар незвач",
         "hypothesis": "За [кислый] [гранат] незвач",
         "confidence": 26
+      },
+      {
+        "id": "ru-lez-055",
+        "source": "Вы едите сладкий виноград",
+        "reference": "Куьне ширин ципицӀ незва",
+        "hypothesis": "Куьне верцӀи [виноград] незва",
+        "confidence": 48
       }
     ],
     "lezToRuErrorsSample": [

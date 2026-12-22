@@ -799,7 +799,7 @@
     "translation_ru": "позади, назад",
     "transcription_ru": "кьулу́хъ",
     "part_of_speech": "adverb",
-    "grammar_notes_ru": "Указывает на расположение или движение сзади.",
+    "grammar_notes_ru": "Синонимы: гуьгъуьна, кьулухъай. Указывает на расположение или движение сзади.",
     "audio_status": "draft",
     "status": "published",
     "verified": true,
@@ -1514,5 +1514,480 @@
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
     "transcription_ru": "я́хдиз"
+  },
+  {
+    "slug": "v6-gf-adv-001",
+    "lemma_lez": "чинеба",
+    "translation_ru": "тайно, скрытно",
+    "transcription_ru": "чинеба́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Втайне от других, незаметно.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-001-ex-1",
+        "sentence_lez": "Ада и гаф чинеба лагьана.",
+        "translation_ru": "Он сказал это слово тайком.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-002",
+    "lemma_lez": "бада",
+    "translation_ru": "напрасно, зря",
+    "transcription_ru": "бада́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: гьавайда, нагьакь. Без пользы, попусту, впустую.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-002-ex-1",
+        "sentence_lez": "Вахт бада ракъурмир.",
+        "translation_ru": "Не трать время понапрасну.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-003",
+    "lemma_lez": "иллаки",
+    "translation_ru": "особенно, в особенности",
+    "transcription_ru": "иллаки́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Выделяет предмет или обстоятельство среди остальных.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-003-ex-1",
+        "sentence_lez": "Дагълара гатфариз, иллаки майдиз, гзаф иер я.",
+        "translation_ru": "В горах весной, особенно в мае, очень красиво.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-004",
+    "lemma_lez": "масакӀа",
+    "translation_ru": "иначе, по-другому",
+    "transcription_ru": "масакӀа́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Иным способом, не так, как прежде.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-004-ex-1",
+        "sentence_lez": "И кӀвалах масакӀа авуна кӀанда.",
+        "translation_ru": "Эту работу нужно сделать иначе.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-005",
+    "lemma_lez": "винел",
+    "translation_ru": "наверху, сверху, на",
+    "transcription_ru": "вине́л",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Указывает на расположение на верхней поверхности чего-либо.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-005-ex-1",
+        "sentence_lez": "Ктаб столдин винел ала.",
+        "translation_ru": "Книга лежит на столе.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-006",
+    "lemma_lez": "къене",
+    "translation_ru": "внутри, в течение",
+    "transcription_ru": "къене́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Указывает на нахождение внутри предмета или промежутка времени.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-006-ex-1",
+        "sentence_lez": "КӀвалин къене чими ва секин я.",
+        "translation_ru": "Внутри дома тепло и тихо.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-007",
+    "lemma_lez": "винелай",
+    "translation_ru": "сверху, снаружи",
+    "transcription_ru": "винела́й",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "С верхней или наружной стороны.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-007-ex-1",
+        "sentence_lez": "Винелай агъуз къайи яд авахьзава.",
+        "translation_ru": "Сверху вниз течёт холодная вода.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-008",
+    "lemma_lez": "бажагьат",
+    "translation_ru": "вряд ли, едва ли",
+    "transcription_ru": "бажагьа́т",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: шаклу я. Выражает сомнение в возможности осуществления действия.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-008-ex-1",
+        "sentence_lez": "Къе марф къвада лагьана бажагьат я.",
+        "translation_ru": "Вряд ли сегодня пойдёт дождь.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-009",
+    "lemma_lez": "артух",
+    "translation_ru": "больше, слишком, излишне",
+    "transcription_ru": "арту́х",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: гзаф. Указывает на превышение меры или сравнительное превосходство.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-009-ex-1",
+        "sentence_lez": "Вун артух рахамир, кӀвалах ая.",
+        "translation_ru": "Не говори лишнего — делай дело.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-010",
+    "lemma_lez": "кӀаник",
+    "translation_ru": "под, снизу",
+    "transcription_ru": "кӀани́к",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Указывает на расположение под предметом (с местными падежами).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-010-ex-1",
+        "sentence_lez": "Тарцин кӀаник серин хъен ава.",
+        "translation_ru": "Под деревом прохладная тень.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-011",
+    "lemma_lez": "гуьгъуьна",
+    "translation_ru": "позади, следом",
+    "transcription_ru": "гуьгъуьна́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: кьулухъ, кьулухъай. Указывает на следование или нахождение сзади кого-либо.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-011-ex-1",
+        "sentence_lez": "КицӀ иесидин гуьгъуьна аваз физва.",
+        "translation_ru": "Собака идёт следом за хозяином.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-012",
+    "lemma_lez": "кьведра",
+    "translation_ru": "дважды, два раза",
+    "transcription_ru": "кьведра́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Наречие кратности: в два приёма или два раза.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-012-ex-1",
+        "sentence_lez": "Зун аниз кьведра фена.",
+        "translation_ru": "Я ходил туда дважды.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-013",
+    "lemma_lez": "пудра",
+    "translation_ru": "трижды, три раза",
+    "transcription_ru": "пудра́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Наречие кратности: три раза подряд или в три приёма.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-013-ex-1",
+        "sentence_lez": "Пудра пуд — кӀуьд жеда.",
+        "translation_ru": "Трижды три — будет девять.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-014",
+    "lemma_lez": "мукьвал",
+    "translation_ru": "близко, поблизости",
+    "transcription_ru": "мукьва́л",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "На небольшом расстоянии или в скором времени.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-014-ex-1",
+        "sentence_lez": "ВацӀ чи хуьруьв мукьвал гва.",
+        "translation_ru": "Река находится близко к нашему селу.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-015",
+    "lemma_lez": "тӀимил",
+    "translation_ru": "мало, немного",
+    "transcription_ru": "тӀими́л",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "В небольшом количестве или в малой степени.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-015-ex-1",
+        "sentence_lez": "Са тӀимил ял ягъин.",
+        "translation_ru": "Давай немного отдохнём.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-syn-001",
+    "lemma_lez": "гьавайда",
+    "translation_ru": "напрасно, зря, даром",
+    "transcription_ru": "гьавайда́",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: бада, нагьакь. Попусту, без пользы или впустую.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-syn-001-ex-1",
+        "sentence_lez": "Гьавайда зегьмет чӀугумир.",
+        "translation_ru": "Не трудись напрасно.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-syn-002",
+    "lemma_lez": "нагьакь",
+    "translation_ru": "напрасно, зря",
+    "transcription_ru": "нагьа́кь",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: бада, гьавайда. Понапрасну, без причины, зря.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-syn-002-ex-1",
+        "sentence_lez": "Нагьакь хъел къвемир.",
+        "translation_ru": "Не сердись напрасно.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-syn-003",
+    "lemma_lez": "шаклу я",
+    "translation_ru": "вряд ли, сомнительно",
+    "transcription_ru": "шаклу́ я",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: бажагьат. Выражает сомнение в осуществлении действия («вряд ли, сомнительно»).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-syn-003-ex-1",
+        "sentence_lez": "Ам къе хтун шаклу я.",
+        "translation_ru": "Вряд ли он сегодня вернётся.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-adv-syn-004",
+    "lemma_lez": "кьулухъай",
+    "translation_ru": "позади, сзади, вслед",
+    "transcription_ru": "кьулухъа́й",
+    "part_of_speech": "adverb",
+    "grammar_notes_ru": "Синонимы: кьулухъ, гуьгъуьна. С задней стороны, позади или вслед за кем-либо.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-adv-syn-004-ex-1",
+        "sentence_lez": "Кьулухъай са касдин ван атана.",
+        "translation_ru": "Позади послышался чей-то голос.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
   }
 ]

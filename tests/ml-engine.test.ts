@@ -11,9 +11,9 @@ import {
 import { buildTutorGroundingContext } from '@/features/ai/tutor-llm';
 
 describe('Database-trained Lezgi ML translation model', () => {
-  it('loads trained weights exclusively derived from the 2286-word database corpus', () => {
+  it('loads trained weights exclusively derived from the 2317-word database corpus', () => {
     const meta = getMlModelMetadata();
-    expect(meta.stats.dictionaryWords).toBe(2286);
+    expect(meta.stats.dictionaryWords).toBe(2317);
     expect(meta.stats.totalPairs).toBeGreaterThan(4000);
     expect(meta.stats.top1Accuracy).toBeGreaterThanOrEqual(80);
 

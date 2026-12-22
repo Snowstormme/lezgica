@@ -196,5 +196,305 @@
         "status": "published"
       }
     ]
+  },
+  {
+    "slug": "v6-gf-part-001",
+    "lemma_lez": "паталай",
+    "translation_ru": "вместо, за",
+    "transcription_ru": "патала́й",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Послелог замещения или выступления от чьего-либо имени.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-001-ex-1",
+        "sentence_lez": "Зи паталай ам фена.",
+        "translation_ru": "Вместо меня пошёл он.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-002",
+    "lemma_lez": "патал",
+    "translation_ru": "для, ради",
+    "transcription_ru": "пата́л",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Послелог цели и предназначения действия.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-002-ex-1",
+        "sentence_lez": "И совгъат ваз патал я.",
+        "translation_ru": "Этот подарок предназначен для тебя.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-003",
+    "lemma_lez": "бажит",
+    "translation_ru": "неужели",
+    "transcription_ru": "бажи́т",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: гьагь. Вопросительное слово, выражающее удивление или недоверие.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-003-ex-1",
+        "sentence_lez": "Бажит ам гьеле хтанвачни?",
+        "translation_ru": "Неужели он ещё не вернулся?",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-004",
+    "lemma_lez": "амма",
+    "translation_ru": "но, однако",
+    "transcription_ru": "амма́",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Противительный союз, соединяющий сопоставляемые предложения.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-004-ex-1",
+        "sentence_lez": "Йиф къайи тир, амма югъ чими хьана.",
+        "translation_ru": "Ночь была холодной, но день выдался тёплым.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-005",
+    "lemma_lez": "эгер",
+    "translation_ru": "если",
+    "transcription_ru": "эге́р",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: нагагь. Условный союз в сложноподчинённом предложении.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-005-ex-1",
+        "sentence_lez": "Эгер вахт хьайитӀа, чун пака хуьруьз фида.",
+        "translation_ru": "Если будет время, завтра мы поедем в село.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-006",
+    "lemma_lez": "яни",
+    "translation_ru": "то есть, а именно",
+    "transcription_ru": "яни́",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Пояснительный союз, раскрывающий смысл сказанного.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-006-ex-1",
+        "sentence_lez": "Шаз, яни алатай йисуз, жив пара къвана.",
+        "translation_ru": "В прошлом году, то есть в минувшем году, выпало много снега.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-007",
+    "lemma_lez": "бес",
+    "translation_ru": "разве, а как же",
+    "transcription_ru": "бес",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: кьван, жал, мегер. Вопросительно-усилительная частица в живой речи.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-007-ex-1",
+        "sentence_lez": "Бес вуна и ктаб кӀелначни?",
+        "translation_ru": "Разве ты не читал эту книгу?",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-008",
+    "lemma_lez": "кьван",
+    "translation_ru": "разве, столько, до, оказывается",
+    "transcription_ru": "кьван",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: бес, жал, мегер. Вопросительная и модальная частица («разве, оказывается»), а также послелог меры и предела.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-008-ex-1",
+        "sentence_lez": "Ам накь кӀвале авай кьван.",
+        "translation_ru": "Оказывается, он вчера был дома.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-syn-001",
+    "lemma_lez": "жал",
+    "translation_ru": "разве, ли, неужели",
+    "transcription_ru": "жал",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: бес, кьван, мегер. Вопросительная частица сомнения или раздумья («разве, интересно ли»).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-syn-001-ex-1",
+        "sentence_lez": "Ам хтана жал?",
+        "translation_ru": "Разве он уже вернулся?",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-syn-002",
+    "lemma_lez": "мегер",
+    "translation_ru": "разве, неужели",
+    "transcription_ru": "меге́р",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: бес, кьван, жал. Вопросительная частица удивления («разве»).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-syn-002-ex-1",
+        "sentence_lez": "Мегер ваз и кар чизвачни?",
+        "translation_ru": "Разве ты не знаешь этого?",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-syn-003",
+    "lemma_lez": "гьагь",
+    "translation_ru": "неужели, разве",
+    "transcription_ru": "гьагь",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: бажит. Вопросительная частица удивления («неужели?, разве?»).",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-syn-003-ex-1",
+        "sentence_lez": "Вун фидач — гьагь?",
+        "translation_ru": "Неужели ты не пойдёшь?",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
+  },
+  {
+    "slug": "v6-gf-part-syn-004",
+    "lemma_lez": "нагагь",
+    "translation_ru": "если, в случае если",
+    "transcription_ru": "нага́гь",
+    "part_of_speech": "particle",
+    "grammar_notes_ru": "Синонимы: эгер. Условный союз в сложноподчинённом предложении.",
+    "audio_status": "draft",
+    "status": "published",
+    "verified": true,
+    "examples": [
+      {
+        "slug": "v6-gf-part-syn-004-ex-1",
+        "sentence_lez": "Нагагь марф къвайитӀа, чун кӀвале амукьда.",
+        "translation_ru": "Если пойдёт дождь, мы останемся дома.",
+        "status": "published"
+      }
+    ],
+    "sourceId": "talibov-gadzhiev-1966",
+    "sourceReference": "Талибов Б. Б., Гаджиев М. М. Лезгинско-русский словарь (1966)",
+    "license": "dictionary-reference",
+    "dialectId": "kyurin_literary",
+    "validationStatus": "verified_by_native_speaker",
+    "reviewerReference": "owner-review-2026-12-22"
   }
 ]

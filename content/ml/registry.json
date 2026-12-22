@@ -15,13 +15,13 @@
       "commercialAllowed": false,
       "datasetVersion": "lezgica-corpus-v0.5",
       "lexicalBreakdown": {
-        "publishedEntriesTotal": 2286,
-        "coreLexicalWordsAndPhrases": 1283,
+        "publishedEntriesTotal": 2317,
+        "coreLexicalWordsAndPhrases": 1314,
         "numerals1To1000": 1003,
-        "aiDictionaryAwaitingReview": 293,
-        "usageExamples": 1174,
+        "aiDictionaryAwaitingReview": 270,
+        "usageExamples": 1205,
         "phrasebookPhrases": 119,
-        "parallelTrainingPairs": 7002
+        "parallelTrainingPairs": 7135
       },
       "metricsSnapshot": {
         "inSampleIndexTop1Pct": 84.5,
