@@ -24,7 +24,8 @@
         "validationStatus": "supported_by_corpus"
       }
     ],
-    "transcription_ru": "рикӏ"
+    "transcription_ru": "рикӏ",
+    "image_path": "/images/body/body-rik.jpg"
   },
   {
     "slug": "qil",
@@ -51,7 +52,8 @@
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
       }
-    ]
+    ],
+    "image_path": "/images/body/body-qil.jpg"
   },
   {
     "slug": "vil",
@@ -78,7 +80,8 @@
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
       }
-    ]
+    ],
+    "image_path": "/images/body/body-vil.jpg"
   },
   {
     "slug": "ghil",
@@ -105,7 +108,8 @@
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
       }
-    ]
+    ],
+    "image_path": "/images/body/body-ghil.jpg"
   },
   {
     "slug": "kvach",
@@ -132,7 +136,8 @@
         "license": "dictionary-reference",
         "validationStatus": "supported_by_corpus"
       }
-    ]
+    ],
+    "image_path": "/images/body/body-kvach.jpg"
   },
   {
     "slug": "yab",
@@ -153,7 +158,8 @@
         "validationStatus": "supported_by_corpus"
       }
     ],
-    "transcription_ru": "яб"
+    "transcription_ru": "яб",
+    "image_path": "/images/body/body-yab.jpg"
   },
   {
     "slug": "dict-v4-0297",
@@ -189,7 +195,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "мез"
+    "transcription_ru": "мез",
+    "image_path": "/images/body/body-dict-v4-0297.jpg"
   },
   {
     "slug": "dict-v4-0309",
@@ -216,7 +223,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "муску́л"
+    "transcription_ru": "муску́л",
+    "image_path": "/images/body/body-dict-v4-0309.jpg"
   },
   {
     "slug": "dict-v4-0353",
@@ -252,7 +260,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-14",
-    "transcription_ru": "сив"
+    "transcription_ru": "сив",
+    "image_path": "/images/body/body-dict-v4-0353.jpg"
   },
   {
     "slug": "dict-v4-0094",
@@ -276,7 +285,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "гарда́н"
+    "transcription_ru": "гарда́н",
+    "image_path": "/images/body/body-dict-v4-0094.jpg"
   },
   {
     "slug": "dict-v4-0145",
@@ -312,7 +322,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "гьекь"
+    "transcription_ru": "гьекь",
+    "image_path": "/images/body/body-dict-v4-0145.jpg"
   },
   {
     "slug": "dict-v4-0156",
@@ -348,7 +359,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "далу́"
+    "transcription_ru": "далу́",
+    "image_path": "/images/body/body-dict-v4-0156.jpg"
   },
   {
     "slug": "dict-v4-0186",
@@ -381,7 +393,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "жалгъа́"
+    "transcription_ru": "жалгъа́",
+    "image_path": "/images/body/body-dict-v4-0186.jpg"
   },
   {
     "slug": "dict-v4-0215",
@@ -417,7 +430,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "иви́"
+    "transcription_ru": "иви́",
+    "image_path": "/images/body/body-dict-v4-0215.jpg"
   },
   {
     "slug": "dict-v4-0242",
@@ -453,7 +467,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "келле́"
+    "transcription_ru": "келле́",
+    "image_path": "/images/body/body-dict-v4-0242.jpg"
   },
   {
     "slug": "dict-v4-0350",
@@ -477,7 +492,8 @@
     "license": "CC-BY-SA-4.0",
     "validationStatus": "verified_by_native_speaker",
     "reviewerReference": "owner-review-2026-12-15",
-    "transcription_ru": "свах"
+    "transcription_ru": "свах",
+    "image_path": "/images/body/body-dict-v4-0350.jpg"
   },
   {
     "slug": "v7-fp-body-001",
@@ -508,7 +524,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-001.jpg"
   },
   {
     "slug": "v7-fp-body-002",
@@ -539,7 +556,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-002.jpg"
   },
   {
     "slug": "v7-fp-body-003",
@@ -582,7 +600,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-003.jpg"
   },
   {
     "slug": "v7-fp-body-004",
@@ -667,7 +686,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-004.jpg"
   },
   {
     "slug": "v7-fp-body-005",
@@ -710,7 +730,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-005.jpg"
   },
   {
     "slug": "v7-fp-body-006",
@@ -741,7 +762,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-006.jpg"
   },
   {
     "slug": "v7-fp-body-007",
@@ -796,7 +818,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-007.jpg"
   },
   {
     "slug": "v7-fp-body-008",
@@ -863,7 +886,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-008.jpg"
   },
   {
     "slug": "v7-fp-body-009",
@@ -924,7 +948,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-009.jpg"
   },
   {
     "slug": "v7-fp-body-010",
@@ -967,7 +992,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-010.jpg"
   },
   {
     "slug": "v7-fp-body-011",
@@ -992,7 +1018,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-011.jpg"
   },
   {
     "slug": "v7-fp-body-012",
@@ -1017,7 +1044,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-012.jpg"
   },
   {
     "slug": "v7-fp-body-013",
@@ -1054,7 +1082,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-013.jpg"
   },
   {
     "slug": "v7-fp-body-014",
@@ -1176,7 +1205,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-018.jpg"
   },
   {
     "slug": "v7-fp-body-019",
@@ -1194,7 +1224,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-019.jpg"
   },
   {
     "slug": "v7-fp-body-020",
@@ -1212,7 +1243,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-020.jpg"
   },
   {
     "slug": "v7-fp-body-021",
@@ -1237,7 +1269,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-021.jpg"
   },
   {
     "slug": "v7-fp-body-022",
@@ -1334,7 +1367,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-026.jpg"
   },
   {
     "slug": "v7-fp-body-027",
@@ -1352,7 +1386,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-027.jpg"
   },
   {
     "slug": "v7-fp-body-028",
@@ -1370,7 +1405,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-028.jpg"
   },
   {
     "slug": "v7-fp-body-029",
@@ -1388,7 +1424,8 @@
     "license": "dictionary-reference",
     "dialectId": "kyurin_literary",
     "validationStatus": "verified_by_native_speaker",
-    "reviewerReference": "owner-professionals-review-2026-12-23"
+    "reviewerReference": "owner-professionals-review-2026-12-23",
+    "image_path": "/images/body/body-v7-fp-body-029.jpg"
   },
   {
     "slug": "v7-fp-body-030",
