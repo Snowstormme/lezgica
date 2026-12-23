@@ -1,6 +1,7 @@
 import batch01RuWiktionary from './batch-01-ruwiktionary.json';
 import batch02VerbsAdverbs from './batch-02-verbs-adverbs.json';
 import batch03ThematicMix from './batch-03-thematic-mix.json';
+import batch04CalendarTime from './batch-04-calendar-time.json';
 import {
   AI_DICTIONARY_THEME_VALUES,
   aiDictionaryBatchFileSchema,
@@ -18,6 +19,7 @@ const RAW_BATCHES: unknown[] = [
   batch01RuWiktionary,
   batch02VerbsAdverbs,
   batch03ThematicMix,
+  batch04CalendarTime,
 ];
 
 let cachedAiEntries: AiDictionaryEntry[] | null = null;

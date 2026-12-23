@@ -1,0 +1,656 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "batch-04-calendar-time",
+  "description": "24 слова по календарю, времени и сторонам света (12 месяцев, единицы времени, рассвет/полночь и 4 стороны света) — ожидают проверки носителями.",
+  "generated_at": "2026-12-23",
+  "entries": [
+    {
+      "id": "v7-cal-001",
+      "lemma_lez": "январь",
+      "translation_ru": "январь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Первый месяц года (литературное название).",
+      "examples": [
+        {
+          "sentence_lez": "Январь варз мекьи я.",
+          "translation_ru": "Январь — холодный месяц."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "январь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [янва́рь]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-002",
+      "lemma_lez": "февраль",
+      "translation_ru": "февраль",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Второй месяц года (литературное название).",
+      "examples": [
+        {
+          "sentence_lez": "Февраль варз куьруь я.",
+          "translation_ru": "Февраль — короткий месяц."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "февраль",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [февра́ль]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-003",
+      "lemma_lez": "март",
+      "translation_ru": "март",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Третий месяц года, начало весны.",
+      "examples": [
+        {
+          "sentence_lez": "Март вацра гатфар алукьзава.",
+          "translation_ru": "В марте наступает весна."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "март",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [март]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-004",
+      "lemma_lez": "апрель",
+      "translation_ru": "апрель",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Четвёртый месяц года, весенний месяц.",
+      "examples": [
+        {
+          "sentence_lez": "Апрель вацра тарар цуьк акъудзава.",
+          "translation_ru": "В апреле деревья цветут."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "апрель",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [апре́ль]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-005",
+      "lemma_lez": "май",
+      "translation_ru": "май",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Пятый месяц года.",
+      "examples": [
+        {
+          "sentence_lez": "Дагълара майдиз гзаф иер я.",
+          "translation_ru": "В горах в мае очень красиво."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "май",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [май]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-006",
+      "lemma_lez": "июнь",
+      "translation_ru": "июнь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Шестой месяц года, начало лета.",
+      "examples": [
+        {
+          "sentence_lez": "Июнь вацра гад алукьда.",
+          "translation_ru": "В июне наступает лето."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "июнь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [ию́нь]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-007",
+      "lemma_lez": "июль",
+      "translation_ru": "июль",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Седьмой месяц года, середина лета.",
+      "examples": [
+        {
+          "sentence_lez": "Июль вацра югъ чими я.",
+          "translation_ru": "В июле день тёплый."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "июль",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [ию́ль]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-008",
+      "lemma_lez": "август",
+      "translation_ru": "август",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Восьмой месяц года.",
+      "examples": [
+        {
+          "sentence_lez": "Август вацра емишар дигмиш жезва.",
+          "translation_ru": "В августе созревают фрукты."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "август",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [а́вгуст]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-009",
+      "lemma_lez": "сентябрь",
+      "translation_ru": "сентябрь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Девятый месяц года, начало осени.",
+      "examples": [
+        {
+          "sentence_lez": "Сентябрь вацра мектебар ахъайда.",
+          "translation_ru": "В сентябре открываются школы."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "сентябрь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [сентя́брь]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-010",
+      "lemma_lez": "октябрь",
+      "translation_ru": "октябрь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Десятый месяц года.",
+      "examples": [
+        {
+          "sentence_lez": "Октябрь вацра марфар къвада.",
+          "translation_ru": "В октябре идут дожди."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "октябрь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [октя́брь]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-011",
+      "lemma_lez": "ноябрь",
+      "translation_ru": "ноябрь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Одиннадцатый месяц года.",
+      "examples": [
+        {
+          "sentence_lez": "Ноябрь вацра гьава мекьи жезва.",
+          "translation_ru": "В ноябре погода становится холодной."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "ноябрь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [ноя́брь]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-012",
+      "lemma_lez": "декабрь",
+      "translation_ru": "декабрь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Двенадцатый месяц года, начало зимы.",
+      "examples": [
+        {
+          "sentence_lez": "Декабрь вацра жив къвазва.",
+          "translation_ru": "В декабре идёт снег."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "декабрь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [дека́брь]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-013",
+      "lemma_lez": "секунд",
+      "translation_ru": "секунда",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Мн. ч.: секундар. Единица измерения времени.",
+      "examples": [
+        {
+          "sentence_lez": "Са секунд акъваз.",
+          "translation_ru": "Подожди одну секунду."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "секунд",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [секу́нд]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-014",
+      "lemma_lez": "декьикьа",
+      "translation_ru": "минута",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "general",
+      "definition_ru": "Мн. ч.: декьикьаяр. Шестьдесят секунд.",
+      "examples": [
+        {
+          "sentence_lez": "Вад декьикьадилай зун хкведа.",
+          "translation_ru": "Через пять минут я вернусь."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "декьикьа",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [декьикьа́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-015",
+      "lemma_lez": "асир",
+      "translation_ru": "век, столетие",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "abstract_society",
+      "definition_ru": "Мн. ч.: асирар. Сто лет, эпоха.",
+      "examples": [
+        {
+          "sentence_lez": "И асирда технологиияр вилик фена.",
+          "translation_ru": "В этом веке технологии шагнули вперёд."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "асир",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [аси́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-016",
+      "lemma_lez": "экуьн кьил",
+      "translation_ru": "рассвет, раннее утро",
+      "alternative_translations_ru": [],
+      "part_of_speech": "phrase",
+      "theme": "nature_animals",
+      "definition_ru": "Время перед восходом солнца.",
+      "examples": [
+        {
+          "sentence_lez": "Экуьн кьиле чун рекье гьатна.",
+          "translation_ru": "На рассвете мы отправились в путь."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "экуьн кьил",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [экуь́н кьил]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-017",
+      "lemma_lez": "йифен юкь",
+      "translation_ru": "полночь",
+      "alternative_translations_ru": [],
+      "part_of_speech": "phrase",
+      "theme": "general",
+      "definition_ru": "Середина ночи, двенадцать часов ночи.",
+      "examples": [
+        {
+          "sentence_lez": "Йифен юкь хьана.",
+          "translation_ru": "Наступила полночь."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "йифен юкь",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [йифе́н юкь]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-018",
+      "lemma_lez": "югъни йиф",
+      "translation_ru": "сутки (день и ночь)",
+      "alternative_translations_ru": [],
+      "part_of_speech": "phrase",
+      "theme": "general",
+      "definition_ru": "Полный суточный цикл — двадцать четыре часа.",
+      "examples": [
+        {
+          "sentence_lez": "Югъни йиф физва.",
+          "translation_ru": "Проходят сутки (день и ночь)."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "югъни йиф",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [югъни́ йиф]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-019",
+      "lemma_lez": "алатай йис",
+      "translation_ru": "прошлый год",
+      "alternative_translations_ru": [],
+      "part_of_speech": "phrase",
+      "theme": "general",
+      "definition_ru": "Предыдущий календарный год.",
+      "examples": [
+        {
+          "sentence_lez": "Алатай йисуз чун гьуьлуьз фенай.",
+          "translation_ru": "В прошлом году мы ездили на море."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "алатай йис",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [алата́й йис]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-020",
+      "lemma_lez": "къведай йис",
+      "translation_ru": "следующий год, будущий год",
+      "alternative_translations_ru": [],
+      "part_of_speech": "phrase",
+      "theme": "general",
+      "definition_ru": "Предстоящий календарный год.",
+      "examples": [
+        {
+          "sentence_lez": "Къведай йисуз цӀийи кӀвал эцигда.",
+          "translation_ru": "В следующем году построим новый дом."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "къведай йис",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [къведа́й йис]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-021",
+      "lemma_lez": "кефер",
+      "translation_ru": "север",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Одна из четырёх сторон света; также: кефер пад.",
+      "examples": [
+        {
+          "sentence_lez": "Кефер патай мекьи гар акъатна.",
+          "translation_ru": "С севера подул холодный ветер."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кефер",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [кефе́р]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-022",
+      "lemma_lez": "кьибле",
+      "translation_ru": "юг",
+      "alternative_translations_ru": [],
+      "part_of_speech": "noun",
+      "theme": "nature_animals",
+      "definition_ru": "Одна из четырёх сторон света; также: кьибле пад.",
+      "examples": [
+        {
+          "sentence_lez": "Кьибле пата чими я.",
+          "translation_ru": "На юге тепло."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "кьибле",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [кьибле́]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-023",
+      "lemma_lez": "ракъэкъечӀдай пад",
+      "translation_ru": "восток",
+      "alternative_translations_ru": [],
+      "part_of_speech": "phrase",
+      "theme": "nature_animals",
+      "definition_ru": "Сторона света, где восходит солнце (буквально: сторона восхода солнца).",
+      "examples": [
+        {
+          "sentence_lez": "Рагъ ракъэкъечӀдай патай экъечӀда.",
+          "translation_ru": "Солнце встаёт на востоке."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "ракъэкъечӀдай пад",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [ракъэкъечӀда́й пад]"
+      },
+      "review_status": "awaiting_review"
+    },
+    {
+      "id": "v7-cal-024",
+      "lemma_lez": "ракъакӀидай пад",
+      "translation_ru": "запад",
+      "alternative_translations_ru": [],
+      "part_of_speech": "phrase",
+      "theme": "nature_animals",
+      "definition_ru": "Сторона света, где заходит солнце (буквально: сторона захода солнца).",
+      "examples": [
+        {
+          "sentence_lez": "Рагъ ракъакӀидай пата акӀида.",
+          "translation_ru": "Солнце садится на западе."
+        }
+      ],
+      "synonyms": [],
+      "dialect": "кюринский (литературный)",
+      "original_spelling": "ракъакӀидай пад",
+      "source": {
+        "name": "Лезгинско-русский словарь (Б. Б. Талибов, М. М. Гаджиев, 1966)",
+        "id": "talibov-gadzhiev-1966",
+        "url": "https://github.com/LekiTech/data-sources/blob/main/Lezgi/lezgi_rus_dict_talibov_hajiyev.json",
+        "license": "dictionary-reference",
+        "retrieved_at": "2026-12-23",
+        "notes": "Транскрипция: [ракъакӀида́й пад]"
+      },
+      "review_status": "awaiting_review"
+    }
+  ]
+}
