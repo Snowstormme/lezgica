@@ -1,0 +1,219 @@
+{
+  "slug": "u13-l7-connectors-clauses",
+  "unit_slug": "unit-13-adverbs-speech",
+  "order_index": 7,
+  "title_ru": "Связки: если, но, для, как будто",
+  "grammar_tip_ru": "Для построения сложных предложений запомните «эгер» (если), «амма» (но, однако), «патал» (для, ради) и сравнения с «хьиз» (как, словно).",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u13-l7-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "v6-gf-part-005",
+      "prompt_ru": "Как по-лезгински «если»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Если, но и неужели",
+        "teach_note_ru": "«Эгер» ставится в начале условного предложения, «амма» соединяет противопоставление, а «бажит» передаёт удивление («неужели»).",
+        "teach_words": [
+          {
+            "lez": "эгер",
+            "ru": "если",
+            "transcription_ru": "эге́р",
+            "example_lez": "Эгер вахт хьайитӀа, чун пака хуьруьз фида.",
+            "example_ru": "Если будет время, завтра мы поедем в село."
+          },
+          {
+            "lez": "амма",
+            "ru": "но, однако",
+            "transcription_ru": "амма́",
+            "example_lez": "Йиф къайи тир, амма югъ чими хьана.",
+            "example_ru": "Ночь была холодной, но день выдался тёплым."
+          },
+          {
+            "lez": "бажит",
+            "ru": "неужели",
+            "transcription_ru": "бажи́т",
+            "example_lez": "Бажит ам гьеле хтанвачни?",
+            "example_ru": "Неужели он ещё не вернулся?"
+          }
+        ],
+        "question": "если",
+        "options": [
+          "эгер",
+          "амма",
+          "патал",
+          "бажит"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l7-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "эгер",
+            "right": "если"
+          },
+          {
+            "left": "амма",
+            "right": "но, однако"
+          },
+          {
+            "left": "бажит",
+            "right": "неужели"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u13-l7-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "v6-gf-part-004",
+      "prompt_ru": "Что означает по-лезгински «амма»?",
+      "status": "published",
+      "payload": {
+        "question": "амма",
+        "options": [
+          "но, однако",
+          "если",
+          "как",
+          "вместо"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l7-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "v6-gf-part-002",
+      "prompt_ru": "Как по-лезгински «для, ради»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Для, вместо и сравнения",
+        "teach_note_ru": "«Патал» — для/ради, «паталай» — вместо/за, «хьиз» — как/словно, «тӀимил» — мало, немного.",
+        "teach_words": [
+          {
+            "lez": "патал",
+            "ru": "для, ради",
+            "transcription_ru": "пата́л",
+            "example_lez": "И совгъат ваз патал я.",
+            "example_ru": "Этот подарок предназначен для тебя."
+          },
+          {
+            "lez": "паталай",
+            "ru": "вместо, за",
+            "transcription_ru": "патала́й",
+            "example_lez": "Зи паталай ам фена.",
+            "example_ru": "Вместо меня пошёл он."
+          },
+          {
+            "lez": "хьиз",
+            "ru": "как, словно",
+            "transcription_ru": "хьи́з",
+            "example_lez": "Ам билбил хьиз рахазва.",
+            "example_ru": "Он говорит, как соловей."
+          },
+          {
+            "lez": "тӀимил",
+            "ru": "мало, немного",
+            "transcription_ru": "тӀими́л",
+            "example_lez": "Са тӀимил ял ягъин.",
+            "example_ru": "Давай немного отдохнём."
+          }
+        ],
+        "question": "для, ради",
+        "options": [
+          "патал",
+          "паталай",
+          "хьиз",
+          "амма"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l7-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "патал",
+            "right": "для, ради"
+          },
+          {
+            "left": "паталай",
+            "right": "вместо, за"
+          },
+          {
+            "left": "хьиз",
+            "right": "как, словно"
+          },
+          {
+            "left": "тӀимил",
+            "right": "мало, немного"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u13-l7-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "v6-gf-part-001",
+      "prompt_ru": "Что означает по-лезгински «паталай»?",
+      "status": "published",
+      "payload": {
+        "question": "паталай",
+        "options": [
+          "вместо, за",
+          "для",
+          "если",
+          "неужели"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l7-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "v6-gf-part-002",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Этот подарок для тебя",
+        "word_hints": {
+          "Этот": "И",
+          "подарок": "совгъат",
+          "тебя": "ваз",
+          "для": "патал",
+          "есть": "я"
+        },
+        "word_bank": [
+          "И",
+          "совгъат",
+          "ваз",
+          "патал",
+          "я",
+          "паталай"
+        ],
+        "accepted_answers": [
+          "И совгъат ваз патал я",
+          "И совгъат ваз патал я."
+        ]
+      }
+    }
+  ]
+}

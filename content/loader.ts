@@ -25,6 +25,8 @@ import unit08Json from './courses/ru-lez/unit-08-motion/unit.json';
 import unit09Json from './courses/ru-lez/unit-09-ergative/unit.json';
 import unit10Json from './courses/ru-lez/unit-10-wellbeing/unit.json';
 import unit11Json from './courses/ru-lez/unit-11-animals/unit.json';
+import unit12Json from './courses/ru-lez/unit-12-body/unit.json';
+import unit13Json from './courses/ru-lez/unit-13-adverbs-speech/unit.json';
 
 import u01l01Json from './courses/ru-lez/unit-01-greetings/lessons/01-hello.json';
 import u01l02Json from './courses/ru-lez/unit-01-greetings/lessons/02-time-greetings.json';
@@ -114,6 +116,22 @@ import u11l05Json from './courses/ru-lez/unit-11-animals/lessons/05-river-small-
 import u11l06Json from './courses/ru-lez/unit-11-animals/lessons/06-animals-adjectives.json';
 import u11l07Json from './courses/ru-lez/unit-11-animals/lessons/07-animals-sentences.json';
 import u11l08ExamJson from './courses/ru-lez/unit-11-animals/lessons/08-unit-exam.json';
+import u12l01Json from './courses/ru-lez/unit-12-body/lessons/01-head-face.json';
+import u12l02Json from './courses/ru-lez/unit-12-body/lessons/02-eyes-ears-mouth.json';
+import u12l03Json from './courses/ru-lez/unit-12-body/lessons/03-neck-chest-back.json';
+import u12l04Json from './courses/ru-lez/unit-12-body/lessons/04-arms-hands.json';
+import u12l05Json from './courses/ru-lez/unit-12-body/lessons/05-fingers-nails.json';
+import u12l06Json from './courses/ru-lez/unit-12-body/lessons/06-legs-bones-joints.json';
+import u12l07Json from './courses/ru-lez/unit-12-body/lessons/07-heart-blood-pain.json';
+import u12l08ExamJson from './courses/ru-lez/unit-12-body/lessons/08-unit-exam.json';
+import u13l01Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/01-here-there.json';
+import u13l02Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/02-position-distance.json';
+import u13l03Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/03-time-frequency.json';
+import u13l04Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/04-seasons-daytime.json';
+import u13l05Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/05-questions-manner.json';
+import u13l06Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/06-particles-emphasis.json';
+import u13l07Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/07-connectors-clauses.json';
+import u13l08ExamJson from './courses/ru-lez/unit-13-adverbs-speech/lessons/08-unit-exam.json';
 
 import {
   type ContentBundle,
@@ -159,6 +177,8 @@ const RAW_UNIT_FILES: unknown[] = [
   unit09Json,
   unit10Json,
   unit11Json,
+  unit12Json,
+  unit13Json,
 ];
 
 const RAW_LESSON_FILES: unknown[] = [
@@ -250,6 +270,22 @@ const RAW_LESSON_FILES: unknown[] = [
   u11l06Json,
   u11l07Json,
   u11l08ExamJson,
+  u12l01Json,
+  u12l02Json,
+  u12l03Json,
+  u12l04Json,
+  u12l05Json,
+  u12l06Json,
+  u12l07Json,
+  u12l08ExamJson,
+  u13l01Json,
+  u13l02Json,
+  u13l03Json,
+  u13l04Json,
+  u13l05Json,
+  u13l06Json,
+  u13l07Json,
+  u13l08ExamJson,
 ];
 
 let cachedContentBundle: ContentBundle | null = null;

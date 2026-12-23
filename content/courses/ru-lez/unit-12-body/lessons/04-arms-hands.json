@@ -1,0 +1,210 @@
+{
+  "slug": "u12-l4-arms-hands",
+  "unit_slug": "unit-12-body",
+  "order_index": 4,
+  "title_ru": "Плечи, руки, кисть и кулак",
+  "grammar_tip_ru": "«Гъил» — рука целиком (мн. ч. «гъилер»), «кап» — кисть руки / ладонь, «капан юкь» — центр ладони, а «гъуд» — кулак.",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u12-l4-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "ghil",
+      "prompt_ru": "Как по-лезгински «рука»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Рука, плечо и локоть",
+        "teach_note_ru": "Запомните три опоры руки: «къуьн» (плечо), «кьуьнт» (локоть) и «гъил» (рука).",
+        "teach_words": [
+          {
+            "lez": "гъил",
+            "ru": "рука",
+            "transcription_ru": "гъи́л",
+            "image_path": "/images/body/body-ghil.jpg",
+            "example_lez": "ЭрчӀи гъил.",
+            "example_ru": "Правая рука."
+          },
+          {
+            "lez": "къуьн",
+            "ru": "плечо",
+            "transcription_ru": "къуьн",
+            "image_path": "/images/body/body-v7-fp-body-005.jpg",
+            "example_lez": "Къуьнерихъ кӀурт агалжун.",
+            "example_ru": "Накинуть шубу на плечи."
+          },
+          {
+            "lez": "кьуьнт",
+            "ru": "локоть",
+            "transcription_ru": "кьуьнт",
+            "image_path": "/images/body/body-v7-fp-body-006.jpg",
+            "example_lez": "Хилер кьуьнтехъ кьван къакъажун.",
+            "example_ru": "Засучить рукава до локтей."
+          }
+        ],
+        "question": "рука",
+        "options": [
+          "гъил",
+          "кӀвач",
+          "къуьн",
+          "кап"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l4-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "гъил",
+            "right": "рука"
+          },
+          {
+            "left": "къуьн",
+            "right": "плечо"
+          },
+          {
+            "left": "кьуьнт",
+            "right": "локоть"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u12-l4-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-body-005",
+      "prompt_ru": "Что означает по-лезгински «къуьн»?",
+      "status": "published",
+      "payload": {
+        "question": "къуьн",
+        "options": [
+          "плечо",
+          "локоть",
+          "рука",
+          "спина"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l4-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-body-007",
+      "prompt_ru": "Как по-лезгински «кисть руки»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Кисть, ладонь и кулак",
+        "teach_note_ru": "«Кап» также значит «горсть» и «ломоть хлеба». «Хуруз гъуд ягъун» — ударить себя кулаком в грудь (дать обещание).",
+        "teach_words": [
+          {
+            "lez": "кап",
+            "ru": "кисть руки",
+            "transcription_ru": "кап",
+            "image_path": "/images/body/body-v7-fp-body-007.jpg",
+            "example_lez": "Кьилелай кап алтадун.",
+            "example_ru": "Гладить по головке (ребёнка)."
+          },
+          {
+            "lez": "капан юкь",
+            "ru": "ладонь",
+            "transcription_ru": "капа́н юкь",
+            "image_path": "/images/body/body-v7-fp-body-022.jpg",
+            "example_lez": "Капун юкьвал хуьн.",
+            "example_ru": "Лелеять, бережно хранить как на ладони."
+          },
+          {
+            "lez": "гъуд",
+            "ru": "кулак",
+            "transcription_ru": "гъуд",
+            "image_path": "/images/body/body-v7-fp-body-036.jpg",
+            "example_lez": "Хуруз гъуд ягъун.",
+            "example_ru": "Ударить себя кулаком в грудь (дать твёрдое обещание)."
+          }
+        ],
+        "question": "кисть руки",
+        "options": [
+          "кап",
+          "гъуд",
+          "капан юкь",
+          "тӀуб"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l4-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "кап",
+            "right": "кисть руки"
+          },
+          {
+            "left": "капан юкь",
+            "right": "ладонь"
+          },
+          {
+            "left": "гъуд",
+            "right": "кулак"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u12-l4-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-body-022",
+      "prompt_ru": "Что означает по-лезгински «капан юкь»?",
+      "status": "published",
+      "payload": {
+        "question": "капан юкь",
+        "options": [
+          "ладонь",
+          "кисть руки",
+          "кулак",
+          "рука"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l4-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "ghil",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Правая рука",
+        "word_hints": {
+          "Правая": "ЭрчӀи",
+          "рука": "гъил"
+        },
+        "word_bank": [
+          "ЭрчӀи",
+          "гъил",
+          "чапла",
+          "кӀвач",
+          "гъуд"
+        ],
+        "accepted_answers": [
+          "ЭрчӀи гъил",
+          "ЭрчӀи гъил."
+        ]
+      }
+    }
+  ]
+}

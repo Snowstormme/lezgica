@@ -1,0 +1,214 @@
+{
+  "slug": "u13-l1-here-there",
+  "unit_slug": "unit-13-adverbs-speech",
+  "order_index": 1,
+  "title_ru": "Здесь, там, сюда и туда",
+  "grammar_tip_ru": "В лезгинском языке указательные наречия места образуют чёткую систему: основа «и-» означает близость («ина» — здесь, «иниз» — сюда, «инай» — отсюда), а основа «а-» — дальность («ана» — там, «аниз» — туда, «анай» — оттуда).",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u13-l1-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "v5-adv-005",
+      "prompt_ru": "Как по-лезгински «здесь»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Здесь и там",
+        "teach_note_ru": "«Ина» — здесь (рядом), «ана» — там (вдали), «виринра» — везде, всюду.",
+        "teach_words": [
+          {
+            "lez": "ина",
+            "ru": "здесь",
+            "transcription_ru": "ина́",
+            "example_lez": "Ина чими чай ава.",
+            "example_ru": "Здесь есть тёплый чай."
+          },
+          {
+            "lez": "ана",
+            "ru": "там",
+            "transcription_ru": "ана́",
+            "example_lez": "Ана азар гьатнава.",
+            "example_ru": "Там распространилась эпидемия."
+          },
+          {
+            "lez": "виринра",
+            "ru": "везде",
+            "transcription_ru": "виринра́"
+          }
+        ],
+        "question": "здесь",
+        "options": [
+          "ина",
+          "ана",
+          "виринра",
+          "иниз"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l1-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "ина",
+            "right": "здесь"
+          },
+          {
+            "left": "ана",
+            "right": "там"
+          },
+          {
+            "left": "виринра",
+            "right": "везде"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u13-l1-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "v5-adv-001",
+      "prompt_ru": "Что означает по-лезгински «ана»?",
+      "status": "published",
+      "payload": {
+        "question": "ана",
+        "options": [
+          "там",
+          "здесь",
+          "оттуда",
+          "везде"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l1-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "v5-adv-008",
+      "prompt_ru": "Как по-лезгински «сюда»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Направление: сюда, туда, отсюда, оттуда",
+        "teach_note_ru": "Суффикс «-из» указывает направление куда («иниз», «аниз»), а «-ай» — откуда («инай», «анай»).",
+        "teach_words": [
+          {
+            "lez": "иниз",
+            "ru": "сюда",
+            "transcription_ru": "ини́з",
+            "example_lez": "Иниз ша.",
+            "example_ru": "Приходи сюда."
+          },
+          {
+            "lez": "аниз",
+            "ru": "туда",
+            "transcription_ru": "ани́з",
+            "example_lez": "Ша чун аниз фин.",
+            "example_ru": "Давай мы туда пойдём."
+          },
+          {
+            "lez": "инай",
+            "ru": "отсюда",
+            "transcription_ru": "ина́й",
+            "example_lez": "Шегьер инай мукьва яни?",
+            "example_ru": "Город близко отсюда?"
+          },
+          {
+            "lez": "анай",
+            "ru": "оттуда",
+            "transcription_ru": "ана́й"
+          }
+        ],
+        "question": "сюда",
+        "options": [
+          "иниз",
+          "аниз",
+          "инай",
+          "ана"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l1-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "иниз",
+            "right": "сюда"
+          },
+          {
+            "left": "аниз",
+            "right": "туда"
+          },
+          {
+            "left": "инай",
+            "right": "отсюда"
+          },
+          {
+            "left": "анай",
+            "right": "оттуда"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u13-l1-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "v5-adv-004",
+      "prompt_ru": "Что означает по-лезгински «аниз»?",
+      "status": "published",
+      "payload": {
+        "question": "аниз",
+        "options": [
+          "туда",
+          "сюда",
+          "оттуда",
+          "здесь"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u13-l1-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "v5-adv-005",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Здесь есть тёплый чай",
+        "word_hints": {
+          "Здесь": "Ина",
+          "тёплый": "чими",
+          "чай": "чай",
+          "есть": "ава"
+        },
+        "word_bank": [
+          "Ина",
+          "чими",
+          "чай",
+          "ава",
+          "ана",
+          "авач"
+        ],
+        "accepted_answers": [
+          "Ина чими чай ава",
+          "Ина чими чай ава."
+        ]
+      }
+    }
+  ]
+}

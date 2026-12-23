@@ -6,12 +6,12 @@ import {
 } from '@/content/schema';
 
 describe('Content JSON bundle & Zod schema integrity (Stage 3)', () => {
-  it('loads and validates all 2452 words (1443 lexical + 1003 numerals published), 11 units, 88 lessons, and 528 exercises in Section 1 without errors', () => {
+  it('loads and validates all 2452 words (1443 lexical + 1003 numerals published), 13 units, 104 lessons, and 638 exercises in Section 1 without errors', () => {
     const bundle = loadAndValidateContentBundle();
 
     expect(bundle.words.length).toBe(2452);
-    expect(bundle.units.length).toBe(11);
-    expect(bundle.lessons.length).toBe(88);
+    expect(bundle.units.length).toBe(13);
+    expect(bundle.lessons.length).toBe(104);
     expect(bundle.phrases.length).toBe(119);
 
     const publishedWords = bundle.words.filter((w) => w.status === 'published');
@@ -25,7 +25,7 @@ describe('Content JSON bundle & Zod schema integrity (Stage 3)', () => {
     expect(nonPublishedWords.length).toBe(6);
 
     const allExercises = bundle.lessons.flatMap((l) => l.exercises);
-    expect(allExercises.length).toBe(528);
+    expect(allExercises.length).toBe(638);
 
     const mcCount = allExercises.filter(
       (e) => e.type === 'multiple_choice'
@@ -37,9 +37,9 @@ describe('Content JSON bundle & Zod schema integrity (Stage 3)', () => {
       (e) => e.type === 'word_input'
     ).length;
 
-    expect(mcCount).toBe(176);
-    expect(matchingCount).toBe(176);
-    expect(inputCount).toBe(176);
+    expect(mcCount).toBe(236);
+    expect(matchingCount).toBe(208);
+    expect(inputCount).toBe(194);
   });
 
   it('preserves original raw Lezgi text on Zod parse without silent mutation (BUG-06)', () => {

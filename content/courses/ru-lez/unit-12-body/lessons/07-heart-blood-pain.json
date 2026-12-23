@@ -1,0 +1,201 @@
+{
+  "slug": "u12-l7-heart-blood-pain",
+  "unit_slug": "unit-12-body",
+  "order_index": 7,
+  "title_ru": "Сердце, кровь, мышцы и боль",
+  "grammar_tip_ru": "Слово «рикӀ» (сердце) в лезгинском языке входит в десятки выражений о чувствах и характере: «хъсан рикӀ» — доброе сердце, «зикӀ тӀармир» — не терзай моё сердце.",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u12-l7-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "rik",
+      "prompt_ru": "Как по-лезгински «сердце»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Сердце, кровь и мышцы",
+        "teach_note_ru": "«РикӀ» (сердце), «иви» (кровь) и «мускул» (мышца). Звук «кӀ» в слове «рикӀ» — твёрдый абруптивный.",
+        "teach_words": [
+          {
+            "lez": "рикӀ",
+            "ru": "сердце",
+            "transcription_ru": "рикӏ",
+            "image_path": "/images/body/body-rik.jpg",
+            "example_lez": "Адахъ хъсан рикӀ ава.",
+            "example_ru": "У него доброе сердце."
+          },
+          {
+            "lez": "иви",
+            "ru": "кровь",
+            "transcription_ru": "иви́",
+            "image_path": "/images/body/body-dict-v4-0215.jpg",
+            "example_lez": "Иви сад тир.",
+            "example_ru": "Близкий по крови."
+          },
+          {
+            "lez": "мускул",
+            "ru": "мышца",
+            "transcription_ru": "муску́л",
+            "image_path": "/images/body/body-dict-v4-0309.jpg",
+            "example_lez": "Мускулар авай.",
+            "example_ru": "Мускулистый."
+          }
+        ],
+        "question": "сердце",
+        "options": [
+          "рикӀ",
+          "иви",
+          "мускул",
+          "хур"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l7-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "рикӀ",
+            "right": "сердце"
+          },
+          {
+            "left": "иви",
+            "right": "кровь"
+          },
+          {
+            "left": "мускул",
+            "right": "мышца"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u12-l7-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "dict-v4-0215",
+      "prompt_ru": "Что означает по-лезгински «иви»?",
+      "status": "published",
+      "payload": {
+        "question": "иви",
+        "options": [
+          "кровь",
+          "сердце",
+          "пот",
+          "боль"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l7-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "dict-v4-0145",
+      "prompt_ru": "Как по-лезгински «пот»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Пот и боль",
+        "teach_note_ru": "«Гьекь» (пот) и «тӀал» (боль, недуг). «Гьекь акъатна» — выступил пот; «Гьи тӀуб атӀайтӀани тӀал я» — какой палец ни порежь, всё равно больно.",
+        "teach_words": [
+          {
+            "lez": "гьекь",
+            "ru": "пот",
+            "transcription_ru": "гьекь",
+            "image_path": "/images/body/body-dict-v4-0145.jpg",
+            "example_lez": "Гьекь алай жендек.",
+            "example_ru": "Потное тело."
+          },
+          {
+            "lez": "тӀал",
+            "ru": "боль",
+            "transcription_ru": "тӏал",
+            "image_path": "/images/body/body-tal.jpg",
+            "example_lez": "Вахъ вуч тӀал аватӀа, заз лагь.",
+            "example_ru": "Какая твоя цель, каково твоё желание, скажи мне."
+          }
+        ],
+        "question": "пот",
+        "options": [
+          "гьекь",
+          "иви",
+          "тӀал",
+          "рикӀ"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l7-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "гьекь",
+            "right": "пот"
+          },
+          {
+            "left": "тӀал",
+            "right": "боль"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u12-l7-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "tal",
+      "prompt_ru": "Что означает по-лезгински «тӀал»?",
+      "status": "published",
+      "payload": {
+        "question": "тӀал",
+        "options": [
+          "боль",
+          "пот",
+          "мышца",
+          "шея"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u12-l7-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "rik",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "У него доброе сердце",
+        "word_hints": {
+          "У него": "Адахъ",
+          "доброе": "хъсан",
+          "сердце": "рикӀ",
+          "есть": "ава"
+        },
+        "word_bank": [
+          "Адахъ",
+          "хъсан",
+          "рикӀ",
+          "ава",
+          "тӀал",
+          "авач"
+        ],
+        "accepted_answers": [
+          "Адахъ хъсан рикӀ ава",
+          "Адахъ хъсан рикӀ ава."
+        ]
+      }
+    }
+  ]
+}
