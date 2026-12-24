@@ -13,6 +13,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/learn', changeFrequency: 'weekly', priority: 0.95 },
     { path: '/dictionary', changeFrequency: 'weekly', priority: 0.95 },
     { path: '/translate', changeFrequency: 'weekly', priority: 0.9 },
+    { path: '/privacy', changeFrequency: 'monthly', priority: 0.3 },
+    { path: '/terms', changeFrequency: 'monthly', priority: 0.3 },
+    { path: '/licenses', changeFrequency: 'monthly', priority: 0.3 },
   ];
 
   return sections.map((section) => ({

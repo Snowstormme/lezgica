@@ -109,6 +109,23 @@ export default function StartScreenPage() {
             Уже есть аккаунт
           </Link>
         </div>
+
+        <nav
+          aria-label="Правовая информация"
+          className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] font-medium text-white/60"
+        >
+          <Link href="/privacy" className="transition-colors hover:text-white">
+            Конфиденциальность
+          </Link>
+          <span aria-hidden="true">•</span>
+          <Link href="/terms" className="transition-colors hover:text-white">
+            Условия
+          </Link>
+          <span aria-hidden="true">•</span>
+          <Link href="/licenses" className="transition-colors hover:text-white">
+            Лицензии
+          </Link>
+        </nav>
       </div>
     </main>
   );

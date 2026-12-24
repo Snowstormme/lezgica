@@ -10,14 +10,22 @@ describe('Google indexing & SEO configuration', () => {
 
     expect(result.sitemap).toBe(`${getSiteUrl()}/sitemap.xml`);
     expect(rules?.allow).toEqual(
-      expect.arrayContaining(['/', '/learn', '/dictionary', '/translate'])
+      expect.arrayContaining([
+        '/',
+        '/learn',
+        '/dictionary',
+        '/translate',
+        '/privacy',
+        '/terms',
+        '/licenses',
+      ])
     );
     expect(rules?.disallow).toEqual(
       expect.arrayContaining(['/api/', '/review', '/lesson/', '/profile', '/login'])
     );
   });
 
-  it('includes the 4 public indexable pages in sitemap.xml with valid priorities', () => {
+  it('includes the public indexable pages in sitemap.xml with valid priorities', () => {
     const entries = sitemap();
     const urls = entries.map((entry) => entry.url);
 
@@ -26,6 +34,9 @@ describe('Google indexing & SEO configuration', () => {
       getAbsoluteUrl('/learn'),
       getAbsoluteUrl('/dictionary'),
       getAbsoluteUrl('/translate'),
+      getAbsoluteUrl('/privacy'),
+      getAbsoluteUrl('/terms'),
+      getAbsoluteUrl('/licenses'),
     ]);
     expect(urls).not.toContain(getAbsoluteUrl('/review'));
     expect(urls).not.toContain(getAbsoluteUrl('/profile'));

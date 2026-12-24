@@ -67,6 +67,18 @@ export default async function LoginPage() {
             {tAuth('continueAsGuest')}
           </Link>
         </div>
+
+        <p className="mt-4 text-center text-[11px] leading-relaxed text-foreground/65">
+          Используя платформу, вы принимаете{' '}
+          <Link href="/terms" className="font-semibold underline underline-offset-2 hover:text-foreground">
+            Условия использования
+          </Link>{' '}
+          и{' '}
+          <Link href="/privacy" className="font-semibold underline underline-offset-2 hover:text-foreground">
+            Политику конфиденциальности
+          </Link>
+          .
+        </p>
       </div>
     </div>
   );
