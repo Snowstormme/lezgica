@@ -1,0 +1,16 @@
+{
+  "version": "lezgi-mt-db-1.0",
+  "trainedAt": "2026-12-25",
+  "stats": {
+    "totalPairs": 7818,
+    "dictionaryWords": 2446,
+    "sentencePairs": 5066,
+    "embeddingDim": 56,
+    "epochs": 42,
+    "emIterations": 20,
+    "finalLoss": 0.0787,
+    "top1Accuracy": 84.9,
+    "top3Accuracy": 93.4,
+    "evaluationNote": "top1Accuracy/top3Accuracy are in-sample training index checks. Run `npm run ml:eval` for zero-leakage held-out Recall@1, BLEU-4, and chrF++."
+  }
+}

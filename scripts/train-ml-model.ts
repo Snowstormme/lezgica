@@ -1336,6 +1336,15 @@ function main() {
 
   fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
   fs.writeFileSync(OUT_PATH, JSON.stringify(artifact));
+  const statsPath = path.join(ROOT, 'content', 'ml', 'lezgi-mt-stats.json');
+  fs.writeFileSync(
+    statsPath,
+    JSON.stringify(
+      { version: artifact.version, trainedAt: artifact.trainedAt, stats: artifact.stats },
+      null,
+      2
+    ) + '\n'
+  );
   const sizeKb = (fs.statSync(OUT_PATH).size / 1024).toFixed(1);
   console.log(`Saved trained model weights to ${OUT_PATH} (${sizeKb} KB)`);
 }

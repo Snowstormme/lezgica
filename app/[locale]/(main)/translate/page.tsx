@@ -1,5 +1,6 @@
 import { AiTranslatorWorkspace } from '@/features/ai/components/ai-translator-workspace';
-import { getMlModelMetadata } from '@/features/ai/ml-engine';
+import mlStatsArtifact from '@/content/ml/lezgi-mt-stats.json';
+import type { SerializedLezgiMlModel } from '@/features/ai/ml-types';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
@@ -16,6 +17,6 @@ export const metadata = buildPageMetadata({
 });
 
 export default function TranslatePage() {
-  const meta = getMlModelMetadata();
-  return <AiTranslatorWorkspace stats={meta.stats} />;
+  const stats = mlStatsArtifact.stats as SerializedLezgiMlModel['stats'];
+  return <AiTranslatorWorkspace stats={stats} />;
 }
