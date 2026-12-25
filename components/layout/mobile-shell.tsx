@@ -16,11 +16,10 @@ import {
 import { TZ_OFFSET_COOKIE } from '@/lib/daily-activity';
 import { cn } from '@/lib/utils';
 
-const TAB_ORDER = ['/learn', '/review', '/dictionary', '/translate', '/ai'] as const;
+const TAB_ORDER = ['/learn', '/stories', '/review', '/dictionary', '/translate', '/ai'] as const;
 
 function getTabIndex(path: string): number {
-  if (path === '/stories' || path.startsWith('/stories/')) return 0;
-  if (path === '/studio' || path.startsWith('/studio/')) return 2;
+  if (path === '/studio' || path.startsWith('/studio/')) return 3;
   return TAB_ORDER.findIndex(
     (tab) => path === tab || path.startsWith(`${tab}/`)
   );
@@ -155,6 +154,7 @@ export function MobileShell({
 
   const navItems = [
     { href: '/learn', label: tNav('learn'), iconSrc: '/images/nav/nav-learn.png', prefetch: true },
+    { href: '/stories', label: tNav('stories'), iconSrc: '/images/nav/nav-stories.webp', prefetch: true },
     { href: '/review', label: tNav('review'), iconSrc: '/images/nav/nav-review.png', prefetch: true },
     { href: '/dictionary', label: tNav('dictionary'), iconSrc: '/images/nav/nav-dictionary.png', prefetch: true },
     { href: '/translate', label: tNav('translate'), iconSrc: '/images/nav/nav-translate.png', prefetch: true },
@@ -277,7 +277,7 @@ export function MobileShell({
           )}
         >
           <div
-            className="relative grid h-11 w-[460px] touch-none select-none grid-cols-5 items-center lg:w-[520px]"
+            className="relative grid h-11 w-[540px] touch-none select-none grid-cols-6 items-center lg:w-[600px]"
             onPointerDown={handleBarPointerDown}
             onPointerMove={handleBarPointerMove}
             onPointerUp={handleBarPointerEnd}
@@ -294,7 +294,7 @@ export function MobileShell({
               <span
                 aria-hidden="true"
                 className={cn(
-                  'pointer-events-none absolute inset-y-0 left-0 z-0 w-1/5 px-[2px] will-change-transform motion-reduce:transition-none',
+                  'pointer-events-none absolute inset-y-0 left-0 z-0 w-1/6 px-[2px] will-change-transform motion-reduce:transition-none',
                   dragPos === null &&
                     (isLiquidGlass
                       ? 'transition-transform duration-500 ease-[cubic-bezier(0.34,1.36,0.64,1)]'
@@ -466,7 +466,7 @@ export function MobileShell({
         )}
       >
         <div
-          className="relative grid h-14 w-full touch-none select-none grid-cols-5 items-center"
+          className="relative grid h-14 w-full touch-none select-none grid-cols-6 items-center"
           onPointerDown={handleBarPointerDown}
           onPointerMove={handleBarPointerMove}
           onPointerUp={handleBarPointerEnd}
@@ -484,7 +484,7 @@ export function MobileShell({
             <span
               aria-hidden="true"
               className={cn(
-                'pointer-events-none absolute inset-y-0 left-0 z-0 w-1/5 px-[2px] will-change-transform motion-reduce:transition-none',
+                'pointer-events-none absolute inset-y-0 left-0 z-0 w-1/6 px-[2px] will-change-transform motion-reduce:transition-none',
                 dragPos === null &&
                   (isLiquidGlass
                     ? 'transition-transform duration-500 ease-[cubic-bezier(0.34,1.36,0.64,1)]'
@@ -526,7 +526,7 @@ export function MobileShell({
                 draggable={false}
                 onClick={() => handleTabSelect(item.href)}
                 className={cn(
-                  'relative z-10 flex h-14 w-full flex-col items-center justify-center gap-0.5 rounded-2xl px-1 text-[11px] font-bold tracking-tight transition-all duration-200 active:scale-95',
+                  'relative z-10 flex h-14 w-full flex-col items-center justify-center gap-0.5 rounded-2xl px-0.5 text-[10px] font-bold tracking-tight transition-all duration-200 active:scale-95',
                   isActive
                     ? 'text-primary'
                     : 'text-muted-foreground hover:text-foreground'

@@ -3,10 +3,8 @@ import {
   getPublishedUnitsWithLessons,
 } from '@/features/learning/queries';
 import { CoursePathMap } from '@/features/learning/components/course-path-map';
-import { LearnModeTabs } from '@/features/learning/components/learn-mode-tabs';
 import { UnitHeaderBanner } from '@/features/learning/components/unit-header-banner';
 import { LearnTwilightBackdrop } from '@/components/course/LearnTwilightBackdrop';
-import { loadStories } from '@/content/stories/loader';
 import { buildPageMetadata, getAbsoluteUrl } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
@@ -48,12 +46,6 @@ export default async function UnitMapPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
       />
       <LearnTwilightBackdrop />
-      <div className="relative z-10">
-        <LearnModeTabs
-          storiesCount={loadStories().length}
-          unitsCount={units.length}
-        />
-      </div>
       <div className="relative z-10 space-y-10 md:space-y-6">
         {units.map((unit) => (
           <section
