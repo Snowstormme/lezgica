@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'Lezgica — Экосистема лезгинского языка',
     short_name: 'Lezgica',
     description:
-      'Единая платформа лезгинского языка: 13 модулей, 104 урока, словарь на 2 452 слова, ML-переводчик и AI-репетитор.',
+      'Единая платформа лезгинского языка: 15 модулей, 120 уроков, живые истории, словарь на 2 452 слова, ML-переводчик и AI-репетитор.',
     start_url: '/learn',
     display: 'standalone',
     background_color: '#111113',

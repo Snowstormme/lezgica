@@ -1,0 +1,195 @@
+{
+  "slug": "u14-l2-shepherd-hunter-poet",
+  "unit_slug": "unit-14-crafts-life",
+  "order_index": 2,
+  "title_ru": "Пастух, охотник, врач и поэт",
+  "grammar_tip_ru": "В лезгинском различают «чубан» (чабан овец) и «нехирбан» (пастух крупного стада — «нехир»). Суффикс «-хъан» в слове «гъуьрчехъан» указывает на занятие охотой.",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u14-l2-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-039",
+      "prompt_ru": "Как по-лезгински «пастух стада»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Пастух и охотник",
+        "teach_note_ru": "«Нехирбан» — пастух сельского стада, «гъуьрчехъан» — охотник.",
+        "teach_words": [
+          {
+            "lez": "нехирбан",
+            "ru": "пастух стада",
+            "transcription_ru": "нехирба́н",
+            "example_lez": "Нехирбандин чанта.",
+            "example_ru": "Пастушья сумка."
+          },
+          {
+            "lez": "гъуьрчехъан",
+            "ru": "охотник",
+            "transcription_ru": "гъуьрчехъа́н",
+            "example_lez": "Гъуьрчехъандин билет.",
+            "example_ru": "Охотничий билет."
+          }
+        ],
+        "question": "пастух стада",
+        "options": [
+          "нехирбан",
+          "гъуьрчехъан",
+          "шаир",
+          "устӀар"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l2-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "нехирбан",
+            "right": "пастух стада"
+          },
+          {
+            "left": "гъуьрчехъан",
+            "right": "охотник"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l2-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-040",
+      "prompt_ru": "Что означает по-лезгински «гъуьрчехъан»?",
+      "status": "published",
+      "payload": {
+        "question": "гъуьрчехъан",
+        "options": [
+          "охотник",
+          "пастух",
+          "врач",
+          "учитель"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l2-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-042",
+      "prompt_ru": "Как по-лезгински «поэт»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Поэт, врач и ремесло",
+        "teach_note_ru": "«Шаир» — поэт, «духтур» — врач, «кеспи» — профессия, ремесло.",
+        "teach_words": [
+          {
+            "lez": "шаир",
+            "ru": "поэт",
+            "transcription_ru": "шаи́р",
+            "example_lez": "СтӀал Сулейман чӀехи шаир тир.",
+            "example_ru": "Сулейман Стальский был великим поэтом."
+          },
+          {
+            "lez": "духтур",
+            "ru": "врач, доктор",
+            "transcription_ru": "духту́р",
+            "example_lez": "Зи вах духтур я.",
+            "example_ru": "Моя сестра — врач."
+          },
+          {
+            "lez": "кеспи",
+            "ru": "профессия, ремесло",
+            "transcription_ru": "кеспи́",
+            "example_lez": "Ам ви кеспи туш.",
+            "example_ru": "Это не твоё дело."
+          }
+        ],
+        "question": "поэт",
+        "options": [
+          "шаир",
+          "устӀар",
+          "духтур",
+          "нехирбан"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l2-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "шаир",
+            "right": "поэт"
+          },
+          {
+            "left": "духтур",
+            "right": "врач, доктор"
+          },
+          {
+            "left": "кеспи",
+            "right": "профессия, ремесло"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l2-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "duxtur",
+      "prompt_ru": "Что означает по-лезгински «духтур»?",
+      "status": "published",
+      "payload": {
+        "question": "духтур",
+        "options": [
+          "врач, доктор",
+          "поэт",
+          "охотник",
+          "ремесло"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l2-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "v7-fp-noun-042",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Он известный поэт",
+        "word_hints": {
+          "Он": "Ам",
+          "известный/знакомый": "таниш",
+          "поэт": "шаир"
+        },
+        "word_bank": [
+          "Ам",
+          "таниш",
+          "шаир",
+          "я",
+          "духтур",
+          "туш"
+        ],
+        "accepted_answers": [
+          "Ам таниш шаир я",
+          "Ам таниш шаир я."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "slug": "u14-l4-house-carpet-ring",
+  "unit_slug": "unit-14-crafts-life",
+  "order_index": 4,
+  "title_ru": "Дом, двор, ковёр и кольцо",
+  "grammar_tip_ru": "В традиционном горском доме («кӀвал») важную роль играют тканый ковёр («гам»), внутренний двор («гьаят»), очаг и украшения вроде кольца («тупӀал», от «тӀуб» — палец).",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u14-l4-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "rak",
+      "prompt_ru": "Как по-лезгински «дверь»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Дом, дверь, окно и крыша",
+        "teach_note_ru": "Повторим и свяжем части дома: «рак» (дверь), «дакӀар» (окно) и «къав» (крыша).",
+        "teach_words": [
+          {
+            "lez": "рак",
+            "ru": "дверь",
+            "transcription_ru": "рак",
+            "example_lez": "Кьве хилен рак.",
+            "example_ru": "Двустворчатая дверь."
+          },
+          {
+            "lez": "дакӀар",
+            "ru": "окно",
+            "transcription_ru": "дакӀа́р",
+            "example_lez": "ДакӀардиз килиг.",
+            "example_ru": "Посмотри в окно."
+          },
+          {
+            "lez": "къав",
+            "ru": "крыша",
+            "transcription_ru": "къав",
+            "example_lez": "КӀвалин къав кӀватна.",
+            "example_ru": "Крыша дома провалилась."
+          }
+        ],
+        "question": "дверь",
+        "options": [
+          "рак",
+          "дакӀар",
+          "къав",
+          "гам"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l4-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "рак",
+            "right": "дверь"
+          },
+          {
+            "left": "дакӀар",
+            "right": "окно"
+          },
+          {
+            "left": "къав",
+            "right": "крыша"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l4-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "dakar",
+      "prompt_ru": "Что означает по-лезгински «дакӀар»?",
+      "status": "published",
+      "payload": {
+        "question": "дакӀар",
+        "options": [
+          "окно",
+          "дверь",
+          "крыша",
+          "кольцо"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l4-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "dict-v4-user-gam",
+      "prompt_ru": "Как по-лезгински «ковёр»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Ковёр, кольцо и верёвка",
+        "teach_note_ru": "«Гам» — ворсовый ковёр, «тупӀал» — кольцо на палец, «еб» — верёвка.",
+        "teach_words": [
+          {
+            "lez": "гам",
+            "ru": "ковёр",
+            "transcription_ru": "гам",
+            "example_lez": "Папа гам ршазва.",
+            "example_ru": "Женщина делает основу для ковра."
+          },
+          {
+            "lez": "тупӀал",
+            "ru": "кольцо, перстень",
+            "transcription_ru": "тупӀа́л",
+            "example_lez": "ТупӀухъ тупӀал гала.",
+            "example_ru": "На пальце надето кольцо."
+          },
+          {
+            "lez": "еб",
+            "ru": "верёвка",
+            "transcription_ru": "еб",
+            "example_lez": "Канаб еб.",
+            "example_ru": "Пеньковая верёвка."
+          }
+        ],
+        "question": "ковёр",
+        "options": [
+          "гам",
+          "тупӀал",
+          "еб",
+          "суфра"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l4-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "гам",
+            "right": "ковёр"
+          },
+          {
+            "left": "тупӀал",
+            "right": "кольцо, перстень"
+          },
+          {
+            "left": "еб",
+            "right": "верёвка"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l4-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-057",
+      "prompt_ru": "Что означает по-лезгински «тупӀал»?",
+      "status": "published",
+      "payload": {
+        "question": "тупӀал",
+        "options": [
+          "кольцо, перстень",
+          "ковёр",
+          "верёвка",
+          "ложка"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l4-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "dict-v4-user-gam",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "В доме есть красивый ковёр",
+        "word_hints": {
+          "В доме": "КӀвале",
+          "красивый": "гуьрчег",
+          "ковёр": "гам",
+          "есть": "ава"
+        },
+        "word_bank": [
+          "КӀвале",
+          "гуьрчег",
+          "гам",
+          "ава",
+          "рак",
+          "авач"
+        ],
+        "accepted_answers": [
+          "КӀвале гуьрчег гам ава",
+          "КӀвале гуьрчег гам ава."
+        ]
+      }
+    }
+  ]
+}

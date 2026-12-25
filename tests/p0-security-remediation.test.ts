@@ -182,11 +182,11 @@ beforeEach(() => {
 // TASK 1 — CRITICAL-01: MILESTONE CHEST EXPLOIT & CANONICAL ALLOWLIST
 // ============================================================================
 describe('CRITICAL-01: Canonical milestone chest allowlist & exploit prevention', () => {
-  it('defines canonical chest keys matching frontend and DB constraint for all 13 units', () => {
+  it('defines canonical chest keys matching frontend and DB constraint for all 15 units', () => {
     const milestones = getAuthoritativeMilestones();
-    expect(milestones).toHaveLength(13);
+    expect(milestones).toHaveLength(15);
 
-    for (let u = 1; u <= 13; u++) {
+    for (let u = 1; u <= 15; u++) {
       const uiKey = buildMilestoneChestKey(u, CHEST_EVERY);
       expect(uiKey).toBe(`chest-u${u}-after-5`);
       expect(CANONICAL_MILESTONE_KEY_RE.test(uiKey)).toBe(true);
@@ -233,7 +233,7 @@ describe('CRITICAL-01: Canonical milestone chest allowlist & exploit prevention'
       'chest-u999-after-1',
       'chest-u1-after-1',
       'chest-u0-after-5',
-      'chest-u14-after-5',
+      'chest-u16-after-5',
       'chest-u999-after-5',
       'chest-u2-chest-after-5',
       'chest-after-1',

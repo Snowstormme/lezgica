@@ -19,6 +19,8 @@ import { cn } from '@/lib/utils';
 const TAB_ORDER = ['/learn', '/review', '/dictionary', '/translate', '/ai'] as const;
 
 function getTabIndex(path: string): number {
+  if (path === '/stories' || path.startsWith('/stories/')) return 0;
+  if (path === '/studio' || path.startsWith('/studio/')) return 2;
   return TAB_ORDER.findIndex(
     (tab) => path === tab || path.startsWith(`${tab}/`)
   );
@@ -143,9 +145,10 @@ export function MobileShell({
     return () => window.clearTimeout(timer);
   }, [router]);
 
-  // Hide shell chrome inside active lesson runner for distraction-free focus
+  // Hide shell chrome inside active lesson or story runner for distraction-free focus
   const isInsideLessonRunner =
-    pathname.startsWith('/lesson/') && !pathname.endsWith('/result');
+    (pathname.startsWith('/lesson/') && !pathname.endsWith('/result')) ||
+    (pathname.startsWith('/stories/') && pathname !== '/stories');
   const isFullWidthStandalone =
     pathname === '/profile' ||
     pathname.startsWith('/profile/');

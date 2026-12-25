@@ -13,6 +13,7 @@ describe('Google indexing & SEO configuration', () => {
       expect.arrayContaining([
         '/',
         '/learn',
+        '/stories',
         '/dictionary',
         '/translate',
         '/privacy',
@@ -21,7 +22,7 @@ describe('Google indexing & SEO configuration', () => {
       ])
     );
     expect(rules?.disallow).toEqual(
-      expect.arrayContaining(['/api/', '/review', '/lesson/', '/profile', '/login'])
+      expect.arrayContaining(['/api/', '/review', '/lesson/', '/studio', '/profile', '/login'])
     );
   });
 
@@ -32,6 +33,7 @@ describe('Google indexing & SEO configuration', () => {
     expect(urls).toEqual([
       getAbsoluteUrl('/'),
       getAbsoluteUrl('/learn'),
+      getAbsoluteUrl('/stories'),
       getAbsoluteUrl('/dictionary'),
       getAbsoluteUrl('/translate'),
       getAbsoluteUrl('/privacy'),

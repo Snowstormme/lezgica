@@ -1,0 +1,201 @@
+{
+  "slug": "u14-l5-mountain-passes",
+  "unit_slug": "unit-14-crafts-life",
+  "order_index": 5,
+  "title_ru": "Перевал, склон, скала и перекрёсток",
+  "grammar_tip_ru": "Многозначные слова тела в лезгинском описывают рельеф гор: «дагъдин хев» — горный перевал (букв. «шея горы»), а «дагъдин хур» — склон горы (букв. «грудь горы»).",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u14-l5-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-053",
+      "prompt_ru": "Как по-лезгински «горный перевал»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Перевал, склон и перекрёсток",
+        "teach_note_ru": "«Дагъдин хев» — перевал, «дагъдин хур» — горный склон, «кьве рекьин хев» — перекрёсток двух дорог.",
+        "teach_words": [
+          {
+            "lez": "дагъдин хев",
+            "ru": "горный перевал",
+            "transcription_ru": "дагъди́н хев"
+          },
+          {
+            "lez": "дагъдин хур",
+            "ru": "склон горы",
+            "transcription_ru": "дагъди́н хур"
+          },
+          {
+            "lez": "кьве рекьин хев",
+            "ru": "перекрёсток",
+            "transcription_ru": "кьве рекьи́н хев",
+            "example_lez": "Кьве рекьин хивел.",
+            "example_ru": "На стыке двух дорог."
+          }
+        ],
+        "question": "горный перевал",
+        "options": [
+          "дагъдин хев",
+          "дагъдин хур",
+          "кьве рекьин хев",
+          "чарх"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l5-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "дагъдин хев",
+            "right": "горный перевал"
+          },
+          {
+            "left": "дагъдин хур",
+            "right": "склон горы"
+          },
+          {
+            "left": "кьве рекьин хев",
+            "right": "перекрёсток"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l5-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-054",
+      "prompt_ru": "Что означает по-лезгински «дагъдин хур»?",
+      "status": "published",
+      "payload": {
+        "question": "дагъдин хур",
+        "options": [
+          "склон горы",
+          "горный перевал",
+          "скала",
+          "родник"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l5-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "dict-v4-user-charx",
+      "prompt_ru": "Как по-лезгински «скала»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Скала, дерево и пастбище",
+        "teach_note_ru": "«Чарх» — утёс, скала; «кӀарас» — дерево/древесина; «яйлах» — летнее горное пастбище.",
+        "teach_words": [
+          {
+            "lez": "чарх",
+            "ru": "скала",
+            "transcription_ru": "чарх",
+            "example_lez": "Им чарх я.",
+            "example_ru": "Это скала."
+          },
+          {
+            "lez": "кӀарас",
+            "ru": "дерево",
+            "transcription_ru": "кӀара́с",
+            "example_lez": "КӀарасдин кӀус.",
+            "example_ru": "Деревяшка."
+          },
+          {
+            "lez": "яйлах",
+            "ru": "горное пастбище",
+            "transcription_ru": "яйла́х",
+            "example_lez": "Яйлахда гзаф хпер ва цӀегьер ава.",
+            "example_ru": "На горном пастбище много овец и коз."
+          }
+        ],
+        "question": "скала",
+        "options": [
+          "чарх",
+          "кӀарас",
+          "яйлах",
+          "булах"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l5-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "чарх",
+            "right": "скала"
+          },
+          {
+            "left": "кӀарас",
+            "right": "дерево"
+          },
+          {
+            "left": "яйлах",
+            "right": "горное пастбище"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l5-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "dict-v4-user-karas",
+      "prompt_ru": "Что означает по-лезгински «кӀарас»?",
+      "status": "published",
+      "payload": {
+        "question": "кӀарас",
+        "options": [
+          "дерево",
+          "скала",
+          "пастбище",
+          "река"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l5-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "dict-v4-user-charx",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Высокая скала",
+        "word_hints": {
+          "Высокая": "Кьакьан",
+          "скала": "чарх"
+        },
+        "word_bank": [
+          "Кьакьан",
+          "чарх",
+          "кӀарас",
+          "куьруь",
+          "яйлах"
+        ],
+        "accepted_answers": [
+          "Кьакьан чарх",
+          "кьакьан чарх",
+          "Кьакьан чарх."
+        ]
+      }
+    }
+  ]
+}

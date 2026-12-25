@@ -1,8 +1,12 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
 import type { ContentStatus } from '@/features/shared/types';
+import {
+  AUDIO_UPDATED_EVENT,
+  getRecordedAudioClip,
+} from '@/features/audio/native-audio-store';
 import { cn } from '@/lib/utils';
 
 interface AudioPlayerButtonProps {
@@ -15,31 +19,54 @@ interface AudioPlayerButtonProps {
 
 export function AudioPlayerButton({
   textLez,
-  transcriptionRu,
   audioPath,
   audioStatus = 'draft',
   size = 'sm',
 }: AudioPlayerButtonProps) {
   const [isPlaying, setIsPlaying] = useState(false);
+  const [localDataUrl, setLocalDataUrl] = useState<string | null>(null);
 
-  const hasVerifiedNativeAudio =
+  useEffect(() => {
+    let mounted = true;
+    const syncLocal = () => {
+      void getRecordedAudioClip(textLez).then((clip) => {
+        if (mounted) setLocalDataUrl(clip?.dataUrl ?? null);
+      });
+    };
+    syncLocal();
+    window.addEventListener(AUDIO_UPDATED_EVENT, syncLocal);
+    return () => {
+      mounted = false;
+      window.removeEventListener(AUDIO_UPDATED_EVENT, syncLocal);
+    };
+  }, [textLez]);
+
+  const hasPublishedRemoteAudio =
     Boolean(audioPath) && audioStatus === 'published';
+  const hasAnyAudio = hasPublishedRemoteAudio || Boolean(localDataUrl);
 
-  // Hide audio controls completely until a verified native recording exists
-  if (!hasVerifiedNativeAudio || !audioPath) {
+  // Hide audio controls until a verified native or studio recording exists
+  if (!hasAnyAudio) {
     return null;
   }
 
+  function resolveAudioSrc(): string | null {
+    if (localDataUrl) return localDataUrl;
+    if (!audioPath) return null;
+    if (audioPath.startsWith('http') || audioPath.startsWith('/')) {
+      return audioPath;
+    }
+    const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+    return `${supabaseUrl}/storage/v1/object/public/audio/${audioPath}`;
+  }
+
   function handlePlay() {
-    if (isPlaying || !audioPath) return;
+    const src = resolveAudioSrc();
+    if (isPlaying || !src) return;
 
     try {
       setIsPlaying(true);
-      const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-      const fullUrl = audioPath.startsWith('http')
-        ? audioPath
-        : `${supabaseUrl}/storage/v1/object/public/audio/${audioPath}`;
-      const audio = new Audio(fullUrl);
+      const audio = new Audio(src);
       audio.onended = () => setIsPlaying(false);
       audio.onerror = () => setIsPlaying(false);
       void audio.play();

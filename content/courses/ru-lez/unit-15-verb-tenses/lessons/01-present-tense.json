@@ -1,0 +1,206 @@
+{
+  "slug": "u15-l1-present-tense",
+  "unit_slug": "unit-15-verb-tenses",
+  "order_index": 1,
+  "title_ru": "Настоящее время: действие сейчас (-зва)",
+  "grammar_tip_ru": "Главное преимущество лезгинского глагола: он НЕ меняется по лицам и числам! Форма «кӀелзава» одинакова для «я читаю», «ты читаешь» и «они читают».",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u15-l1-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "chirzava",
+      "prompt_ru": "Как по-лезгински «учу, изучаю»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Изучаю, читаю и пишу",
+        "teach_note_ru": "Суффикс «-зва» / «-зава» показывает действие, идущее прямо сейчас: «чирзава» (изучаю), «кӀелун -> кӀелзава» (читаю), «кхьин -> кхьизва» (пишу).",
+        "teach_words": [
+          {
+            "lez": "чирзава",
+            "ru": "учу, изучаю",
+            "transcription_ru": "чирзава́",
+            "example_lez": "Зун лезги чӀал чирзава.",
+            "example_ru": "Я изучаю лезгинский язык."
+          },
+          {
+            "lez": "кӀелун",
+            "ru": "читать",
+            "transcription_ru": "кӀелу́н",
+            "example_lez": "Руша ктаб кӀелзава.",
+            "example_ru": "Девочка читает книгу."
+          },
+          {
+            "lez": "кхьин",
+            "ru": "писать",
+            "transcription_ru": "кхьин",
+            "example_lez": "Ада чар кхьизва.",
+            "example_ru": "Он пишет письмо."
+          }
+        ],
+        "question": "учу, изучаю",
+        "options": [
+          "чирзава",
+          "чида",
+          "чидач",
+          "ава"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l1-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "чирзава",
+            "right": "учу, изучаю"
+          },
+          {
+            "left": "кӀелун",
+            "right": "читать"
+          },
+          {
+            "left": "кхьин",
+            "right": "писать"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u15-l1-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "v-kelun",
+      "prompt_ru": "Что означает по-лезгински «кӀелун»?",
+      "status": "published",
+      "payload": {
+        "question": "кӀелун",
+        "options": [
+          "читать",
+          "писать",
+          "говорить",
+          "спать"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l1-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "raxun",
+      "prompt_ru": "Как по-лезгински «говорить»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Говорю, смотрю и сижу",
+        "teach_note_ru": "«Рахун -> рахазва» (говорю), «килигун -> килигзава» (смотрю), «ацукьун -> ацукьзава» (сажусь/сижу).",
+        "teach_words": [
+          {
+            "lez": "рахун",
+            "ru": "говорить",
+            "transcription_ru": "раху́н",
+            "example_lez": "Ам лезги чӀалал рахазва.",
+            "example_ru": "Он говорит по-лезгински."
+          },
+          {
+            "lez": "килигун",
+            "ru": "смотреть",
+            "transcription_ru": "килигу́н",
+            "example_lez": "Гада дагъдиз килигзава.",
+            "example_ru": "Мальчик смотрит на гору."
+          },
+          {
+            "lez": "ацукьун",
+            "ru": "сидеть",
+            "transcription_ru": "ацукьу́н",
+            "example_lez": "Къужа гьаятда ацукьнава.",
+            "example_ru": "Старик сидит во дворе."
+          }
+        ],
+        "question": "говорить",
+        "options": [
+          "рахун",
+          "ксун",
+          "фин",
+          "атун"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l1-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "рахун",
+            "right": "говорить"
+          },
+          {
+            "left": "килигун",
+            "right": "смотреть"
+          },
+          {
+            "left": "ацукьун",
+            "right": "сидеть"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u15-l1-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "v-kiligun",
+      "prompt_ru": "Что означает по-лезгински «килигун»?",
+      "status": "published",
+      "payload": {
+        "question": "килигун",
+        "options": [
+          "смотреть",
+          "говорить",
+          "писать",
+          "делать"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l1-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "raxun",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Мы говорим по-лезгински",
+        "word_hints": {
+          "Мы": "Чун",
+          "по-лезгински": "лезги чӀалал",
+          "говорим": "рахазва"
+        },
+        "word_bank": [
+          "Чун",
+          "лезги",
+          "чӀалал",
+          "рахазва",
+          "кхьизва",
+          "физва"
+        ],
+        "accepted_answers": [
+          "Чун лезги чӀалал рахазва",
+          "Чун лезги чӀалал рахазва."
+        ]
+      }
+    }
+  ]
+}

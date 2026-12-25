@@ -1,0 +1,205 @@
+{
+  "slug": "u15-l7-storytelling-practice",
+  "unit_slug": "unit-15-verb-tenses",
+  "order_index": 7,
+  "title_ru": "Живой рассказ в трёх временах",
+  "grammar_tip_ru": "В лезгинском предложении порядок слов обычно SOV (Субъект — Обстоятельство/Объект — Глагол в самом конце): «За пака дустуниз чар кхьида».",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u15-l7-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "dict-v4-user-katiz",
+      "prompt_ru": "Как по-лезгински «бежать»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Бегать, глотать и присаживаться",
+        "teach_note_ru": "Практика живых форм: «катиз» (бежать), «хъуьткьуьнун» (глотать), «ацукьа» (присаживайтесь).",
+        "teach_words": [
+          {
+            "lez": "катиз",
+            "ru": "бежать",
+            "transcription_ru": "кати́з"
+          },
+          {
+            "lez": "хъуьткьуьнун",
+            "ru": "глотать",
+            "transcription_ru": "хъуьткьуьну́н",
+            "example_lez": "Хъуьткьуьнун лазим я.",
+            "example_ru": "Нужно глотать."
+          },
+          {
+            "lez": "ацукьа",
+            "ru": "садись, присаживайтесь",
+            "transcription_ru": "ацу́кьа",
+            "example_lez": "Буюр, суфрадихъ ацукьа!",
+            "example_ru": "Пожалуйста, садитесь за стол!"
+          }
+        ],
+        "question": "бежать",
+        "options": [
+          "катиз",
+          "ксун",
+          "ацукьун",
+          "кхьин"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l7-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "катиз",
+            "right": "бежать"
+          },
+          {
+            "left": "хъуьткьуьнун",
+            "right": "глотать"
+          },
+          {
+            "left": "ацукьа",
+            "right": "садись, присаживайтесь"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u15-l7-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "dict-v4-user-xutkunun",
+      "prompt_ru": "Что означает по-лезгински «хъуьткьуьнун»?",
+      "status": "published",
+      "payload": {
+        "question": "хъуьткьуьнун",
+        "options": [
+          "глотать",
+          "говорить",
+          "читать",
+          "смотреть"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l7-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "sual",
+      "prompt_ru": "Как по-лезгински «вопрос»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Вопрос, ответ и перевод",
+        "teach_note_ru": "Закрепим слова для диалога на уроке: «суал» (вопрос), «жаваб» (ответ), «таржума» (перевод).",
+        "teach_words": [
+          {
+            "lez": "суал",
+            "ru": "вопрос",
+            "transcription_ru": "суа́л",
+            "example_lez": "Кьезил суал ва дуьз жаваб.",
+            "example_ru": "Лёгкий вопрос и правильный ответ."
+          },
+          {
+            "lez": "жаваб",
+            "ru": "ответ",
+            "transcription_ru": "жава́б",
+            "example_lez": "Баркалла, ви жаваб дуьз я!",
+            "example_ru": "Молодец, твой ответ правильный!"
+          },
+          {
+            "lez": "таржума",
+            "ru": "перевод",
+            "transcription_ru": "таржума́",
+            "example_lez": "Таржума авурди.",
+            "example_ru": "Тот, кто перевёл."
+          }
+        ],
+        "question": "вопрос",
+        "options": [
+          "суал",
+          "жаваб",
+          "таржума",
+          "гъалатӀ"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l7-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "суал",
+            "right": "вопрос"
+          },
+          {
+            "left": "жаваб",
+            "right": "ответ"
+          },
+          {
+            "left": "таржума",
+            "right": "перевод"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u15-l7-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "zhavab",
+      "prompt_ru": "Что означает по-лезгински «жаваб»?",
+      "status": "published",
+      "payload": {
+        "question": "жаваб",
+        "options": [
+          "ответ",
+          "вопрос",
+          "сказка",
+          "урок"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u15-l7-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "zhavab",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Он дал правильный ответ",
+        "word_hints": {
+          "Он (эрг.)": "Ада",
+          "хороший/верный": "хъсан",
+          "ответ": "жаваб",
+          "дал": "гана"
+        },
+        "word_bank": [
+          "Ада",
+          "хъсан",
+          "жаваб",
+          "гана",
+          "суал",
+          "къачуна"
+        ],
+        "accepted_answers": [
+          "Ада хъсан жаваб гана",
+          "Ада хъсан жаваб гана."
+        ]
+      }
+    }
+  ]
+}

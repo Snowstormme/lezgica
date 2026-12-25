@@ -1,8 +1,9 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import { ChevronDown, Search, X } from 'lucide-react';
+import { ChevronDown, Mic, Search, X } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import { Link } from '@/lib/i18n/routing';
 import type { DictionaryWordItem } from '@/features/dictionary/queries';
 import type { AiDictionaryEntry } from '@/content/ai-dictionary/schema';
 import { ReportMistakeTrigger } from '@/features/shared/components/report-mistake-trigger';
@@ -10,6 +11,7 @@ import { AudioPlayerButton } from '@/features/shared/components/audio-player-but
 import { AlphabetSection } from '@/features/dictionary/components/alphabet-section';
 import { AiDictionarySection } from '@/features/dictionary/components/ai-dictionary-section';
 import { wordStartsWithAlphabetKey } from '@/features/dictionary/lezgi-alphabet';
+import { generateWordParadigm } from '@/features/nlp/paradigm-generator';
 import {
   normalizeLezgiForSearch,
   normalizeRussianForLookup,
@@ -321,6 +323,14 @@ export function DictionaryExplorer({
             <span className="absolute inset-x-0 -bottom-[1px] h-[2px] rounded-full bg-primary" />
           )}
         </button>
+
+        <Link
+          href="/studio"
+          className="ml-auto mb-1.5 inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/75 px-3 py-1 text-xs font-bold text-foreground transition-colors hover:border-primary/50 hover:bg-primary/10 hover:text-primary"
+        >
+          <Mic className="h-3.5 w-3.5 text-primary" />
+          <span>Озвучка</span>
+        </Link>
       </div>
 
       {activeSection === 'ai' ? (
@@ -457,9 +467,15 @@ export function DictionaryExplorer({
                   <div className="divide-y divide-border/60">
                     {visibleWords.map((word) => {
                       const isExpanded = expandedSlug === word.slug;
+                      const paradigm = generateWordParadigm(
+                        word.lemma_lez,
+                        word.part_of_speech,
+                        word.grammar_notes_ru
+                      );
                       const hasDetails =
                         Boolean(word.grammar_notes_ru) ||
                         word.examples.length > 0 ||
+                        Boolean(paradigm) ||
                         Boolean(word.id);
 
                       return (
@@ -636,6 +652,39 @@ export function DictionaryExplorer({
                                         </p>
                                       </div>
                                     ))}
+                                  </div>
+                                )}
+
+                                {paradigm && (
+                                  <div className="rounded-2xl border border-border/70 bg-card/75 p-3">
+                                    <div className="mb-2 flex items-center justify-between gap-2">
+                                      <span className="text-[11px] font-extrabold uppercase tracking-wider text-foreground/85">
+                                        {paradigm.titleRu}
+                                      </span>
+                                      <span className="rounded-md bg-secondary px-2 py-0.5 text-[10px] font-semibold text-muted-foreground">
+                                        {paradigm.verifiedStem
+                                          ? 'Проверенная основа'
+                                          : 'Регулярная модель'}
+                                      </span>
+                                    </div>
+                                    <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 sm:grid-cols-3">
+                                      {paradigm.rows.map((row) => (
+                                        <div
+                                          key={row.labelRu}
+                                          className="flex flex-col rounded-xl bg-secondary/45 px-2.5 py-1.5"
+                                        >
+                                          <span className="text-[10px] font-semibold text-muted-foreground">
+                                            {row.labelRu}{' '}
+                                            <span className="opacity-75">
+                                              ({row.hintRu})
+                                            </span>
+                                          </span>
+                                          <span className="mt-0.5 text-xs font-extrabold text-foreground">
+                                            {row.formLez}
+                                          </span>
+                                        </div>
+                                      ))}
+                                    </div>
                                   </div>
                                 )}
 

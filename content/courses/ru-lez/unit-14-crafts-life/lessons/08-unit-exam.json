@@ -1,0 +1,145 @@
+{
+  "slug": "u14-l8-unit-exam",
+  "unit_slug": "unit-14-crafts-life",
+  "order_index": 8,
+  "title_ru": "Экзамен раздела: ремёсла, люди и быт гор",
+  "grammar_tip_ru": "Итоговый экзамен Модуля 14 проверяет названия мастеров, горного рельефа, родства и образных выражений.",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u14-exam-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-046",
+      "prompt_ru": "Экзамен · Как по-лезгински «кузнец»?",
+      "status": "published",
+      "payload": {
+        "question": "кузнец",
+        "options": [
+          "чатун устӀар",
+          "харат устӀар",
+          "цлан устӀар",
+          "нехирбан"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-exam-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Экзамен · Сопоставьте профессии и людей",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "устӀар",
+            "right": "мастер, умелец"
+          },
+          {
+            "left": "шаир",
+            "right": "поэт"
+          },
+          {
+            "left": "гъуьрчехъан",
+            "right": "охотник"
+          },
+          {
+            "left": "мирес",
+            "right": "родственник, родич"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-exam-ex3",
+      "order_index": 3,
+      "type": "word_input",
+      "word_slug": "v7-fp-adjective-061",
+      "prompt_ru": "Экзамен · Соберите фразу по-лезгински",
+      "status": "published",
+      "payload": {
+        "question_ru": "Мы знакомы",
+        "word_bank": [
+          "Чун",
+          "таниш",
+          "я",
+          "туш",
+          "шаир"
+        ],
+        "accepted_answers": [
+          "Чун таниш я",
+          "Чун таниш я."
+        ]
+      }
+    },
+    {
+      "slug": "u14-exam-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-053",
+      "prompt_ru": "Экзамен · Что означает «дагъдин хев»?",
+      "status": "published",
+      "payload": {
+        "question": "дагъдин хев",
+        "options": [
+          "кольцо на пальце",
+          "горный перевал",
+          "старый ковёр",
+          "детская сказка"
+        ],
+        "correct_index": 1
+      }
+    },
+    {
+      "slug": "u14-exam-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Экзамен · Сопоставьте предметы и выражения",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "гам",
+            "right": "ковёр"
+          },
+          {
+            "left": "тупӀал",
+            "right": "кольцо, перстень"
+          },
+          {
+            "left": "чарх",
+            "right": "скала"
+          },
+          {
+            "left": "капар ягъун",
+            "right": "аплодировать"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-exam-ex6",
+      "order_index": 6,
+      "type": "word_input",
+      "word_slug": "dict-v4-user-gam",
+      "prompt_ru": "Экзамен · Соберите финальное предложение",
+      "status": "published",
+      "payload": {
+        "question_ru": "В доме есть красивый ковёр",
+        "word_bank": [
+          "КӀвале",
+          "гуьрчег",
+          "гам",
+          "ава",
+          "чарх",
+          "авач"
+        ],
+        "accepted_answers": [
+          "КӀвале гуьрчег гам ава",
+          "КӀвале гуьрчег гам ава."
+        ]
+      }
+    }
+  ]
+}

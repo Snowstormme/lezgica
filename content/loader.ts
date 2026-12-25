@@ -27,6 +27,8 @@ import unit10Json from './courses/ru-lez/unit-10-wellbeing/unit.json';
 import unit11Json from './courses/ru-lez/unit-11-animals/unit.json';
 import unit12Json from './courses/ru-lez/unit-12-body/unit.json';
 import unit13Json from './courses/ru-lez/unit-13-adverbs-speech/unit.json';
+import unit14Json from './courses/ru-lez/unit-14-crafts-life/unit.json';
+import unit15Json from './courses/ru-lez/unit-15-verb-tenses/unit.json';
 
 import u01l01Json from './courses/ru-lez/unit-01-greetings/lessons/01-hello.json';
 import u01l02Json from './courses/ru-lez/unit-01-greetings/lessons/02-time-greetings.json';
@@ -132,6 +134,22 @@ import u13l05Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/05-quest
 import u13l06Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/06-particles-emphasis.json';
 import u13l07Json from './courses/ru-lez/unit-13-adverbs-speech/lessons/07-connectors-clauses.json';
 import u13l08ExamJson from './courses/ru-lez/unit-13-adverbs-speech/lessons/08-unit-exam.json';
+import u14l01Json from './courses/ru-lez/unit-14-crafts-life/lessons/01-village-masters.json';
+import u14l02Json from './courses/ru-lez/unit-14-crafts-life/lessons/02-shepherd-hunter-poet.json';
+import u14l03Json from './courses/ru-lez/unit-14-crafts-life/lessons/03-relatives-acquaintances.json';
+import u14l04Json from './courses/ru-lez/unit-14-crafts-life/lessons/04-house-carpet-ring.json';
+import u14l05Json from './courses/ru-lez/unit-14-crafts-life/lessons/05-mountain-passes.json';
+import u14l06Json from './courses/ru-lez/unit-14-crafts-life/lessons/06-promise-help-memory.json';
+import u14l07Json from './courses/ru-lez/unit-14-crafts-life/lessons/07-highland-wisdom.json';
+import u14l08ExamJson from './courses/ru-lez/unit-14-crafts-life/lessons/08-unit-exam.json';
+import u15l01Json from './courses/ru-lez/unit-15-verb-tenses/lessons/01-present-tense.json';
+import u15l02Json from './courses/ru-lez/unit-15-verb-tenses/lessons/02-past-tense-aorist.json';
+import u15l03Json from './courses/ru-lez/unit-15-verb-tenses/lessons/03-future-habitual.json';
+import u15l04Json from './courses/ru-lez/unit-15-verb-tenses/lessons/04-negation-prohibition.json';
+import u15l05Json from './courses/ru-lez/unit-15-verb-tenses/lessons/05-compound-verbs.json';
+import u15l06Json from './courses/ru-lez/unit-15-verb-tenses/lessons/06-time-markers-verbs.json';
+import u15l07Json from './courses/ru-lez/unit-15-verb-tenses/lessons/07-storytelling-practice.json';
+import u15l08ExamJson from './courses/ru-lez/unit-15-verb-tenses/lessons/08-unit-exam.json';
 
 import {
   type ContentBundle,
@@ -179,6 +197,8 @@ const RAW_UNIT_FILES: unknown[] = [
   unit11Json,
   unit12Json,
   unit13Json,
+  unit14Json,
+  unit15Json,
 ];
 
 const RAW_LESSON_FILES: unknown[] = [
@@ -286,6 +306,22 @@ const RAW_LESSON_FILES: unknown[] = [
   u13l06Json,
   u13l07Json,
   u13l08ExamJson,
+  u14l01Json,
+  u14l02Json,
+  u14l03Json,
+  u14l04Json,
+  u14l05Json,
+  u14l06Json,
+  u14l07Json,
+  u14l08ExamJson,
+  u15l01Json,
+  u15l02Json,
+  u15l03Json,
+  u15l04Json,
+  u15l05Json,
+  u15l06Json,
+  u15l07Json,
+  u15l08ExamJson,
 ];
 
 let cachedContentBundle: ContentBundle | null = null;

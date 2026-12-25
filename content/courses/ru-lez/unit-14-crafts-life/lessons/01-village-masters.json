@@ -1,0 +1,188 @@
+{
+  "slug": "u14-l1-village-masters",
+  "unit_slug": "unit-14-crafts-life",
+  "order_index": 1,
+  "title_ru": "Мастера горного аула",
+  "grammar_tip_ru": "Слово «устӀар» (мастер, умелец) образует названия традиционных ремёсел: «чатун устӀар» — кузнец (от «чат» — кузница), «харат устӀар» — плотник, «цлан устӀар» — каменщик.",
+  "status": "published",
+  "exercises": [
+    {
+      "slug": "u14-l1-ex1",
+      "order_index": 1,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-041",
+      "prompt_ru": "Как по-лезгински «мастер, умелец»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 1 · Мастер и кузнец",
+        "teach_note_ru": "«УстӀар» — любой искусный мастер; «чатун устӀар» — кузнец, работающий у горна.",
+        "teach_words": [
+          {
+            "lez": "устӀар",
+            "ru": "мастер, умелец",
+            "transcription_ru": "устӀа́р",
+            "example_lez": "Игит кьейила, тӀвар амукьда, устӀар кьейила — кар.",
+            "example_ru": "Герой умирает — имя остаётся, мастер умирает — остаётся дело."
+          },
+          {
+            "lez": "чатун устӀар",
+            "ru": "кузнец",
+            "transcription_ru": "чату́н устӀа́р"
+          }
+        ],
+        "question": "мастер, умелец",
+        "options": [
+          "устӀар",
+          "шаир",
+          "нехирбан",
+          "мирес"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l1-ex2",
+      "order_index": 2,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "устӀар",
+            "right": "мастер, умелец"
+          },
+          {
+            "left": "чатун устӀар",
+            "right": "кузнец"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l1-ex3",
+      "order_index": 3,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-046",
+      "prompt_ru": "Что означает по-лезгински «чатун устӀар»?",
+      "status": "published",
+      "payload": {
+        "question": "чатун устӀар",
+        "options": [
+          "кузнец",
+          "плотник",
+          "каменщик",
+          "поэт"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l1-ex4",
+      "order_index": 4,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-047",
+      "prompt_ru": "Как по-лезгински «плотник»?",
+      "status": "published",
+      "payload": {
+        "teach_title_ru": "Часть 2 · Плотник, каменщик и слесарь",
+        "teach_note_ru": "«Харат устӀар» работает с деревом, «цлан устӀар» возводит каменные стены («цал»), а «ракьун устӀар» — мастер по железу.",
+        "teach_words": [
+          {
+            "lez": "харат устӀар",
+            "ru": "плотник",
+            "transcription_ru": "хара́т устӀа́р"
+          },
+          {
+            "lez": "цлан устӀар",
+            "ru": "каменщик",
+            "transcription_ru": "цлан устӀа́р"
+          },
+          {
+            "lez": "ракьун устӀар",
+            "ru": "жестянщик, слесарь",
+            "transcription_ru": "ракьу́н устӀа́р"
+          }
+        ],
+        "question": "плотник",
+        "options": [
+          "харат устӀар",
+          "чатун устӀар",
+          "цлан устӀар",
+          "ракьун устӀар"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l1-ex5",
+      "order_index": 5,
+      "type": "matching",
+      "prompt_ru": "Сопоставьте изученные слова и перевод",
+      "status": "published",
+      "payload": {
+        "pairs": [
+          {
+            "left": "харат устӀар",
+            "right": "плотник"
+          },
+          {
+            "left": "цлан устӀар",
+            "right": "каменщик"
+          },
+          {
+            "left": "ракьун устӀар",
+            "right": "жестянщик, слесарь"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "u14-l1-ex6",
+      "order_index": 6,
+      "type": "multiple_choice",
+      "word_slug": "v7-fp-noun-048",
+      "prompt_ru": "Что означает по-лезгински «цлан устӀар»?",
+      "status": "published",
+      "payload": {
+        "question": "цлан устӀар",
+        "options": [
+          "каменщик",
+          "плотник",
+          "жестянщик",
+          "мастер"
+        ],
+        "correct_index": 0
+      }
+    },
+    {
+      "slug": "u14-l1-ex7",
+      "order_index": 7,
+      "type": "word_input",
+      "word_slug": "v7-fp-noun-041",
+      "prompt_ru": "Соберите фразу на лезгинском языке",
+      "status": "published",
+      "payload": {
+        "question_ru": "Мой брат хороший мастер",
+        "word_hints": {
+          "Мой": "Зи",
+          "брат": "стха",
+          "хороший": "хъсан",
+          "мастер": "устӀар"
+        },
+        "word_bank": [
+          "Зи",
+          "стха",
+          "хъсан",
+          "устӀар",
+          "я",
+          "шаир"
+        ],
+        "accepted_answers": [
+          "Зи стха хъсан устӀар я",
+          "Зи стха хъсан устӀар я."
+        ]
+      }
+    }
+  ]
+}

@@ -3,14 +3,16 @@ import {
   getPublishedUnitsWithLessons,
 } from '@/features/learning/queries';
 import { CoursePathMap } from '@/features/learning/components/course-path-map';
+import { LearnModeTabs } from '@/features/learning/components/learn-mode-tabs';
 import { UnitHeaderBanner } from '@/features/learning/components/unit-header-banner';
 import { LearnTwilightBackdrop } from '@/components/course/LearnTwilightBackdrop';
+import { loadStories } from '@/content/stories/loader';
 import { buildPageMetadata, getAbsoluteUrl } from '@/lib/seo';
 
 export const metadata = buildPageMetadata({
   title: 'Курс лезгинского языка — уроки и модули',
   description:
-    'Интерактивный курс лезгинского языка с нуля: 13 модулей и 104 урока — приветствия, семья, числа, прилагательные, быт, глаголы, эргатив, животные, тело и речь.',
+    'Интерактивный курс лезгинского языка с нуля: 15 модулей, 120 уроков и живые истории — приветствия, семья, числа, быт, животные, тело, ремёсла и времена глаголов.',
   path: '/learn',
   keywords: [
     'курс лезгинского языка',
@@ -29,7 +31,7 @@ export default async function UnitMapPage() {
     '@type': 'Course',
     name: 'Курс лезгинского языка с нуля',
     description:
-      'Пошаговые уроки лезгинского языка с нуля: 13 модулей и 104 урока для русскоязычных учеников.',
+      'Пошаговые уроки лезгинского языка с нуля: 15 модулей и 120 уроков для русскоязычных учеников.',
     provider: {
       '@type': 'Organization',
       name: 'Lezgica',
@@ -46,6 +48,12 @@ export default async function UnitMapPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(courseJsonLd) }}
       />
       <LearnTwilightBackdrop />
+      <div className="relative z-10">
+        <LearnModeTabs
+          storiesCount={loadStories().length}
+          unitsCount={units.length}
+        />
+      </div>
       <div className="relative z-10 space-y-10 md:space-y-6">
         {units.map((unit) => (
           <section

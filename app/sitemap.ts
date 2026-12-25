@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }> = [
     { path: '/', changeFrequency: 'weekly', priority: 1.0 },
     { path: '/learn', changeFrequency: 'weekly', priority: 0.95 },
+    { path: '/stories', changeFrequency: 'weekly', priority: 0.92 },
     { path: '/dictionary', changeFrequency: 'weekly', priority: 0.95 },
     { path: '/translate', changeFrequency: 'weekly', priority: 0.9 },
     { path: '/privacy', changeFrequency: 'monthly', priority: 0.3 },

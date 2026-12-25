@@ -58,7 +58,7 @@ export const slugSchema = z
 
 // Preserves original stored text verbatim without silent mutation (P3.2 BUG-06).
 // Normalized search/comparison forms are computed separately via `toCanonicalLezgiSearchForm()`.
-const lezgiTextSchema = z.string().min(1, 'Lezgi text cannot be empty');
+export const lezgiTextSchema = z.string().min(1, 'Lezgi text cannot be empty');
 
 export const wordExampleSeedSchema = z
   .object({

@@ -592,6 +592,25 @@ function loadStrictDatabaseCorpus(): {
     }
   }
 
+  // 2c. Original proprietary Lezgica conversational & tense corpus (Stories + free-sentence patterns)
+  const origCorpusPath = path.join(ROOT, 'content', 'ml', 'original-conversational-corpus.json');
+  if (fs.existsSync(origCorpusPath)) {
+    const oc = JSON.parse(fs.readFileSync(origCorpusPath, 'utf8')) as {
+      pairs?: Array<{ lez: string; ru: string; type?: string }>;
+    };
+    for (const p of oc.pairs ?? []) {
+      sentencePairCount++;
+      addPair(
+        {
+          ru: p.ru,
+          lez: p.lez,
+          source: 'phrasebook',
+        },
+        true
+      );
+    }
+  }
+
   // 3. Course units & lessons (teach_words, example sentences, word_input, matching)
   const coursesDir = path.join(ROOT, 'content', 'courses', 'ru-lez');
   for (const unitDir of fs.readdirSync(coursesDir).sort()) {
