@@ -13,6 +13,8 @@ export const storyCharacterSchema = z.object({
   name_ru: z.string().min(1),
   role_ru: z.string().min(1),
   accent: z.enum(['amber', 'emerald', 'sky', 'rose', 'violet']),
+  avatar_path: z.string().optional(),
+  side: z.enum(['left', 'right']).optional(),
 });
 
 export const storyBeatSchema = z.discriminatedUnion('kind', [

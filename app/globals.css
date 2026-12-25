@@ -728,3 +728,59 @@
 @media (prefers-reduced-motion: reduce) {
   .liquid-glass-pill { animation: none; }
 }
+
+/* Story messenger bubble animations (Style B) */
+@keyframes story-bubble-in-left {
+  0% {
+    opacity: 0;
+    transform: translate3d(-14px, 8px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes story-bubble-in-right {
+  0% {
+    opacity: 0;
+    transform: translate3d(14px, 8px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes story-typing-dot {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@keyframes story-avatar-pop {
+  0% { transform: scale(0.85); }
+  55% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+.animate-story-left {
+  animation: story-bubble-in-left 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-story-right {
+  animation: story-bubble-in-right 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-story-avatar {
+  animation: story-avatar-pop 340ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.story-typing-dot {
+  animation: story-typing-dot 900ms infinite ease-in-out;
+}

@@ -16,13 +16,17 @@
         "id": "bade",
         "name_ru": "Баде Зулейха",
         "role_ru": "хозяйка дома",
-        "accent": "amber"
+        "accent": "amber",
+        "avatar_path": "/images/stories/char-bade.webp",
+        "side": "left"
       },
       {
         "id": "rashid",
         "name_ru": "Рашид",
         "role_ru": "гость из города",
-        "accent": "sky"
+        "accent": "sky",
+        "avatar_path": "/images/stories/char-rashid.webp",
+        "side": "right"
       }
     ],
     "beats": [

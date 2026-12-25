@@ -9,12 +9,55 @@ import { markStoryCompletedInStorage } from './stories-shelf';
 import { cn } from '@/lib/utils';
 
 const ACCENT_AVATAR: Record<StoryCharacter['accent'], string> = {
-  amber: 'border-amber-400/50 bg-amber-500/20 text-amber-200',
-  emerald: 'border-emerald-400/50 bg-emerald-500/20 text-emerald-200',
-  sky: 'border-sky-400/50 bg-sky-500/20 text-sky-200',
-  rose: 'border-rose-400/50 bg-rose-500/20 text-rose-200',
-  violet: 'border-violet-400/50 bg-violet-500/20 text-violet-200',
+  amber: 'border-amber-400/50 bg-amber-500/20 text-amber-700 dark:text-amber-200',
+  emerald: 'border-emerald-400/50 bg-emerald-500/20 text-emerald-700 dark:text-emerald-200',
+  sky: 'border-sky-400/50 bg-sky-500/20 text-sky-700 dark:text-sky-200',
+  rose: 'border-rose-400/50 bg-rose-500/20 text-rose-700 dark:text-rose-200',
+  violet: 'border-violet-400/50 bg-violet-500/20 text-violet-700 dark:text-violet-200',
 };
+
+function CharacterAvatar({
+  speaker,
+  isHappy = false,
+}: {
+  speaker?: StoryCharacter;
+  isHappy?: boolean;
+}) {
+  if (speaker?.avatar_path) {
+    return (
+      <div
+        className={cn(
+          'relative h-12 w-12 shrink-0 overflow-hidden rounded-full border-2 border-border bg-[#F8F6F2] shadow-sm transition-transform',
+          isHappy ? 'animate-story-avatar ring-2 ring-emerald-500/60' : 'animate-story-avatar'
+        )}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={speaker.avatar_path}
+          alt={speaker.name_ru}
+          className="h-full w-full object-cover"
+        />
+      </div>
+    );
+  }
+
+  const initials = (speaker?.name_ru ?? 'Г')
+    .split(' ')
+    .map((w) => w[0])
+    .join('')
+    .slice(0, 2);
+
+  return (
+    <div
+      className={cn(
+        'flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 text-xs font-black',
+        speaker ? ACCENT_AVATAR[speaker.accent] : ACCENT_AVATAR.amber
+      )}
+    >
+      {initials}
+    </div>
+  );
+}
 
 function TokenLine({
   tokens,
@@ -40,8 +83,8 @@ function TokenLine({
               className={cn(
                 'rounded-lg border-b-2 border-dotted px-1 py-0.5 text-[16px] font-bold transition-colors',
                 isOpen
-                  ? 'border-amber-400 bg-amber-400/20 text-amber-200'
-                  : 'border-slate-400/50 text-foreground hover:border-primary hover:bg-primary/10'
+                  ? 'border-primary bg-primary/15 text-primary'
+                  : 'border-muted-foreground/45 text-foreground hover:border-primary hover:bg-primary/10'
               )}
             >
               {tok.lez}
@@ -49,13 +92,11 @@ function TokenLine({
             {isOpen && (
               <span
                 role="tooltip"
-                className="absolute bottom-full left-1/2 z-30 mb-2 w-max max-w-[230px] -translate-x-1/2 rounded-xl border border-white/20 bg-[#0F1B33] px-3 py-2 text-left text-xs text-white shadow-[0_12px_28px_rgba(0,0,0,0.55)]"
+                className="absolute bottom-full left-1/2 z-30 mb-2 w-max max-w-[230px] -translate-x-1/2 rounded-xl border border-border bg-foreground px-3 py-2 text-left text-xs text-background shadow-lg"
               >
-                <span className="block font-extrabold text-amber-300">
-                  {tok.ru}
-                </span>
+                <span className="block font-extrabold">{tok.ru}</span>
                 {tok.tr && (
-                  <span className="mt-0.5 block text-[11px] text-slate-300">
+                  <span className="mt-0.5 block text-[11px] opacity-80">
                     [{tok.tr}]
                   </span>
                 )}
@@ -70,6 +111,7 @@ function TokenLine({
 
 export function StoryRunner({ story }: { story: StorySeed }) {
   const [visibleCount, setVisibleCount] = useState(1);
+  const [typingSpeakerId, setTypingSpeakerId] = useState<string | null>(null);
   const [activeTokenKey, setActiveTokenKey] = useState<string | null>(null);
   const [revealedTranslations, setRevealedTranslations] = useState<Record<string, boolean>>({});
   const [mcSelected, setMcSelected] = useState<Record<string, number>>({});
@@ -87,15 +129,21 @@ export function StoryRunner({ story }: { story: StorySeed }) {
     return map;
   }, [story.characters]);
 
-  // Deterministic shuffled right-hand column for match_pairs beats
+  // Determine left vs right side per character (default alternating by character index)
+  const sideByCharId = useMemo(() => {
+    const map = new Map<string, 'left' | 'right'>();
+    story.characters.forEach((c, idx) => {
+      map.set(c.id, c.side ?? (idx % 2 === 0 ? 'left' : 'right'));
+    });
+    return map;
+  }, [story.characters]);
+
   const shuffledRuByBeat = useMemo(() => {
     const map: Record<string, string[]> = {};
     for (const b of story.beats) {
       if (b.kind === 'match_pairs') {
         const items = b.pairs.map((p) => p.ru);
-        // Deterministic rotation/interleave so SSR & CSR match identically
         map[b.id] = items.map((_, i) => items[(i * 3 + 1) % items.length]!);
-        // Fallback if length is multiple of 3: simple reverse-swap
         if (new Set(map[b.id]).size !== items.length) {
           map[b.id] = [...items].reverse();
         }
@@ -106,11 +154,12 @@ export function StoryRunner({ story }: { story: StorySeed }) {
 
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
-  }, [visibleCount, isFinished]);
+  }, [visibleCount, typingSpeakerId, isFinished]);
 
   const currentBeat = story.beats[visibleCount - 1];
 
   const isCurrentBeatResolved = (() => {
+    if (typingSpeakerId) return false;
     if (!currentBeat) return true;
     if (currentBeat.kind === 'narration' || currentBeat.kind === 'dialogue') {
       return true;
@@ -129,8 +178,19 @@ export function StoryRunner({ story }: { story: StorySeed }) {
 
   function handleAdvance() {
     setActiveTokenKey(null);
+    if (typingSpeakerId) return;
+
     if (visibleCount < story.beats.length) {
-      setVisibleCount((c) => c + 1);
+      const nextBeat = story.beats[visibleCount];
+      if (nextBeat?.kind === 'dialogue') {
+        setTypingSpeakerId(nextBeat.speaker_id);
+        window.setTimeout(() => {
+          setTypingSpeakerId(null);
+          setVisibleCount((c) => c + 1);
+        }, 280);
+      } else {
+        setVisibleCount((c) => c + 1);
+      }
     } else {
       markStoryCompletedInStorage(story.slug);
       setIsFinished(true);
@@ -154,7 +214,10 @@ export function StoryRunner({ story }: { story: StorySeed }) {
             <X className="h-4 w-4" />
           </Link>
           <div className="h-3 flex-1 overflow-hidden rounded-full bg-secondary">
-            <div className="h-full rounded-full bg-primary transition-all duration-300" style={{ width: `${progressPct}%` }} />
+            <div
+              className="h-full rounded-full bg-primary transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
           </div>
           <span className="shrink-0 text-xs font-extrabold text-muted-foreground">
             {visibleCount}/{story.beats.length}
@@ -179,7 +242,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
               {story.title_ru}
             </h1>
             <p className="mt-0.5 text-xs text-muted-foreground">
-              Нажимайте на слова с пунктиром, чтобы увидеть перевод и произношение.
+              Нажимайте на слова с пунктиром, чтобы увидеть перевод.
             </p>
           </div>
         </div>
@@ -192,7 +255,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
               return (
                 <div
                   key={beat.id}
-                  className="rounded-2xl border border-border/80 bg-secondary/35 px-4 py-3.5"
+                  className="animate-story-left rounded-2xl border border-border/80 bg-secondary/45 px-4 py-3.5"
                 >
                   <div className="mb-1.5 flex items-center justify-between gap-2">
                     <span className="text-[11px] font-extrabold uppercase tracking-wider text-muted-foreground">
@@ -232,26 +295,35 @@ export function StoryRunner({ story }: { story: StorySeed }) {
 
             if (beat.kind === 'dialogue') {
               const speaker = charById.get(beat.speaker_id);
+              const side = sideByCharId.get(beat.speaker_id) ?? 'left';
+              const isRight = side === 'right';
               const showRu = Boolean(revealedTranslations[beat.id]);
-              const initials = (speaker?.name_ru ?? 'Г')
-                .split(' ')
-                .map((w) => w[0])
-                .join('')
-                .slice(0, 2);
 
               return (
-                <div key={beat.id} className="flex items-start gap-3">
+                <div
+                  key={beat.id}
+                  className={cn(
+                    'flex items-end gap-2.5',
+                    isRight ? 'flex-row-reverse animate-story-right' : 'animate-story-left'
+                  )}
+                >
+                  <CharacterAvatar speaker={speaker} />
+
                   <div
                     className={cn(
-                      'mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border text-xs font-black',
-                      speaker ? ACCENT_AVATAR[speaker.accent] : ACCENT_AVATAR.amber
+                      'min-w-0 max-w-[82%] flex-1 rounded-2xl border-2 px-4 py-3 shadow-sm',
+                      isRight
+                        ? 'rounded-br-sm border-primary/35 bg-primary/10 dark:bg-primary/15'
+                        : 'rounded-bl-sm border-border bg-card'
                     )}
                   >
-                    {initials}
-                  </div>
-                  <div className="min-w-0 flex-1 rounded-2xl rounded-tl-sm border border-border bg-card px-4 py-3 shadow-sm">
                     <div className="mb-1 flex items-center justify-between gap-2">
-                      <span className="text-xs font-extrabold text-foreground/90">
+                      <span
+                        className={cn(
+                          'text-xs font-extrabold',
+                          isRight ? 'text-primary' : 'text-foreground/85'
+                        )}
+                      >
                         {speaker?.name_ru ?? beat.speaker_id}
                       </span>
                       <div className="flex items-center gap-1.5">
@@ -293,7 +365,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
               return (
                 <div
                   key={beat.id}
-                  className="space-y-3 rounded-2xl border-2 border-border bg-card p-4"
+                  className="animate-story-left space-y-3 rounded-2xl border-2 border-border bg-card p-4"
                 >
                   <p className="text-xs font-extrabold uppercase tracking-wider text-primary">
                     Проверка понимания
@@ -312,12 +384,12 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                             setMcSelected((prev) => ({ ...prev, [beat.id]: idx }))
                           }
                           className={cn(
-                            'w-full rounded-xl border-2 px-3.5 py-2.5 text-left text-xs font-bold transition-all',
+                            'w-full rounded-xl border-2 border-b-4 px-3.5 py-2.5 text-left text-xs font-bold transition-all active:translate-y-[1px]',
                             solved && isRight
                               ? 'border-emerald-500 bg-emerald-500/15 text-foreground'
                               : isPicked && !isRight
                                 ? 'border-rose-500 bg-rose-500/15 text-foreground'
-                                : 'border-border bg-card hover:border-primary/50'
+                                : 'border-border bg-background hover:border-primary/50'
                           )}
                         >
                           {opt}
@@ -343,63 +415,73 @@ export function StoryRunner({ story }: { story: StorySeed }) {
             if (beat.kind === 'fill_blank') {
               const chosen = blankSelected[beat.id];
               const solved = chosen === beat.correct_index;
-              const speaker = beat.speaker_id ? charById.get(beat.speaker_id) : null;
+              const speaker = beat.speaker_id ? charById.get(beat.speaker_id) : undefined;
+              const side = beat.speaker_id ? (sideByCharId.get(beat.speaker_id) ?? 'left') : 'left';
+              const isRight = side === 'right';
+
               return (
                 <div
                   key={beat.id}
-                  className="space-y-3 rounded-2xl border-2 border-primary/35 bg-primary/5 p-4"
-                >
-                  <p className="text-xs font-extrabold text-primary">
-                    {speaker ? `${speaker.name_ru} отвечает:` : 'Дополните фразу'}
-                  </p>
-                  <p className="text-xs font-semibold text-muted-foreground">
-                    {beat.prompt_ru}
-                  </p>
-                  <div className="rounded-xl border border-border bg-card px-3.5 py-3 text-[15px] font-bold text-foreground">
-                    {beat.before_lez}{' '}
-                    <span
-                      className={cn(
-                        'inline-block min-w-[78px] rounded-lg border-2 px-2.5 py-0.5 text-center',
-                        solved
-                          ? 'border-emerald-500 bg-emerald-500/15 text-emerald-500'
-                          : 'border-dashed border-primary/60 text-primary'
-                      )}
-                    >
-                      {solved ? beat.options_lez[beat.correct_index] : '___'}
-                    </span>{' '}
-                    {beat.after_lez}
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {beat.options_lez.map((opt, idx) => {
-                      const isPicked = chosen === idx;
-                      const isRight = idx === beat.correct_index;
-                      return (
-                        <button
-                          key={opt}
-                          type="button"
-                          disabled={solved}
-                          onClick={() =>
-                            setBlankSelected((prev) => ({ ...prev, [beat.id]: idx }))
-                          }
-                          className={cn(
-                            'rounded-xl border-2 border-b-4 px-4 py-2 text-sm font-extrabold transition-all',
-                            solved && isRight
-                              ? 'border-emerald-500 bg-emerald-500/20 text-emerald-500'
-                              : isPicked && !isRight
-                                ? 'border-rose-500 bg-rose-500/15 text-rose-500'
-                                : 'border-border bg-card hover:border-primary/60'
-                          )}
-                        >
-                          {opt}
-                        </button>
-                      );
-                    })}
-                  </div>
-                  {solved && (
-                    <p className="text-xs font-semibold text-emerald-500">
-                      Верно! «{beat.translation_ru}»
-                    </p>
+                  className={cn(
+                    'flex items-end gap-2.5',
+                    isRight ? 'flex-row-reverse animate-story-right' : 'animate-story-left'
                   )}
+                >
+                  {speaker && <CharacterAvatar speaker={speaker} isHappy={solved} />}
+
+                  <div className="min-w-0 flex-1 space-y-3 rounded-2xl border-2 border-primary/35 bg-card p-4 shadow-sm">
+                    <p className="text-xs font-extrabold text-primary">
+                      {speaker ? `${speaker.name_ru} отвечает:` : 'Дополните фразу'}
+                    </p>
+                    <p className="text-xs font-semibold text-muted-foreground">
+                      {beat.prompt_ru}
+                    </p>
+                    <div className="rounded-xl border border-border bg-secondary/40 px-3.5 py-3 text-[15px] font-bold text-foreground">
+                      {beat.before_lez}{' '}
+                      <span
+                        className={cn(
+                          'inline-block min-w-[78px] rounded-lg border-2 px-2.5 py-0.5 text-center transition-colors',
+                          solved
+                            ? 'border-emerald-500 bg-emerald-500/15 text-emerald-600 dark:text-emerald-400'
+                            : 'border-dashed border-primary/60 text-primary'
+                        )}
+                      >
+                        {solved ? beat.options_lez[beat.correct_index] : '___'}
+                      </span>{' '}
+                      {beat.after_lez}
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {beat.options_lez.map((opt, idx) => {
+                        const isPicked = chosen === idx;
+                        const isOptRight = idx === beat.correct_index;
+                        return (
+                          <button
+                            key={opt}
+                            type="button"
+                            disabled={solved}
+                            onClick={() =>
+                              setBlankSelected((prev) => ({ ...prev, [beat.id]: idx }))
+                            }
+                            className={cn(
+                              'rounded-xl border-2 border-b-4 px-4 py-2 text-sm font-extrabold transition-all active:translate-y-[1px]',
+                              solved && isOptRight
+                                ? 'border-emerald-500 bg-emerald-500/20 text-emerald-600 dark:text-emerald-400'
+                                : isPicked && !isOptRight
+                                  ? 'border-rose-500 bg-rose-500/15 text-rose-500'
+                                  : 'border-border bg-background hover:border-primary/60'
+                            )}
+                          >
+                            {opt}
+                          </button>
+                        );
+                      })}
+                    </div>
+                    {solved && (
+                      <p className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+                        Верно! «{beat.translation_ru}»
+                      </p>
+                    )}
+                  </div>
                 </div>
               );
             }
@@ -415,9 +497,9 @@ export function StoryRunner({ story }: { story: StorySeed }) {
               return (
                 <div
                   key={beat.id}
-                  className="space-y-3 rounded-2xl border-2 border-emerald-500/35 bg-emerald-500/5 p-4"
+                  className="animate-story-left space-y-3 rounded-2xl border-2 border-border bg-card p-4"
                 >
-                  <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-500">
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
                     Словарь истории
                   </p>
                   <p className="text-sm font-extrabold text-foreground">{beat.prompt_ru}</p>
@@ -433,12 +515,12 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                             disabled={isDone}
                             onClick={() => setPickedLez(isPicked ? null : p.lez)}
                             className={cn(
-                              'w-full rounded-xl border-2 px-3 py-2.5 text-center text-sm font-extrabold transition-all',
+                              'w-full rounded-xl border-2 border-b-4 px-3 py-2.5 text-center text-sm font-extrabold transition-all',
                               isDone
-                                ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-500 opacity-70'
+                                ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-70 dark:text-emerald-400'
                                 : isPicked
-                                  ? 'border-amber-400 bg-amber-400/20 text-foreground'
-                                  : 'border-border bg-card hover:border-primary/50'
+                                  ? 'border-primary bg-primary/15 text-foreground'
+                                  : 'border-border bg-background hover:border-primary/50'
                             )}
                           >
                             {p.lez}
@@ -469,12 +551,12 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                               }
                             }}
                             className={cn(
-                              'w-full rounded-xl border-2 px-3 py-2.5 text-center text-xs font-bold transition-all',
+                              'w-full rounded-xl border-2 border-b-4 px-3 py-2.5 text-center text-xs font-bold transition-all',
                               isDone
-                                ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-500 opacity-70'
+                                ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-70 dark:text-emerald-400'
                                 : isWrong
                                   ? 'border-rose-500 bg-rose-500/20 text-rose-500'
-                                  : 'border-border bg-card hover:border-primary/50'
+                                  : 'border-border bg-background hover:border-primary/50'
                             )}
                           >
                             {ru}
@@ -489,6 +571,40 @@ export function StoryRunner({ story }: { story: StorySeed }) {
 
             return null;
           })}
+
+          {/* Animated Typing Indicator Bubble (Style B) */}
+          {typingSpeakerId && (() => {
+            const sp = charById.get(typingSpeakerId);
+            const isRight = (sideByCharId.get(typingSpeakerId) ?? 'left') === 'right';
+            return (
+              <div
+                className={cn(
+                  'flex items-end gap-2.5',
+                  isRight ? 'flex-row-reverse animate-story-right' : 'animate-story-left'
+                )}
+              >
+                <CharacterAvatar speaker={sp} />
+                <div
+                  className={cn(
+                    'inline-flex items-center gap-1.5 rounded-2xl border-2 px-4 py-3',
+                    isRight
+                      ? 'rounded-br-sm border-primary/30 bg-primary/10'
+                      : 'rounded-bl-sm border-border bg-card'
+                  )}
+                >
+                  <span className="story-typing-dot h-2 w-2 rounded-full bg-muted-foreground" />
+                  <span
+                    className="story-typing-dot h-2 w-2 rounded-full bg-muted-foreground"
+                    style={{ animationDelay: '150ms' }}
+                  />
+                  <span
+                    className="story-typing-dot h-2 w-2 rounded-full bg-muted-foreground"
+                    style={{ animationDelay: '300ms' }}
+                  />
+                </div>
+              </div>
+            );
+          })()}
         </div>
 
         {/* Completion Card */}
