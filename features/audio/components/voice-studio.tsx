@@ -63,7 +63,9 @@ function blobToDataUrl(blob: Blob): Promise<string> {
   });
 }
 
-export function VoiceStudio({ words }: { words: StudioWordItem[] }) {
+export function VoiceStudio({ words: initialWords = [] }: { words?: StudioWordItem[] }) {
+  const [words, setWords] = useState<StudioWordItem[]>(initialWords);
+  const [isLoadingWords, setIsLoadingWords] = useState(initialWords.length === 0);
   const [filter, setFilter] = useState<StudioFilter>('course');
   const [query, setQuery] = useState('');
   const [clipsByKey, setClipsByKey] = useState<Map<string, NativeAudioClip>>(
@@ -88,11 +90,18 @@ export function VoiceStudio({ words }: { words: StudioWordItem[] }) {
   }
 
   useEffect(() => {
+    if (initialWords.length === 0) {
+      fetch('/data/studio-words.json')
+        .then((r) => r.json())
+        .then((data: StudioWordItem[]) => setWords(data))
+        .catch(() => setErrorMsg('Не удалось загрузить список слов.'))
+        .finally(() => setIsLoadingWords(false));
+    }
     void refreshClips();
     return () => {
       streamRef.current?.getTracks().forEach((t) => t.stop());
     };
-  }, []);
+  }, [initialWords.length]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -449,7 +458,13 @@ export function VoiceStudio({ words }: { words: StudioWordItem[] }) {
           );
         })}
 
-        {filtered.length === 0 && (
+        {isLoadingWords && (
+          <div className="p-8 text-center text-xs font-semibold text-muted-foreground">
+            Загрузка словаря студии...
+          </div>
+        )}
+
+        {!isLoadingWords && filtered.length === 0 && (
           <div className="p-8 text-center text-xs font-semibold text-muted-foreground">
             По выбранному фильтру слов не найдено.
           </div>
