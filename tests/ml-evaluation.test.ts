@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import rawModel from '@/content/ml/lezgi-mt-model.json';
 import independentTestSet from '@/content/ml/benchmarks/independent-test-set.json';
-import { runDatabaseMlTranslation } from '@/features/ai/ml-engine';
+import {
+  runDatabaseMlTranslation,
+  setCorpusEmbeddings,
+} from '@/features/ai/ml-engine';
 import {
   checkSplitLeakage,
   computeCorpusBleu4,
@@ -11,6 +14,10 @@ import {
 import type { SerializedLezgiMlModel } from '@/features/ai/ml-types';
 
 describe('Zero-leakage ML evaluation, metrics & LEZ->RU SVO decoding (P0/P1)', () => {
+  setCorpusEmbeddings(
+    (rawModel as unknown as SerializedLezgiMlModel).corpusRuEmbB64,
+    (rawModel as unknown as SerializedLezgiMlModel).corpusLezEmbB64
+  );
   it('computes accurate BLEU-4, chrF++, and Token F1 metrics', () => {
     const perfect = [{ reference: 'Заз къайи яд кӀанзава', hypothesis: 'Заз къайи яд кӀанзава' }];
     expect(computeCorpusBleu4(perfect)).toBe(100);

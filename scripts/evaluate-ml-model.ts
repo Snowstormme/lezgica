@@ -1,7 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import rawModel from '../content/ml/lezgi-mt-model.json';
-import { runDatabaseMlTranslation } from '../features/ai/ml-engine';
+import {
+  runDatabaseMlTranslation,
+  setCorpusEmbeddings,
+} from '../features/ai/ml-engine';
 import {
   checkSplitLeakage,
   evaluateDirectionSamples,
@@ -14,6 +17,10 @@ import { extractSubwordFeatures, normalizeMlText } from '../features/ai/ml-text'
 import type { SerializedLezgiMlModel } from '../features/ai/ml-types';
 
 const ROOT = process.cwd();
+setCorpusEmbeddings(
+  (rawModel as unknown as SerializedLezgiMlModel).corpusRuEmbB64,
+  (rawModel as unknown as SerializedLezgiMlModel).corpusLezEmbB64
+);
 const TEST_SET_PATH = path.join(
   ROOT,
   'content',

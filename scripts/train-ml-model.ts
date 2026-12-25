@@ -1336,6 +1336,20 @@ function main() {
 
   fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
   fs.writeFileSync(OUT_PATH, JSON.stringify(artifact));
+  const runtimePath = path.join(ROOT, 'content', 'ml', 'lezgi-mt-runtime.json');
+  fs.writeFileSync(
+    runtimePath,
+    JSON.stringify({ ...artifact, corpusRuEmbB64: '', corpusLezEmbB64: '' })
+  );
+  const embPath = path.join(ROOT, 'content', 'ml', 'lezgi-mt-corpus-emb.json');
+  fs.writeFileSync(
+    embPath,
+    JSON.stringify({
+      embeddingDim: artifact.stats.embeddingDim,
+      corpusRuEmbB64: artifact.corpusRuEmbB64,
+      corpusLezEmbB64: artifact.corpusLezEmbB64,
+    })
+  );
   const statsPath = path.join(ROOT, 'content', 'ml', 'lezgi-mt-stats.json');
   fs.writeFileSync(
     statsPath,

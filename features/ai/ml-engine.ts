@@ -1,4 +1,4 @@
-import rawArtifact from '@/content/ml/lezgi-mt-model.json';
+import rawArtifact from '@/content/ml/lezgi-mt-runtime.json';
 import { lookupNumeralByQuery } from '@/features/shared/lezgi-numerals';
 import {
   extractSubwordFeatures,
@@ -48,6 +48,17 @@ interface HydratedRuntime {
 }
 
 let cachedRuntime: HydratedRuntime | null = null;
+
+/**
+ * Injects full corpus Int8 embeddings for offline evaluation and unit tests.
+ * In Cloudflare Workers production runtime, vector search runs via Supabase pgvector
+ * (`match_ml_corpus`) so the worker bundle omits ~640 KB of corpus embeddings.
+ */
+export function setCorpusEmbeddings(ruEmbB64: string, lezEmbB64: string): void {
+  model.corpusRuEmbB64 = ruEmbB64;
+  model.corpusLezEmbB64 = lezEmbB64;
+  cachedRuntime = null;
+}
 
 function decodeBase64Int8(b64: string): Int8Array {
   const buf = Buffer.from(b64, 'base64');

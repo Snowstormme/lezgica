@@ -1,8 +1,10 @@
 import { describe, expect, it, vi } from 'vitest';
+import corpusEmb from '@/content/ml/lezgi-mt-corpus-emb.json';
 import {
   getMlModelMetadata,
   runDatabaseMlTranslation,
   runDatabaseMlTranslationAsync,
+  setCorpusEmbeddings,
 } from '@/features/ai/ml-engine';
 import {
   respondAsAiTutor,
@@ -11,6 +13,7 @@ import {
 import { buildTutorGroundingContext } from '@/features/ai/tutor-llm';
 
 describe('Database-trained Lezgi ML translation model', () => {
+  setCorpusEmbeddings(corpusEmb.corpusRuEmbB64, corpusEmb.corpusLezEmbB64);
   it('loads trained weights exclusively derived from the 2446-word database corpus', () => {
     const meta = getMlModelMetadata();
     expect(meta.stats.dictionaryWords).toBe(2446);
