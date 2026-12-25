@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from '@/lib/i18n/routing';
-import { CheckCircle2, Eye, Sparkles, Trophy, X } from 'lucide-react';
+import { CheckCircle2, Eye, Trophy, X } from 'lucide-react';
 import type { StoryCharacter, StorySeed, StoryToken } from '@/content/stories/schema';
 import { AudioPlayerButton } from '@/features/shared/components/audio-player-button';
 import { markStoryCompletedInStorage } from './stories-shelf';
@@ -154,10 +154,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
             <X className="h-4 w-4" />
           </Link>
           <div className="h-3 flex-1 overflow-hidden rounded-full bg-secondary">
-            <div
-              className="h-full rounded-full bg-gradient-to-r from-amber-500 to-primary transition-all duration-300"
-              style={{ width: `${progressPct}%` }}
-            />
+            <div className="h-full rounded-full bg-primary transition-all duration-300" style={{ width: `${progressPct}%` }} />
           </div>
           <span className="shrink-0 text-xs font-extrabold text-muted-foreground">
             {visibleCount}/{story.beats.length}
@@ -167,8 +164,8 @@ export function StoryRunner({ story }: { story: StorySeed }) {
 
       {/* Story Title Card */}
       <div className="space-y-4">
-        <div className="flex items-center gap-3.5 rounded-3xl border border-border bg-card/85 p-4 shadow-sm">
-          <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#12203B] p-1.5">
+        <div className="flex items-center gap-3.5 rounded-2xl border-2 border-border bg-card p-4">
+          <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-secondary/75 p-1.5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={story.cover_diorama}
@@ -296,12 +293,11 @@ export function StoryRunner({ story }: { story: StorySeed }) {
               return (
                 <div
                   key={beat.id}
-                  className="space-y-3 rounded-2xl border-2 border-amber-500/35 bg-amber-500/5 p-4"
+                  className="space-y-3 rounded-2xl border-2 border-border bg-card p-4"
                 >
-                  <div className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-amber-500">
-                    <Sparkles className="h-3.5 w-3.5" />
-                    <span>Проверка понимания</span>
-                  </div>
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-primary">
+                    Проверка понимания
+                  </p>
                   <p className="text-sm font-extrabold text-foreground">{beat.prompt_ru}</p>
                   <div className="space-y-2">
                     {beat.options_ru.map((opt, idx) => {
@@ -497,24 +493,24 @@ export function StoryRunner({ story }: { story: StorySeed }) {
 
         {/* Completion Card */}
         {isFinished && (
-          <div className="rounded-3xl border-2 border-amber-400/50 bg-gradient-to-br from-[#13223F] to-[#1D2847] p-6 text-center text-white shadow-xl">
-            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-400/20 text-amber-300">
+          <div className="rounded-3xl border-2 border-b-4 border-border bg-card p-6 text-center shadow-sm">
+            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/15 text-primary">
               <Trophy className="h-7 w-7" />
             </div>
-            <h2 className="text-xl font-black">История прочитана!</h2>
-            <p className="mt-1 text-xs text-slate-300">
+            <h2 className="text-xl font-black text-foreground">История прочитана!</h2>
+            <p className="mt-1 text-xs text-muted-foreground">
               Вы прошли историю «{story.title_ru}» и заработали +{story.xp_reward} XP.
             </p>
             <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:justify-center">
               <Link
                 href="/stories"
-                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border-2 border-b-4 border-amber-600 bg-amber-400 px-6 py-2.5 text-xs font-black uppercase tracking-wider text-slate-950 transition-all hover:brightness-105"
+                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border-2 border-b-4 border-[#B92B1C] bg-primary px-6 py-2.5 text-xs font-black uppercase tracking-wider text-[#F8FAFC] transition-all hover:brightness-105"
               >
                 К списку историй
               </Link>
               <Link
                 href="/learn"
-                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border border-white/20 bg-white/10 px-6 py-2.5 text-xs font-extrabold uppercase tracking-wider text-white transition-all hover:bg-white/15"
+                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border-2 border-b-4 border-border bg-secondary px-6 py-2.5 text-xs font-extrabold uppercase tracking-wider text-foreground transition-all hover:bg-secondary/80"
               >
                 Вернуться к курсу
               </Link>
