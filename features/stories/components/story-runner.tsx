@@ -81,10 +81,10 @@ function TokenLine({
               type="button"
               onClick={() => onToggleToken(isOpen ? null : key)}
               className={cn(
-                'rounded-lg border-b-2 border-dotted px-1 py-0.5 text-[16px] font-bold transition-colors',
+                'rounded-md px-0.5 py-0.5 text-[16px] font-bold underline decoration-dotted decoration-2 underline-offset-[5px] transition-colors',
                 isOpen
-                  ? 'border-primary bg-primary/15 text-primary'
-                  : 'border-muted-foreground/45 text-foreground hover:border-primary hover:bg-primary/10'
+                  ? 'bg-primary/15 text-primary decoration-primary'
+                  : 'text-foreground decoration-muted-foreground/50 hover:bg-primary/10 hover:decoration-primary'
               )}
             >
               {tok.lez}
