@@ -202,7 +202,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
     : Math.round((visibleCount / story.beats.length) * 100);
 
   return (
-    <div className="flex min-h-[calc(100dvh-2rem)] flex-col justify-between pb-6">
+    <div className="flex min-h-[calc(100dvh-2rem)] flex-col pb-24">
       {/* Top Progress Header */}
       <header className="sticky top-0 z-20 -mx-4 mb-5 border-b border-border/70 bg-background/90 px-4 py-3 backdrop-blur-md">
         <div className="flex items-center gap-3">
@@ -226,7 +226,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
       </header>
 
       {/* Story Beats (clean start right below progress bar) */}
-      <div className="space-y-4">
+      <div className="flex-1 space-y-4">
         <div className="space-y-4">
           {story.beats.slice(0, visibleCount).map((beat) => {
             if (beat.kind === 'narration') {
@@ -645,28 +645,29 @@ export function StoryRunner({ story }: { story: StorySeed }) {
             </div>
           </div>
         )}
+        <div ref={bottomRef} className="h-2" />
       </div>
 
-      {/* Bottom Sticky Continue Button */}
+      {/* Fixed Bottom Action Bar — always pinned at the exact same position */}
       {!isFinished && (
-        <div className="sticky bottom-3 z-20 mt-6 pt-2">
-          <button
-            type="button"
-            disabled={!isCurrentBeatResolved}
-            onClick={handleAdvance}
-            className={cn(
-              'flex min-h-[52px] w-full items-center justify-center rounded-2xl border-2 border-b-4 px-6 py-3 text-sm font-black uppercase tracking-wider transition-all',
-              isCurrentBeatResolved
-                ? 'border-[#B92B1C] bg-primary text-white shadow-[0_10px_24px_rgba(240,78,55,0.35)] hover:brightness-105 active:translate-y-[2px] active:border-b-2'
-                : 'cursor-not-allowed border-border bg-secondary text-muted-foreground opacity-70'
-            )}
-          >
-            {visibleCount < story.beats.length ? 'Дальше' : 'Завершить историю'}
-          </button>
+        <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border/70 bg-background/95 py-3 backdrop-blur-md">
+          <div className="mx-auto w-full max-w-md px-4 md:max-w-2xl md:px-6">
+            <button
+              type="button"
+              disabled={!isCurrentBeatResolved}
+              onClick={handleAdvance}
+              className={cn(
+                'flex h-[52px] w-full items-center justify-center rounded-2xl border-2 border-b-4 px-6 text-sm font-black uppercase tracking-wider transition-colors',
+                isCurrentBeatResolved
+                  ? 'border-[#B92B1C] bg-primary text-white shadow-[0_8px_20px_rgba(240,78,55,0.28)] hover:brightness-105 active:brightness-95'
+                  : 'cursor-not-allowed border-border bg-secondary text-muted-foreground opacity-70'
+              )}
+            >
+              {visibleCount < story.beats.length ? 'Дальше' : 'Завершить историю'}
+            </button>
+          </div>
         </div>
       )}
-
-      <div ref={bottomRef} />
     </div>
   );
 }
