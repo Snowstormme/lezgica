@@ -225,29 +225,8 @@ export function StoryRunner({ story }: { story: StorySeed }) {
         </div>
       </header>
 
-      {/* Story Title Card */}
+      {/* Story Beats (clean start right below progress bar) */}
       <div className="space-y-4">
-        <div className="flex items-center gap-3.5 rounded-2xl border-2 border-border bg-card p-4">
-          <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-secondary/75 p-1.5">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={story.cover_diorama}
-              alt={story.title_ru}
-              className="h-full w-full object-contain"
-            />
-          </div>
-          <div className="min-w-0">
-            <p className="text-xs font-extrabold text-primary">{story.title_lez}</p>
-            <h1 className="text-lg font-black leading-tight text-foreground">
-              {story.title_ru}
-            </h1>
-            <p className="mt-0.5 text-xs text-muted-foreground">
-              Нажимайте на слова с пунктиром, чтобы увидеть перевод.
-            </p>
-          </div>
-        </div>
-
-        {/* Progressive Story Beats */}
         <div className="space-y-4">
           {story.beats.slice(0, visibleCount).map((beat) => {
             if (beat.kind === 'narration') {
@@ -503,8 +482,8 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                     Словарь истории
                   </p>
                   <p className="text-sm font-extrabold text-foreground">{beat.prompt_ru}</p>
-                  <div className="grid grid-cols-2 gap-2.5">
-                    <div className="space-y-2">
+                  <div className="grid grid-cols-2 items-stretch gap-2.5">
+                    <div className="grid auto-rows-fr gap-2">
                       {beat.pairs.map((p) => {
                         const isDone = doneSet.has(p.lez);
                         const isPicked = pickedLez === p.lez;
@@ -515,7 +494,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                             disabled={isDone}
                             onClick={() => setPickedLez(isPicked ? null : p.lez)}
                             className={cn(
-                              'w-full rounded-xl border-2 border-b-4 px-3 py-2.5 text-center text-sm font-extrabold transition-all',
+                              'flex min-h-[52px] w-full items-center justify-center rounded-xl border-2 border-b-4 px-3 py-2 text-center text-sm font-extrabold leading-tight transition-all',
                               isDone
                                 ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-70 dark:text-emerald-400'
                                 : isPicked
@@ -528,7 +507,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                         );
                       })}
                     </div>
-                    <div className="space-y-2">
+                    <div className="grid auto-rows-fr gap-2">
                       {ruItems.map((ru) => {
                         const isDone = matchedRuSet.has(ru);
                         const isWrong = wrongPairFlash === `${beat.id}:${ru}`;
@@ -551,7 +530,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                               }
                             }}
                             className={cn(
-                              'w-full rounded-xl border-2 border-b-4 px-3 py-2.5 text-center text-xs font-bold transition-all',
+                              'flex min-h-[52px] w-full items-center justify-center rounded-xl border-2 border-b-4 px-3 py-2 text-center text-xs font-bold leading-tight transition-all',
                               isDone
                                 ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-70 dark:text-emerald-400'
                                 : isWrong
@@ -607,26 +586,59 @@ export function StoryRunner({ story }: { story: StorySeed }) {
           })()}
         </div>
 
-        {/* Completion Card */}
+        {/* High-craft Celebration Card */}
         {isFinished && (
-          <div className="rounded-3xl border-2 border-b-4 border-border bg-card p-6 text-center shadow-sm">
-            <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/15 text-primary">
-              <Trophy className="h-7 w-7" />
+          <div className="animate-story-celebrate relative overflow-hidden rounded-3xl border-2 border-b-4 border-border bg-card p-6 text-center shadow-sm">
+            <div className="relative mx-auto mb-4 flex h-16 w-16 items-center justify-center">
+              {/* Confetti burst */}
+              {[
+                { tx: '-58px', ty: '-44px', rot: '-120deg', color: 'bg-amber-400' },
+                { tx: '58px', ty: '-48px', rot: '130deg', color: 'bg-primary' },
+                { tx: '-68px', ty: '12px', rot: '-190deg', color: 'bg-emerald-400' },
+                { tx: '68px', ty: '16px', rot: '175deg', color: 'bg-sky-400' },
+                { tx: '-34px', ty: '-66px', rot: '-85deg', color: 'bg-primary' },
+                { tx: '36px', ty: '-64px', rot: '95deg', color: 'bg-amber-400' },
+                { tx: '-42px', ty: '48px', rot: '140deg', color: 'bg-amber-300' },
+                { tx: '44px', ty: '46px', rot: '-150deg', color: 'bg-emerald-400' },
+              ].map((c, idx) => (
+                <span
+                  key={idx}
+                  aria-hidden="true"
+                  className={cn(
+                    'story-confetti-piece pointer-events-none absolute h-2.5 w-2.5 rounded-sm',
+                    c.color
+                  )}
+                  style={
+                    {
+                      '--tx': c.tx,
+                      '--ty': c.ty,
+                      '--rot': c.rot,
+                    } as React.CSSProperties
+                  }
+                />
+              ))}
+              <div className="animate-story-trophy relative z-10 flex h-16 w-16 items-center justify-center rounded-2xl border-2 border-amber-400/45 bg-amber-400/15 text-amber-500 shadow-[0_10px_24px_-6px_rgba(245,158,11,0.4)]">
+                <Trophy className="h-8 w-8" />
+              </div>
             </div>
-            <h2 className="text-xl font-black text-foreground">История прочитана!</h2>
+
+            <div className="animate-story-xp inline-flex items-center rounded-full border border-amber-400/40 bg-amber-400/15 px-3 py-1 text-xs font-black text-amber-600 dark:text-amber-300">
+              +{story.xp_reward} XP
+            </div>
+            <h2 className="mt-2.5 text-xl font-black text-foreground">История прочитана!</h2>
             <p className="mt-1 text-xs text-muted-foreground">
-              Вы прошли историю «{story.title_ru}» и заработали +{story.xp_reward} XP.
+              Отличная работа — вы прошли диалог «{story.title_ru}».
             </p>
             <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:justify-center">
               <Link
                 href="/stories"
-                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border-2 border-b-4 border-[#B92B1C] bg-primary px-6 py-2.5 text-xs font-black uppercase tracking-wider text-[#F8FAFC] transition-all hover:brightness-105"
+                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border-2 border-b-4 border-[#B92B1C] bg-primary px-6 py-2.5 text-xs font-black uppercase tracking-wider text-[#F8FAFC] transition-all hover:brightness-105 active:translate-y-[2px] active:border-b-2"
               >
                 К списку историй
               </Link>
               <Link
                 href="/learn"
-                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border-2 border-b-4 border-border bg-secondary px-6 py-2.5 text-xs font-extrabold uppercase tracking-wider text-foreground transition-all hover:bg-secondary/80"
+                className="inline-flex min-h-[46px] items-center justify-center rounded-2xl border-2 border-b-4 border-border bg-secondary px-6 py-2.5 text-xs font-extrabold uppercase tracking-wider text-foreground transition-all hover:bg-secondary/80 active:translate-y-[2px] active:border-b-2"
               >
                 Вернуться к курсу
               </Link>
