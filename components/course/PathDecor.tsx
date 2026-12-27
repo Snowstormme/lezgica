@@ -103,6 +103,54 @@ function sunRays(cx: number, cy: number, r1: number, rLong: number, rShort: numb
   }).join(" ");
 }
 
+export function StandaloneDiorama({
+  kind,
+  phase = 0,
+  className,
+}: {
+  kind: string;
+  phase?: 0 | 1 | 2 | 3;
+  className?: string;
+}) {
+  const time = useTimeOfDay();
+  const night = time === "night";
+  const phaseCls = phase > 0 ? ` ld-phase-${phase}` : "";
+
+  if (!DIORAMA_ASSETS.has(kind)) return null;
+
+  return (
+    <svg
+      viewBox="-56 -58 112 112"
+      className={className}
+      data-time={night ? "night" : "day"}
+      aria-hidden="true"
+    >
+      <g className="ld-scene" data-time={night ? "night" : "day"}>
+        <ellipse
+          cx="0"
+          cy="42"
+          rx="27"
+          ry="4.8"
+          fill="#020617"
+          opacity={night ? 0.45 : 0.18}
+          className={`ld-island-shadow${phaseCls}`}
+        />
+        <g className={`ld-island-float${phaseCls}`}>
+          <image
+            href={`/images/dioramas/${kind}.webp`}
+            x={-46}
+            y={-46}
+            width={92}
+            height={92}
+            className={night ? "ld-diorama-img-night" : "ld-diorama-img-day"}
+          />
+          <DioramaLiveOverlay kind={kind} night={night} />
+        </g>
+      </g>
+    </svg>
+  );
+}
+
 export function PathDecor({ decor, time }: { decor: PathDecorItem; time?: TimeOfDay }) {
   const auto = useTimeOfDay();
   const night = (time ?? auto) === "night";

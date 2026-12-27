@@ -1,6 +1,7 @@
 'use client';
 
 import type React from 'react';
+import { StandaloneDiorama } from '@/components/course/PathDecor';
 
 interface StoryAmbientBackdropProps {
   slug: string;
@@ -13,11 +14,44 @@ interface StorySceneStageProps {
   progressRatio: number;
 }
 
+const STORY_SIDE_DIORAMAS: Record<string, { left: string; right: string }> = {
+  'guest-at-saklya': {
+    left: 'campfire',
+    right: 'samovar',
+  },
+  'bazaar-morning': {
+    left: 'spice_fruit_bazaar',
+    right: 'beehive_apiary',
+  },
+  'black-horse-pass': {
+    left: 'mountain_horse',
+    right: 'bridge',
+  },
+  'warm-tea-kind-heart': {
+    left: 'snowy_pass_cairn',
+    right: 'honey_tea_veranda',
+  },
+  'master-carpet-secrets': {
+    left: 'carpet_loom',
+    right: 'wool_dye_cauldrons',
+  },
+  'eagle-above-mountains': {
+    left: 'eagle_nest',
+    right: 'dagestan_tur_cliff',
+  },
+};
+
 /**
- * Full-viewport subtle atmospheric backdrop derived from the Nano Banana story painting
- * plus gentle screen-wide thematic particles around the central reading column.
+ * Full-viewport atmospheric backdrop using the site's signature 3D floating-island
+ * live dioramas (`StandaloneDiorama` from `/learn`) in the bottom-left and bottom-right
+ * open screen margins, plus subtle painterly color temperature wash.
  */
 export function StoryAmbientBackdrop({ slug, sceneImage }: StoryAmbientBackdropProps) {
+  const pair = STORY_SIDE_DIORAMAS[slug] ?? {
+    left: 'campfire',
+    right: 'samovar',
+  };
+
   return (
     <div
       aria-hidden="true"
@@ -28,81 +62,39 @@ export function StoryAmbientBackdrop({ slug, sceneImage }: StoryAmbientBackdropP
       <img
         src={sceneImage}
         alt=""
-        className="h-full w-full scale-125 object-cover opacity-[0.12] blur-[68px] dark:opacity-[0.18]"
+        className="h-full w-full scale-125 object-cover opacity-[0.10] blur-[72px] dark:opacity-[0.16]"
       />
 
-      {/* Story 1: Warm hearth firelight glow on left + soft glowing embers */}
-      {slug === 'guest-at-saklya' && (
-        <>
-          <div className="story-fire-flicker absolute bottom-12 left-[-8%] h-96 w-96 rounded-full bg-amber-500/20 blur-3xl dark:bg-amber-500/25" />
-          {[
-            { left: '6%', bottom: '12%', delay: '0s', ex: '18px' },
-            { left: '11%', bottom: '18%', delay: '1.1s', ex: '-12px' },
-            { left: '89%', bottom: '20%', delay: '0.6s', ex: '-16px' },
-            { left: '93%', bottom: '14%', delay: '1.9s', ex: '10px' },
-          ].map((e, i) => (
-            <span
-              key={i}
-              className="story-ember-rise absolute h-2.5 w-2.5 rounded-full bg-amber-400/70 shadow-[0_0_12px_rgba(251,191,36,0.85)]"
-              style={
-                {
-                  left: e.left,
-                  bottom: e.bottom,
-                  animationDelay: e.delay,
-                  '--ex': e.ex,
-                } as React.CSSProperties
-              }
-            />
-          ))}
-        </>
-      )}
+      {/* Signature 3D animated site dioramas in bottom-left & bottom-right margins */}
+      <div className="hidden lg:block">
+        <div className="absolute bottom-20 left-4 xl:left-10 2xl:left-16">
+          <StandaloneDiorama
+            kind={pair.left}
+            phase={0}
+            className="h-40 w-40 xl:h-48 xl:w-48 drop-shadow-md"
+          />
+        </div>
+        <div className="absolute bottom-20 right-4 xl:right-10 2xl:right-16">
+          <StandaloneDiorama
+            kind={pair.right}
+            phase={2}
+            className="h-40 w-40 xl:h-48 xl:w-48 drop-shadow-md"
+          />
+        </div>
+      </div>
 
-      {/* Story 2 & 5: Golden sunbeam wash + floating warm light motes */}
-      {(slug === 'bazaar-morning' || slug === 'master-carpet-secrets') && (
-        <>
-          <div className="story-sunbeam absolute -top-24 right-[-10%] h-[420px] w-[320px] rounded-full bg-amber-300/20 blur-3xl" />
-          {[
-            { left: '8%', top: '28%', delay: '0s', mx: '16px', my: '-20px' },
-            { left: '14%', top: '62%', delay: '1.4s', mx: '-12px', my: '-18px' },
-            { left: '86%', top: '34%', delay: '0.7s', mx: '-14px', my: '-22px' },
-            { left: '91%', top: '68%', delay: '2.1s', mx: '12px', my: '-16px' },
-          ].map((m, i) => (
-            <span
-              key={i}
-              className="story-mote-float absolute h-2.5 w-2.5 rounded-full bg-amber-300/65 blur-[0.5px] shadow-[0_0_10px_rgba(252,211,77,0.8)]"
-              style={
-                {
-                  left: m.left,
-                  top: m.top,
-                  animationDelay: m.delay,
-                  '--mx': m.mx,
-                  '--my': m.my,
-                } as React.CSSProperties
-              }
-            />
-          ))}
-        </>
-      )}
-
-      {/* Story 3: Cool turquoise mountain river glow */}
-      {slug === 'black-horse-pass' && (
-        <div className="story-water-shimmer absolute -bottom-16 right-[-8%] h-80 w-96 rounded-full bg-cyan-400/18 blur-3xl" />
-      )}
-
-      {/* Story 4: Multi-depth falling winter snowflakes across the screen */}
+      {/* Story 4: Gentle multi-depth falling winter snowflakes in outer margins */}
       {slug === 'warm-tea-kind-heart' && (
         <div className="absolute inset-0">
           {[
-            { left: '5%', delay: '0s', dur: '8.5s', size: 'h-3 w-3 blur-[0.5px]', drift: '28px' },
-            { left: '12%', delay: '2.2s', dur: '10s', size: 'h-2 w-2', drift: '18px' },
-            { left: '20%', delay: '4.1s', dur: '9.2s', size: 'h-2.5 w-2.5', drift: '24px' },
-            { left: '80%', delay: '1.1s', dur: '8.8s', size: 'h-3 w-3 blur-[0.5px]', drift: '-22px' },
-            { left: '88%', delay: '3.4s', dur: '10.4s', size: 'h-2 w-2', drift: '-16px' },
-            { left: '94%', delay: '0.5s', dur: '9.5s', size: 'h-2.5 w-2.5', drift: '-26px' },
+            { left: '5%', delay: '0s', dur: '8.5s', size: 'h-2.5 w-2.5 blur-[0.5px]', drift: '28px' },
+            { left: '13%', delay: '2.2s', dur: '10s', size: 'h-2 w-2', drift: '18px' },
+            { left: '86%', delay: '1.1s', dur: '8.8s', size: 'h-2.5 w-2.5 blur-[0.5px]', drift: '-22px' },
+            { left: '93%', delay: '3.4s', dur: '10.4s', size: 'h-2 w-2', drift: '-16px' },
           ].map((flake, idx) => (
             <span
               key={idx}
-              className={`story-snow-fall absolute -top-5 rounded-full bg-sky-300/65 shadow-[0_0_8px_rgba(186,230,253,0.8)] dark:bg-white/65 ${flake.size}`}
+              className={`story-snow-fall absolute -top-5 rounded-full bg-sky-300/60 shadow-[0_0_8px_rgba(186,230,253,0.75)] dark:bg-white/65 ${flake.size}`}
               style={
                 {
                   left: flake.left,
@@ -115,26 +107,20 @@ export function StoryAmbientBackdrop({ slug, sceneImage }: StoryAmbientBackdropP
           ))}
         </div>
       )}
-
-      {/* Story 6: Rose-gold mountain sunrise glow */}
-      {slug === 'eagle-above-mountains' && (
-        <div className="story-cloud-glide absolute -top-20 left-1/4 h-80 w-[440px] rounded-full bg-rose-300/18 blur-3xl dark:bg-amber-400/15" />
-      )}
     </div>
   );
 }
 
 /**
  * Large, pure-visual animated Nano Banana storybook scene window (zero text overlay).
- * Brings each custom gouache/watercolor panorama to life with rich layered animations
- * aligned directly to the painting's landmarks.
+ * Uses natural volumetric light blending (`mix-blend-screen`) and fine micro-particles
+ * over the real painted artwork — no flat cartoon flame shapes.
  */
 export function StorySceneStage({
   slug,
   sceneImage,
   progressRatio,
 }: StorySceneStageProps) {
-  // Subtle camera pan as the user progresses through the beats (0 -> 1)
   const clamped = Math.max(0, Math.min(1, progressRatio));
   const panY = (clamped * -6).toFixed(1);
 
@@ -156,48 +142,31 @@ export function StorySceneStage({
         />
       </div>
 
-      {/* 1. ГОСТЬ В ДОМЕ — живой огонь в каменном очаге, искры и клубы пара над самоваром и чаем */}
+      {/* 1. ГОСТЬ В ДОМЕ — естественное объёмное свечение живого огня в очаге, тонкие искры и пар самовара */}
       {slug === 'guest-at-saklya' && (
         <>
-          {/* Pulsing warm hearth firelight radial glow on left fireplace (x: ~21%, y: ~64%) */}
+          {/* Natural volumetric firelight aura over the real painted flames (no flat cartoon paths) */}
           <div
             className="story-fire-flicker pointer-events-none absolute rounded-full mix-blend-screen"
             style={{
-              left: '8%',
-              top: '38%',
-              width: '28%',
-              height: '52%',
+              left: '10%',
+              top: '42%',
+              width: '23%',
+              height: '46%',
               background:
-                'radial-gradient(circle, rgba(255,180,54,0.72) 0%, rgba(249,115,22,0.36) 48%, rgba(249,115,22,0) 76%)',
+                'radial-gradient(circle, rgba(255,214,120,0.58) 0%, rgba(255,122,26,0.28) 46%, rgba(249,115,22,0) 74%)',
             }}
           />
-          {/* Animated dancing SVG flame tongues inside hearth */}
-          <svg
-            viewBox="0 0 120 100"
-            className="story-fire-flicker pointer-events-none absolute"
-            style={{ left: '15.5%', top: '53%', width: '11%', height: '24%' }}
-          >
-            <path
-              d="M60 92 C36 92, 26 68, 42 44 C48 34, 52 22, 58 10 C66 26, 76 34, 80 50 C88 70, 78 92, 60 92 Z"
-              fill="rgba(255,166,43,0.55)"
-            />
-            <path
-              d="M58 92 C44 92, 38 74, 48 56 C53 46, 56 38, 60 28 C66 40, 72 48, 74 60 C78 76, 70 92, 58 92 Z"
-              fill="rgba(254,240,138,0.65)"
-            />
-          </svg>
-          {/* Rising glowing hearth embers */}
+          {/* Fine micro-sparks rising naturally inside the stone chimney */}
           {[
-            { left: '18%', top: '66%', delay: '0s', ex: '10px' },
-            { left: '20.5%', top: '68%', delay: '0.6s', ex: '-8px' },
-            { left: '22.5%', top: '65%', delay: '1.2s', ex: '14px' },
-            { left: '19.5%', top: '64%', delay: '1.8s', ex: '-11px' },
-            { left: '21.5%', top: '67%', delay: '2.4s', ex: '7px' },
-            { left: '23.5%', top: '66%', delay: '0.9s', ex: '-6px' },
+            { left: '19.5%', top: '66%', delay: '0s', ex: '8px' },
+            { left: '21%', top: '67%', delay: '0.7s', ex: '-6px' },
+            { left: '22.2%', top: '65%', delay: '1.4s', ex: '10px' },
+            { left: '20.2%', top: '64%', delay: '2.1s', ex: '-8px' },
           ].map((e, idx) => (
             <span
               key={idx}
-              className="story-ember-rise pointer-events-none absolute h-1.5 w-1.5 rounded-full bg-amber-200 shadow-[0_0_8px_#F59E0B,0_0_14px_#EA580C]"
+              className="story-ember-rise pointer-events-none absolute h-1 w-1 rounded-full bg-amber-100 shadow-[0_0_6px_#F59E0B]"
               style={
                 {
                   left: e.left,
@@ -208,7 +177,7 @@ export function StorySceneStage({
               }
             />
           ))}
-          {/* Billowing white-cream steam plumes over brass samovar (x: ~85.5%) & armudu tea glass (x: ~76.8%) */}
+          {/* Billowing white-cream steam plumes over brass samovar & armudu tea glass */}
           {[
             { left: '84%', top: '20%', size: 'h-9 w-9', delay: '0s', sx: '-10px' },
             { left: '85.5%', top: '18%', size: 'h-11 w-10', delay: '1.3s', sx: '8px' },
@@ -232,10 +201,9 @@ export function StorySceneStage({
         </>
       )}
 
-      {/* 2. УТРО НА БАЗАРЕ — золотые утренние лучи солнца, плывущий горный туман и солнечные блики */}
+      {/* 2. УТРО НА БАЗАРЕ — золотые утренние лучи солнца и плывущий горный туман */}
       {slug === 'bazaar-morning' && (
         <>
-          {/* Volumetric golden morning sunbeams from top-right mountain sky */}
           {[
             { right: '6%', top: '-22%', width: '18%', rot: '26deg', delay: '0s' },
             { right: '22%', top: '-24%', width: '14%', rot: '29deg', delay: '1.8s' },
@@ -252,12 +220,11 @@ export function StorySceneStage({
                   animationDelay: b.delay,
                   '--beam-rot': b.rot,
                   background:
-                    'linear-gradient(180deg, rgba(254,240,138,0.48) 0%, rgba(253,224,71,0.18) 55%, rgba(253,224,71,0) 100%)',
+                    'linear-gradient(180deg, rgba(254,240,138,0.46) 0%, rgba(253,224,71,0.16) 55%, rgba(253,224,71,0) 100%)',
                 } as React.CSSProperties
               }
             />
           ))}
-          {/* Drifting white-gold valley mist clouds over the Caucasus peaks (right half) */}
           <div
             className="story-cloud-glide pointer-events-none absolute rounded-full bg-white/45 blur-[8px]"
             style={{ left: '56%', top: '34%', width: '28%', height: '13%' }}
@@ -272,40 +239,16 @@ export function StorySceneStage({
               animationDelay: '-6s',
             }}
           />
-          {/* Floating golden morning sparkles over apples, pears & honey jars */}
-          {[
-            { left: '26%', top: '62%', delay: '0s', mx: '10px', my: '-14px' },
-            { left: '35%', top: '56%', delay: '1.1s', mx: '-8px', my: '-12px' },
-            { left: '46%', top: '54%', delay: '2.2s', mx: '12px', my: '-16px' },
-            { left: '51%', top: '58%', delay: '0.7s', mx: '-10px', my: '-10px' },
-            { left: '39%', top: '68%', delay: '1.7s', mx: '8px', my: '-14px' },
-          ].map((m, idx) => (
-            <span
-              key={idx}
-              className="story-mote-float pointer-events-none absolute h-2 w-2 rounded-full bg-amber-200 shadow-[0_0_10px_#FDE047]"
-              style={
-                {
-                  left: m.left,
-                  top: m.top,
-                  animationDelay: m.delay,
-                  '--mx': m.mx,
-                  '--my': m.my,
-                } as React.CSSProperties
-              }
-            />
-          ))}
         </>
       )}
 
-      {/* 3. ГДЕ МОЙ КОНЬ — живое течение бирюзовой горной реки, блики воды и облака над хребтом */}
+      {/* 3. ГДЕ МОЙ КОНЬ — живое течение бирюзовой горной реки и облака над хребтом */}
       {slug === 'black-horse-pass' && (
         <>
-          {/* Drifting sunlit mountain clouds */}
           <div
             className="story-cloud-glide pointer-events-none absolute rounded-full bg-white/40 blur-[7px]"
             style={{ left: '44%', top: '10%', width: '32%', height: '14%' }}
           />
-          {/* Shimmering river current streaks across the turquoise water (x: 42%..95%, y: 58%..94%) */}
           {[
             { left: '56%', top: '62%', w: '18%', delay: '0s' },
             { left: '48%', top: '71%', w: '24%', delay: '0.9s' },
@@ -315,7 +258,7 @@ export function StorySceneStage({
           ].map((w, idx) => (
             <div
               key={idx}
-              className="story-water-shimmer pointer-events-none absolute h-[4px] rounded-full bg-gradient-to-r from-transparent via-white/80 to-transparent blur-[0.5px]"
+              className="story-water-shimmer pointer-events-none absolute h-[3.5px] rounded-full bg-gradient-to-r from-transparent via-white/75 to-transparent blur-[0.5px]"
               style={{
                 left: w.left,
                 top: w.top,
@@ -324,34 +267,12 @@ export function StorySceneStage({
               }}
             />
           ))}
-          {/* Floating sunlit meadow motes near wildflowers and horse */}
-          {[
-            { left: '14%', top: '72%', delay: '0s', mx: '12px', my: '-14px' },
-            { left: '22%', top: '64%', delay: '1.4s', mx: '-10px', my: '-12px' },
-            { left: '38%', top: '68%', delay: '2.3s', mx: '10px', my: '-16px' },
-            { left: '82%', top: '64%', delay: '0.8s', mx: '-12px', my: '-12px' },
-          ].map((m, idx) => (
-            <span
-              key={idx}
-              className="story-mote-float pointer-events-none absolute h-2 w-2 rounded-full bg-amber-100 shadow-[0_0_8px_#FEF08A]"
-              style={
-                {
-                  left: m.left,
-                  top: m.top,
-                  animationDelay: m.delay,
-                  '--mx': m.mx,
-                  '--my': m.my,
-                } as React.CSSProperties
-              }
-            />
-          ))}
         </>
       )}
 
-      {/* 4. ТЁПЛЫЙ ЧАЙ В ЗИМНИЙ ДЕНЬ — густой снегопад за окном, пар над армуду-чаем и тёплый свет фонаря */}
+      {/* 4. ТЁПЛЫЙ ЧАЙ В ЗИМНИЙ ДЕНЬ — густой снегопад за окном, пар над чаем и свет фонаря */}
       {slug === 'warm-tea-kind-heart' && (
         <>
-          {/* Clipped open-window pane snowstorm (x: 29%..74%, y: 14%..72%) */}
           <div
             className="pointer-events-none absolute overflow-hidden rounded-sm"
             style={{ left: '29%', top: '14%', width: '45%', height: '58%' }}
@@ -387,7 +308,6 @@ export function StorySceneStage({
             ))}
           </div>
 
-          {/* Cozy steam plumes rising from the hot amber tea glass on the sill (x: ~62.5%, y: ~54%) */}
           {[
             { left: '60.5%', top: '48%', size: 'h-9 w-8', delay: '0s', sx: '-8px' },
             { left: '62%', top: '46%', size: 'h-10 w-9', delay: '1.3s', sx: '7px' },
@@ -407,7 +327,6 @@ export function StorySceneStage({
             />
           ))}
 
-          {/* Warm breathing golden lantern glow (x: ~71%, y: ~64%) */}
           <div
             className="story-fire-flicker pointer-events-none absolute rounded-full mix-blend-screen"
             style={{
@@ -416,16 +335,15 @@ export function StorySceneStage({
               width: '18%',
               height: '38%',
               background:
-                'radial-gradient(circle, rgba(253,224,71,0.62) 0%, rgba(245,158,11,0.28) 52%, rgba(245,158,11,0) 76%)',
+                'radial-gradient(circle, rgba(253,224,71,0.56) 0%, rgba(245,158,11,0.24) 52%, rgba(245,158,11,0) 76%)',
             }}
           />
         </>
       )}
 
-      {/* 5. КРАСИВЫЙ КОВЁР — объёмные солнечные лучи из окна мастерской и золотые пылинки над станком */}
+      {/* 5. КРАСИВЫЙ КОВЁР — объёмные солнечные лучи из окна мастерской и мелкие пылинки */}
       {slug === 'master-carpet-secrets' && (
         <>
-          {/* Diagonal golden sunbeam shafts from the left arched window onto the carpet loom */}
           {[
             { left: '12%', top: '8%', width: '18%', rot: '-32deg', delay: '0s' },
             { left: '20%', top: '4%', width: '15%', rot: '-28deg', delay: '2.1s' },
@@ -441,24 +359,21 @@ export function StorySceneStage({
                   animationDelay: b.delay,
                   '--beam-rot': b.rot,
                   background:
-                    'linear-gradient(180deg, rgba(254,243,199,0.52) 0%, rgba(251,191,36,0.22) 55%, rgba(251,191,36,0) 100%)',
+                    'linear-gradient(180deg, rgba(254,243,199,0.48) 0%, rgba(251,191,36,0.20) 55%, rgba(251,191,36,0) 100%)',
                 } as React.CSSProperties
               }
             />
           ))}
-          {/* Floating luminous golden dust motes dancing inside the sunbeams */}
           {[
             { left: '18%', top: '38%', delay: '0s', mx: '14px', my: '-12px' },
             { left: '24%', top: '48%', delay: '0.9s', mx: '10px', my: '-16px' },
             { left: '30%', top: '58%', delay: '1.8s', mx: '16px', my: '-10px' },
             { left: '38%', top: '46%', delay: '2.7s', mx: '-8px', my: '-14px' },
             { left: '45%', top: '56%', delay: '1.3s', mx: '12px', my: '-14px' },
-            { left: '51%', top: '64%', delay: '0.4s', mx: '-10px', my: '-12px' },
-            { left: '27%', top: '68%', delay: '2.2s', mx: '12px', my: '-15px' },
           ].map((m, idx) => (
             <span
               key={idx}
-              className="story-mote-float pointer-events-none absolute h-2 w-2 rounded-full bg-amber-200 shadow-[0_0_9px_#FCD34D]"
+              className="story-mote-float pointer-events-none absolute h-1.5 w-1.5 rounded-full bg-amber-100/90 shadow-[0_0_6px_#FCD34D]"
               style={
                 {
                   left: m.left,
@@ -473,10 +388,9 @@ export function StorySceneStage({
         </>
       )}
 
-      {/* 6. ОРЁЛ В ГОРАХ — плывущие розово-золотые облака рассвета, лучи над пиками и парящий вдали орёл */}
+      {/* 6. ОРЁЛ В ГОРАХ — плывущие розово-золотые облака рассвета и туман в долине */}
       {slug === 'eagle-above-mountains' && (
         <>
-          {/* Warm sunrise glow behind central Caucasus ridge */}
           <div
             className="story-sunbeam pointer-events-none absolute rounded-full mix-blend-screen"
             style={
@@ -487,11 +401,10 @@ export function StorySceneStage({
                 height: '52%',
                 '--beam-rot': '0deg',
                 background:
-                  'radial-gradient(circle, rgba(254,215,170,0.52) 0%, rgba(251,146,60,0.18) 52%, rgba(251,146,60,0) 75%)',
+                  'radial-gradient(circle, rgba(254,215,170,0.48) 0%, rgba(251,146,60,0.16) 52%, rgba(251,146,60,0) 75%)',
               } as React.CSSProperties
             }
           />
-          {/* Drifting rose-gold morning clouds & silver river valley mist */}
           <div
             className="story-cloud-glide pointer-events-none absolute rounded-full bg-rose-100/40 blur-[9px]"
             style={{ left: '52%', top: '14%', width: '36%', height: '16%' }}
@@ -506,17 +419,6 @@ export function StorySceneStage({
               animationDelay: '-7s',
             }}
           />
-          {/* Distant companion eagle gliding smoothly over the far right ridge */}
-          <svg
-            viewBox="0 0 80 32"
-            className="story-eagle-glide pointer-events-none absolute h-5 w-12 text-amber-950/55"
-            style={{ left: '48%', top: '22%' }}
-          >
-            <path
-              d="M2 20 C16 7, 28 9, 40 17 C52 9, 64 7, 78 20 C64 14, 52 15, 40 22 C28 15, 16 14, 2 20 Z"
-              fill="currentColor"
-            />
-          </svg>
         </>
       )}
 
