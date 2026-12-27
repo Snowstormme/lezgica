@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { loadAndValidateContentBundle } from '@/content/loader';
 import { getStoryBySlug, loadStories } from '@/content/stories/loader';
@@ -20,6 +22,25 @@ describe('Duolingo-style Stories & Lezgi Morphology Paradigm Generator', () => {
         'All Rights Reserved — Copyright (c) 2026 Snowstormme (Lezgica)'
       );
       expect(getStoryBySlug(story.slug)?.title_ru).toBe(story.title_ru);
+      expect(['A0', 'A1', 'A1+']).toContain(story.level);
+
+      const sceneDiskPath = path.join(
+        process.cwd(),
+        'public',
+        story.scene_image.replace(/^\//, '')
+      );
+      expect(fs.existsSync(sceneDiskPath)).toBe(true);
+
+      for (const ch of story.characters) {
+        expect(ch.avatar_path).toBeTruthy();
+        expect(['left', 'right']).toContain(ch.side);
+        const avatarDiskPath = path.join(
+          process.cwd(),
+          'public',
+          (ch.avatar_path ?? '').replace(/^\//, '')
+        );
+        expect(fs.existsSync(avatarDiskPath)).toBe(true);
+      }
 
       // Every story includes interactive comprehension / vocabulary beats
       const hasInteractiveCheck = story.beats.some(

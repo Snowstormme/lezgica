@@ -5,7 +5,7 @@ import { Link } from '@/lib/i18n/routing';
 import { CheckCircle2, Eye, Trophy, X } from 'lucide-react';
 import type { StoryCharacter, StorySeed, StoryToken } from '@/content/stories/schema';
 import { AudioPlayerButton } from '@/features/shared/components/audio-player-button';
-import { StoryAmbientBackdrop } from './story-ambient-backdrop';
+import { StoryAmbientBackdrop, StorySceneStage } from './story-ambient-backdrop';
 import { markStoryCompletedInStorage } from './stories-shelf';
 import { cn } from '@/lib/utils';
 
@@ -204,10 +204,10 @@ export function StoryRunner({ story }: { story: StorySeed }) {
 
   return (
     <div className="relative flex min-h-[calc(100dvh-2rem)] flex-col pb-24">
-      <StoryAmbientBackdrop slug={story.slug} />
+      <StoryAmbientBackdrop slug={story.slug} sceneImage={story.scene_image} />
 
       {/* Top Progress Header */}
-      <header className="sticky top-0 z-20 -mx-4 mb-5 border-b border-border/70 bg-background/90 px-4 py-3 backdrop-blur-md">
+      <header className="sticky top-0 z-20 -mx-4 mb-4 border-b border-border/70 bg-background/90 px-4 py-3 backdrop-blur-md">
         <div className="flex items-center gap-3">
           <Link
             href="/stories"
@@ -228,8 +228,13 @@ export function StoryRunner({ story }: { story: StorySeed }) {
         </div>
       </header>
 
-      {/* Story Beats (clean start right below progress bar) */}
+      {/* Story Scene & Beats (pure living visual scene, zero redundant titles/instructions) */}
       <div className="relative z-10 flex-1 space-y-4">
+        <StorySceneStage
+          slug={story.slug}
+          sceneImage={story.scene_image}
+          progressRatio={visibleCount / story.beats.length}
+        />
         <div className="space-y-4">
           {story.beats.slice(0, visibleCount).map((beat) => {
             if (beat.kind === 'narration') {

@@ -934,102 +934,217 @@
   animation: story-reveal-down 200ms ease-out both;
 }
 
-/* Story-specific ambient screen animations */
-@keyframes story-steam-rise {
+/* Story-specific Nano Banana living scene & screen animations */
+@keyframes story-scene-kenburns {
   0% {
-    transform: translateY(10px) scaleY(0.92);
-    opacity: 0;
+    transform: scale(1.02) translate3d(0%, 0%, 0);
   }
-  40% {
-    opacity: 0.75;
+  50% {
+    transform: scale(1.075) translate3d(-1.2%, -0.8%, 0);
   }
   100% {
-    transform: translateY(-22px) scaleY(1.06);
-    opacity: 0;
+    transform: scale(1.02) translate3d(0%, 0%, 0);
   }
 }
 
-@keyframes story-ambient-pulse {
+@keyframes story-fire-flicker {
   0%, 100% {
-    opacity: 0.55;
-    transform: scale(1);
+    opacity: 0.72;
+    transform: scale(1) translateY(0);
+  }
+  25% {
+    opacity: 0.96;
+    transform: scale(1.08, 1.12) translateY(-2px);
+  }
+  55% {
+    opacity: 0.64;
+    transform: scale(0.96, 1.04) translateY(1px);
+  }
+  80% {
+    opacity: 0.92;
+    transform: scale(1.06, 1.1) translateY(-1px);
+  }
+}
+
+@keyframes story-ember-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.5);
+  }
+  20% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--ex, 14px), -74px, 0) scale(0.2);
+  }
+}
+
+@keyframes story-steam-plume {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0) scale(0.75);
+  }
+  30% {
+    opacity: 0.62;
+  }
+  70% {
+    opacity: 0.42;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--sx, -10px), -58px, 0) scale(1.45);
+  }
+}
+
+@keyframes story-sunbeam-breathe {
+  0%, 100% {
+    opacity: 0.34;
+    transform: rotate(var(--beam-rot, -24deg)) scaleY(1);
+  }
+  50% {
+    opacity: 0.68;
+    transform: rotate(var(--beam-rot, -24deg)) scaleY(1.06);
+  }
+}
+
+@keyframes story-mote-float {
+  0%, 100% {
+    opacity: 0.25;
+    transform: translate3d(0, 0, 0) scale(0.85);
   }
   50% {
     opacity: 0.95;
-    transform: scale(1.08);
+    transform: translate3d(var(--mx, 12px), var(--my, -16px), 0) scale(1.2);
   }
 }
 
-@keyframes story-cloud-move {
-  0% { transform: translateX(-20px); }
-  50% { transform: translateX(48px); }
-  100% { transform: translateX(-20px); }
+@keyframes story-cloud-glide {
+  0% {
+    transform: translate3d(-8%, 0, 0);
+  }
+  50% {
+    transform: translate3d(10%, -2px, 0);
+  }
+  100% {
+    transform: translate3d(-8%, 0, 0);
+  }
 }
 
-@keyframes story-wave-drift {
-  0%, 100% { transform: translateX(0) translateY(0); }
-  50% { transform: translateX(-18px) translateY(3px); }
+@keyframes story-water-shimmer {
+  0% {
+    opacity: 0.2;
+    transform: translate3d(-14px, 0, 0) scaleX(0.92);
+  }
+  50% {
+    opacity: 0.78;
+    transform: translate3d(12px, 2px, 0) scaleX(1.08);
+  }
+  100% {
+    opacity: 0.2;
+    transform: translate3d(-14px, 0, 0) scaleX(0.92);
+  }
+}
+
+@keyframes story-window-snow {
+  0% {
+    transform: translate3d(0, -12%, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  88% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(var(--wx, 22px), 210px, 0);
+    opacity: 0;
+  }
 }
 
 @keyframes story-snow-fall {
   0% {
-    transform: translateY(-10px) translateX(0);
+    transform: translate3d(0, -20px, 0);
     opacity: 0;
   }
-  15% {
+  12% {
     opacity: 0.85;
   }
-  85% {
+  88% {
     opacity: 0.7;
   }
   100% {
-    transform: translateY(85vh) translateX(24px);
+    transform: translate3d(var(--sx-drift, 32px), 96vh, 0);
     opacity: 0;
   }
 }
 
-@keyframes story-eagle-soar {
+@keyframes story-eagle-glide {
   0% {
-    transform: translate3d(-40px, 14px, 0) rotate(-3deg) scale(0.95);
+    transform: translate3d(-30px, 10px, 0) rotate(-3deg) scale(0.88);
     opacity: 0;
   }
   15% {
-    opacity: 0.9;
+    opacity: 0.75;
   }
   50% {
-    transform: translate3d(52vw, -12px, 0) rotate(2deg) scale(1.05);
+    transform: translate3d(110px, -10px, 0) rotate(2deg) scale(1);
   }
   85% {
-    opacity: 0.9;
+    opacity: 0.75;
   }
   100% {
-    transform: translate3d(105vw, 8px, 0) rotate(-2deg) scale(0.95);
+    transform: translate3d(240px, 4px, 0) rotate(-2deg) scale(0.86);
     opacity: 0;
   }
 }
 
-.story-steam-line {
-  animation: story-steam-rise 3.4s ease-in-out infinite;
+.story-scene-kenburns {
+  animation: story-scene-kenburns 18s ease-in-out infinite;
 }
 
-.story-ambient-glow {
-  animation: story-ambient-pulse 5.5s ease-in-out infinite;
+.story-fire-flicker {
+  animation: story-fire-flicker 2.3s ease-in-out infinite;
 }
 
-.story-cloud-drift {
-  animation: story-cloud-move 14s ease-in-out infinite;
+.story-ember-rise {
+  animation: story-ember-rise 3.1s ease-out infinite;
 }
 
-.story-wave-slide {
-  animation: story-wave-drift 6s ease-in-out infinite;
+.story-steam-plume {
+  animation: story-steam-plume 4.2s ease-in-out infinite;
+}
+
+.story-sunbeam {
+  animation: story-sunbeam-breathe 6.5s ease-in-out infinite;
+}
+
+.story-mote-float {
+  animation: story-mote-float 5.2s ease-in-out infinite;
+}
+
+.story-cloud-glide {
+  animation: story-cloud-glide 16s ease-in-out infinite;
+}
+
+.story-water-shimmer {
+  animation: story-water-shimmer 3.8s ease-in-out infinite;
+}
+
+.story-window-snow {
+  animation: story-window-snow 4.8s linear infinite;
 }
 
 .story-snow-fall {
-  animation: story-snow-fall 7.5s linear infinite;
+  animation: story-snow-fall 9s linear infinite;
 }
 
-.story-eagle-soar {
-  animation: story-eagle-soar 16s ease-in-out infinite;
+.story-eagle-glide {
+  animation: story-eagle-glide 15s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1044,7 +1159,18 @@
   .animate-story-shake,
   .animate-story-success,
   .animate-story-word-snap,
-  .animate-story-reveal {
+  .animate-story-reveal,
+  .story-scene-kenburns,
+  .story-fire-flicker,
+  .story-ember-rise,
+  .story-steam-plume,
+  .story-sunbeam,
+  .story-mote-float,
+  .story-cloud-glide,
+  .story-water-shimmer,
+  .story-window-snow,
+  .story-snow-fall,
+  .story-eagle-glide {
     animation: none !important;
   }
 }
