@@ -857,3 +857,96 @@
 .story-confetti-piece {
   animation: story-confetti-burst 1400ms cubic-bezier(0.16, 1, 0.3, 1) 140ms both;
 }
+
+/* Tactile micro-animations inside interactive stories */
+@keyframes story-tooltip-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 6px) scale(0.86);
+  }
+  70% {
+    opacity: 1;
+    transform: translate(-50%, -2px) scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+@keyframes story-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes story-success-pop {
+  0% { transform: scale(0.97); }
+  50% { transform: scale(1.025); }
+  100% { transform: scale(1); }
+}
+
+@keyframes story-word-snap {
+  0% {
+    opacity: 0;
+    transform: scale(0.75) translateY(-4px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.08) translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes story-reveal-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-story-tooltip {
+  animation: story-tooltip-pop 220ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.animate-story-shake {
+  animation: story-shake 360ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.animate-story-success {
+  animation: story-success-pop 320ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.animate-story-word-snap {
+  animation: story-word-snap 280ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.animate-story-reveal {
+  animation: story-reveal-down 200ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-story-left,
+  .animate-story-right,
+  .animate-story-avatar,
+  .animate-story-celebrate,
+  .animate-story-trophy,
+  .animate-story-xp,
+  .story-confetti-piece,
+  .animate-story-tooltip,
+  .animate-story-shake,
+  .animate-story-success,
+  .animate-story-word-snap,
+  .animate-story-reveal {
+    animation: none !important;
+  }
+}

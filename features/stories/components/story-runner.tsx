@@ -92,7 +92,7 @@ function TokenLine({
             {isOpen && (
               <span
                 role="tooltip"
-                className="absolute bottom-full left-1/2 z-30 mb-2 w-max max-w-[230px] -translate-x-1/2 rounded-xl border border-border bg-foreground px-3 py-2 text-left text-xs text-background shadow-lg"
+                className="animate-story-tooltip absolute bottom-full left-1/2 z-30 mb-2 w-max max-w-[230px] rounded-xl border border-border bg-foreground px-3 py-2 text-left text-xs text-background shadow-lg"
               >
                 <span className="block font-extrabold">{tok.ru}</span>
                 {tok.tr && (
@@ -264,7 +264,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                     beatId={beat.id}
                   />
                   {showRu && (
-                    <p className="mt-2 border-t border-border/60 pt-2 text-xs font-medium text-muted-foreground">
+                    <p className="animate-story-reveal mt-2 border-t border-border/60 pt-2 text-xs font-medium text-muted-foreground">
                       {beat.ru}
                     </p>
                   )}
@@ -329,7 +329,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                       beatId={beat.id}
                     />
                     {showRu && (
-                      <p className="mt-2 border-t border-border/50 pt-2 text-xs font-medium text-muted-foreground">
+                      <p className="animate-story-reveal mt-2 border-t border-border/50 pt-2 text-xs font-medium text-muted-foreground">
                         {beat.ru}
                       </p>
                     )}
@@ -365,9 +365,9 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                           className={cn(
                             'w-full rounded-xl border-2 border-b-4 px-3.5 py-2.5 text-left text-xs font-bold transition-all active:translate-y-[1px]',
                             solved && isRight
-                              ? 'border-emerald-500 bg-emerald-500/15 text-foreground'
+                              ? 'animate-story-success border-emerald-500 bg-emerald-500/15 text-foreground'
                               : isPicked && !isRight
-                                ? 'border-rose-500 bg-rose-500/15 text-foreground'
+                                ? 'animate-story-shake border-rose-500 bg-rose-500/15 text-foreground'
                                 : 'border-border bg-background hover:border-primary/50'
                           )}
                         >
@@ -421,7 +421,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                         className={cn(
                           'inline-block min-w-[78px] rounded-lg border-2 px-2.5 py-0.5 text-center transition-colors',
                           solved
-                            ? 'border-emerald-500 bg-emerald-500/15 text-emerald-600 dark:text-emerald-400'
+                            ? 'animate-story-word-snap border-emerald-500 bg-emerald-500/15 text-emerald-600 dark:text-emerald-400'
                             : 'border-dashed border-primary/60 text-primary'
                         )}
                       >
@@ -444,9 +444,9 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                             className={cn(
                               'rounded-xl border-2 border-b-4 px-4 py-2 text-sm font-extrabold transition-all active:translate-y-[1px]',
                               solved && isOptRight
-                                ? 'border-emerald-500 bg-emerald-500/20 text-emerald-600 dark:text-emerald-400'
+                                ? 'animate-story-success border-emerald-500 bg-emerald-500/20 text-emerald-600 dark:text-emerald-400'
                                 : isPicked && !isOptRight
-                                  ? 'border-rose-500 bg-rose-500/15 text-rose-500'
+                                  ? 'animate-story-shake border-rose-500 bg-rose-500/15 text-rose-500'
                                   : 'border-border bg-background hover:border-primary/60'
                             )}
                           >
@@ -496,9 +496,9 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                             className={cn(
                               'flex min-h-[52px] w-full items-center justify-center rounded-xl border-2 border-b-4 px-3 py-2 text-center text-sm font-extrabold leading-tight transition-all',
                               isDone
-                                ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-70 dark:text-emerald-400'
+                                ? 'animate-story-success border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-75 dark:text-emerald-400'
                                 : isPicked
-                                  ? 'border-primary bg-primary/15 text-foreground'
+                                  ? 'scale-[1.02] border-primary bg-primary/15 text-foreground shadow-sm'
                                   : 'border-border bg-background hover:border-primary/50'
                             )}
                           >
@@ -532,9 +532,9 @@ export function StoryRunner({ story }: { story: StorySeed }) {
                             className={cn(
                               'flex min-h-[52px] w-full items-center justify-center rounded-xl border-2 border-b-4 px-3 py-2 text-center text-xs font-bold leading-tight transition-all',
                               isDone
-                                ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-70 dark:text-emerald-400'
+                                ? 'animate-story-success border-emerald-500/40 bg-emerald-500/15 text-emerald-600 opacity-75 dark:text-emerald-400'
                                 : isWrong
-                                  ? 'border-rose-500 bg-rose-500/20 text-rose-500'
+                                  ? 'animate-story-shake border-rose-500 bg-rose-500/20 text-rose-500'
                                   : 'border-border bg-background hover:border-primary/50'
                             )}
                           >
