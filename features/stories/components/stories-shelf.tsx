@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from '@/lib/i18n/routing';
 import { Check, ChevronRight, Clock } from 'lucide-react';
 import type { StorySeed } from '@/content/stories/schema';
@@ -36,22 +36,14 @@ export function markStoryCompletedInStorage(slug: string): void {
   }
 }
 
-type LevelFilter = 'all' | 'A0' | 'A1' | 'A1+';
-
 export function StoriesShelf({ stories }: { stories: StorySeed[] }) {
   const [completed, setCompleted] = useState<Set<string>>(new Set());
-  const [levelFilter, setLevelFilter] = useState<LevelFilter>('all');
 
   useEffect(() => {
     setCompleted(new Set(readCompletedStorySlugs()));
   }, []);
 
   const completedCount = stories.filter((s) => completed.has(s.slug)).length;
-
-  const filtered = useMemo(() => {
-    if (levelFilter === 'all') return stories;
-    return stories.filter((s) => s.level === levelFilter);
-  }, [stories, levelFilter]);
 
   return (
     <div className="mx-auto w-full max-w-4xl space-y-6">
@@ -62,7 +54,7 @@ export function StoriesShelf({ stories }: { stories: StorySeed[] }) {
             Истории
           </h1>
           <p className="text-sm text-muted-foreground">
-            Короткие диалоги с подсказками к каждому слову и вопросами по сюжету.
+            Живые иллюстрированные диалоги с переводом каждого слова и вопросами по сюжету.
           </p>
         </div>
 
@@ -73,41 +65,9 @@ export function StoriesShelf({ stories }: { stories: StorySeed[] }) {
         </div>
       </div>
 
-      {/* Minimalist Underline Level Filter */}
-      <div className="flex flex-wrap items-center gap-5 px-0.5">
-        {(
-          [
-            { id: 'all', label: 'Все' },
-            { id: 'A0', label: 'A0 · Первые слова' },
-            { id: 'A1', label: 'A1 · Простые фразы' },
-            { id: 'A1+', label: 'A1+ · Короткие истории' },
-          ] as const
-        ).map((tab) => {
-          const isActive = levelFilter === tab.id;
-          return (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => setLevelFilter(tab.id)}
-              className={cn(
-                'relative pb-2 text-xs font-bold transition-colors sm:text-sm',
-                isActive
-                  ? 'text-foreground'
-                  : 'text-muted-foreground hover:text-foreground'
-              )}
-            >
-              <span>{tab.label}</span>
-              {isActive && (
-                <span className="absolute inset-x-0 -bottom-[1px] h-[2px] rounded-full bg-primary" />
-              )}
-            </button>
-          );
-        })}
-      </div>
-
       {/* Illustrated Storybook Shelf Cards */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        {filtered.map((story) => {
+        {stories.map((story) => {
           const isDone = completed.has(story.slug);
           return (
             <Link
@@ -168,7 +128,7 @@ export function StoriesShelf({ stories }: { stories: StorySeed[] }) {
                 {/* Story Title & Description */}
                 <div className="p-4 pb-0">
                   <span className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-                    {story.level} · {story.theme_ru}
+                    {story.theme_ru}
                   </span>
                   <h2 className="mt-1 text-base font-black leading-snug text-foreground">
                     {story.title_ru}
