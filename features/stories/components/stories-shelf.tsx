@@ -121,13 +121,13 @@ export function StoriesShelf({ stories }: { stories: StorySeed[] }) {
               )}
             >
               <div className="flex items-center gap-4">
-                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-secondary/75 p-2">
+                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-secondary/75 p-2 transition-transform duration-300 group-hover:scale-105">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={story.cover_diorama}
                     alt={story.title_ru}
                     loading="lazy"
-                    className="h-full w-full object-contain transition-transform duration-200 group-hover:scale-105"
+                    className="h-full w-full object-contain transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:rotate-[-2deg]"
                   />
                 </div>
 

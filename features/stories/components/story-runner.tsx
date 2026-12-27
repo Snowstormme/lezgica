@@ -5,6 +5,7 @@ import { Link } from '@/lib/i18n/routing';
 import { CheckCircle2, Eye, Trophy, X } from 'lucide-react';
 import type { StoryCharacter, StorySeed, StoryToken } from '@/content/stories/schema';
 import { AudioPlayerButton } from '@/features/shared/components/audio-player-button';
+import { StoryAmbientBackdrop } from './story-ambient-backdrop';
 import { markStoryCompletedInStorage } from './stories-shelf';
 import { cn } from '@/lib/utils';
 
@@ -202,7 +203,9 @@ export function StoryRunner({ story }: { story: StorySeed }) {
     : Math.round((visibleCount / story.beats.length) * 100);
 
   return (
-    <div className="flex min-h-[calc(100dvh-2rem)] flex-col pb-24">
+    <div className="relative flex min-h-[calc(100dvh-2rem)] flex-col pb-24">
+      <StoryAmbientBackdrop slug={story.slug} />
+
       {/* Top Progress Header */}
       <header className="sticky top-0 z-20 -mx-4 mb-5 border-b border-border/70 bg-background/90 px-4 py-3 backdrop-blur-md">
         <div className="flex items-center gap-3">
@@ -226,7 +229,7 @@ export function StoryRunner({ story }: { story: StorySeed }) {
       </header>
 
       {/* Story Beats (clean start right below progress bar) */}
-      <div className="flex-1 space-y-4">
+      <div className="relative z-10 flex-1 space-y-4">
         <div className="space-y-4">
           {story.beats.slice(0, visibleCount).map((beat) => {
             if (beat.kind === 'narration') {
