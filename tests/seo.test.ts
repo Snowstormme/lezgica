@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import robots from '@/app/robots';
 import sitemap from '@/app/sitemap';
+import { loadStories } from '@/content/stories/loader';
 import { buildPageMetadata, getAbsoluteUrl, getSiteUrl } from '@/lib/seo';
 
 describe('Google indexing & SEO configuration', () => {
@@ -34,6 +35,7 @@ describe('Google indexing & SEO configuration', () => {
       getAbsoluteUrl('/'),
       getAbsoluteUrl('/learn'),
       getAbsoluteUrl('/stories'),
+      ...loadStories().map((s) => getAbsoluteUrl(`/stories/${s.slug}`)),
       getAbsoluteUrl('/dictionary'),
       getAbsoluteUrl('/translate'),
       getAbsoluteUrl('/privacy'),

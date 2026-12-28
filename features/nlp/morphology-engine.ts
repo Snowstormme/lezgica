@@ -1,5 +1,6 @@
 import { loadAndValidateContentBundle } from '@/content/loader';
 import {
+  fastLezgiSearchForm,
   inspectAndNormalizeLezgiText,
   type MixedScriptIssue,
   type PalochkaVariantIssue,
@@ -386,7 +387,7 @@ function getLexicon(): Map<string, LexiconEntry> {
   const map = new Map<string, LexiconEntry>();
   for (const w of bundle.words) {
     if (w.status !== 'published') continue;
-    const norm = inspectAndNormalizeLezgiText(w.lemma_lez).searchForm;
+    const norm = fastLezgiSearchForm(w.lemma_lez);
     if (!norm || norm.includes(' ')) continue;
     if (!map.has(norm)) {
       map.set(norm, {

@@ -1,6 +1,7 @@
 import { loadAndValidateContentBundle } from '@/content/loader';
 import {
   buildLezgiPhoneticBreakdown,
+  fastLezgiSearchForm,
   inspectAndNormalizeLezgiText,
   type PhoneticBreakdown,
 } from '@/lib/lezgi-orthography';
@@ -10,9 +11,7 @@ import {
   analyzeLezgiSentence,
   type SentenceMorphologyReport,
 } from '@/features/nlp/morphology-engine';
-import { runDatabaseMlTranslation, runDatabaseMlTranslationAsync } from './ml-engine';
 import { normalizeMlText } from './ml-text';
-import type { MlDirection, MlTranslationOutput } from './ml-types';
 
 export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2';
 
@@ -90,7 +89,7 @@ function getCachedPublishedDictEntries(): CachedDictEntry[] {
     .filter((w) => w.status === 'published')
     .map((w) => ({
       word: w,
-      lezNorm: inspectAndNormalizeLezgiText(w.lemma_lez).searchForm,
+      lezNorm: fastLezgiSearchForm(w.lemma_lez),
       ruNorm: normalizeMlText(w.translation_ru),
       notesNorm: normalizeMlText(w.grammar_notes_ru ?? ''),
     }));
@@ -161,100 +160,6 @@ export function searchDictionaryUnified(params: {
 }
 
 /**
- * Unified Translation Orchestrator (supports ru_to_lez & lez_to_ru directly;
- * explicitly reports unsupported status for az/en until verified corpora exist).
- */
-export function translateUnified(params: {
-  text: string;
-  sourceLang: 'ru' | 'lez' | 'az' | 'en';
-  targetLang: 'ru' | 'lez' | 'az' | 'en';
-}): {
-  supported: boolean;
-  notice?: string;
-  result?: MlTranslationOutput;
-  orthography?: ReturnType<typeof inspectAndNormalizeLezgiText>;
-} {
-  const { text, sourceLang, targetLang } = params;
-  if (sourceLang === targetLang) {
-    return {
-      supported: false,
-      notice: 'Исходный и целевой языки совпадают.',
-    };
-  }
-
-  let direction: MlDirection | null = null;
-  if (sourceLang === 'ru' && targetLang === 'lez') direction = 'ru_to_lez';
-  if (sourceLang === 'lez' && targetLang === 'ru') direction = 'lez_to_ru';
-
-  if (!direction) {
-    return {
-      supported: false,
-      notice: `Направление ${sourceLang.toUpperCase()} — ${targetLang.toUpperCase()} пока не поддерживается (отсутствует проверенный параллельный корпус; синтетические переводы не подставляются).`,
-    };
-  }
-
-  const orthography =
-    sourceLang === 'lez' ? inspectAndNormalizeLezgiText(text) : undefined;
-  const result = runDatabaseMlTranslation(
-    orthography ? orthography.canonical : text,
-    direction
-  );
-
-  return {
-    supported: true,
-    result,
-    orthography,
-  };
-}
-
-/**
- * Async variant of `translateUnified` backed by Supabase pgvector retrieval
- * with automatic local fallback.
- */
-export async function translateUnifiedAsync(params: {
-  text: string;
-  sourceLang: 'ru' | 'lez' | 'az' | 'en';
-  targetLang: 'ru' | 'lez' | 'az' | 'en';
-}): Promise<{
-  supported: boolean;
-  notice?: string;
-  result?: MlTranslationOutput;
-  orthography?: ReturnType<typeof inspectAndNormalizeLezgiText>;
-}> {
-  const { text, sourceLang, targetLang } = params;
-  if (sourceLang === targetLang) {
-    return {
-      supported: false,
-      notice: 'Исходный и целевой языки совпадают.',
-    };
-  }
-
-  let direction: MlDirection | null = null;
-  if (sourceLang === 'ru' && targetLang === 'lez') direction = 'ru_to_lez';
-  if (sourceLang === 'lez' && targetLang === 'ru') direction = 'lez_to_ru';
-
-  if (!direction) {
-    return {
-      supported: false,
-      notice: `Направление ${sourceLang.toUpperCase()} — ${targetLang.toUpperCase()} пока не поддерживается (отсутствует проверенный параллельный корпус; синтетические переводы не подставляются).`,
-    };
-  }
-
-  const orthography =
-    sourceLang === 'lez' ? inspectAndNormalizeLezgiText(text) : undefined;
-  const result = await runDatabaseMlTranslationAsync(
-    orthography ? orthography.canonical : text,
-    direction
-  );
-
-  return {
-    supported: true,
-    result,
-    orthography,
-  };
-}
-
-/**
  * Unified Morphological + Phonetic Analysis for Lezgi text.
  */
 export function analyzeUnified(text: string): {
@@ -269,17 +174,34 @@ export function analyzeUnified(text: string): {
 
 /**
  * Unified Lezgi Orthography & Grammar Correction Engine.
+ * Computes `translationRuHint` from verified phrasebook/dictionary or morphological
+ * glosses so edge cold starts stay well under 2 ms CPU.
  */
 export function correctUnified(text: string): UnifiedCorrectionResult {
   const morphology = analyzeLezgiSentence(text);
-  const phonetics = buildLezgiPhoneticBreakdown(
-    morphology.suggestedCorrection ?? morphology.canonical
-  );
+  const correctedText = morphology.suggestedCorrection ?? morphology.canonical;
+  const phonetics = buildLezgiPhoneticBreakdown(correctedText);
   const errorCount = morphology.diagnostics.filter(
     (d) => d.severity === 'error'
   ).length;
-  const correctedText = morphology.suggestedCorrection ?? morphology.canonical;
-  const mlHint = runDatabaseMlTranslation(correctedText, 'lez_to_ru');
+
+  let translationRuHint: string | null = null;
+  if (morphology.unknownTokens.length === 0 && morphology.tokens.length > 0) {
+    const corrNorm = fastLezgiSearchForm(correctedText);
+    const exactEntry = getCachedPublishedDictEntries().find(
+      (e) => e.lezNorm === corrNorm
+    );
+    if (exactEntry) {
+      translationRuHint = exactEntry.word.translation_ru;
+    } else {
+      const glosses = morphology.tokens
+        .map((t) => t.translationRu?.split('/')[0]?.trim())
+        .filter((g): g is string => Boolean(g));
+      if (glosses.length === morphology.tokens.length) {
+        translationRuHint = glosses.join(' ');
+      }
+    }
+  }
 
   return {
     raw: morphology.raw,
@@ -289,10 +211,7 @@ export function correctUnified(text: string): UnifiedCorrectionResult {
     diagnostics: morphology.diagnostics,
     morphology,
     phonetics,
-    translationRuHint:
-      mlHint.translatedText && mlHint.unknownTokens.length === 0
-        ? mlHint.translatedText
-        : null,
+    translationRuHint,
   };
 }
 

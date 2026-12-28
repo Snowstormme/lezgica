@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { translateUnifiedAsync } from '@/features/ai/orchestrator';
+import { translateUnifiedAsync } from '@/features/ai/translate-orchestrator';
 import {
   apiError,
   apiOk,

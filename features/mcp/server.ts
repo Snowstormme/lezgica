@@ -6,8 +6,8 @@ import {
   explainGrammarUnified,
   generateExercisesUnified,
   searchDictionaryUnified,
-  translateUnified,
 } from '@/features/ai/orchestrator';
+import { translateUnified } from '@/features/ai/translate-orchestrator';
 
 export const MCP_PROTOCOL_VERSION = '2025-03-26';
 

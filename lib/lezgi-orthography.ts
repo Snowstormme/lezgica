@@ -57,6 +57,25 @@ const ALPHABET_BY_KEY = new Map<string, LezgiAlphabetLetter>(
 );
 
 /**
+ * Fast, zero-allocation search-form normalizer for pre-validated dictionary lemmas.
+ * Produces the exact same `searchForm` as `inspectAndNormalizeLezgiText` without
+ * allocating diagnostic arrays on cold Cloudflare Worker startups.
+ */
+export function fastLezgiSearchForm(input: string): string {
+  return input
+    .normalize('NFC')
+    .replace(/\u04CF/g, CANONICAL_PALOCHKA)
+    .replace(PALOCHKA_SUBSTITUTION_RE, `$1${CANONICAL_PALOCHKA}`)
+    .replace(/\u0301/g, '')
+    .toLowerCase()
+    .replace(/\u04CF/g, CANONICAL_PALOCHKA)
+    .replace(/ё/g, 'е')
+    .replace(/[«»"“”„()[\]{}.,!?;:—–-]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
  * Safe Unicode normalizer for Lezgi text:
  * - Preserves original raw string
  * - Normalizes NFC + canonical Palochka U+04C0 (Ӏ) after ejective bases
